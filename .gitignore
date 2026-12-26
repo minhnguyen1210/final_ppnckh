@@ -1,0 +1,47 @@
+# --- File tạm của LaTeX ---
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex*
+*.toc
+*.vrb
+*.xdv
+_minted*/
+
+# Lưu ý: KHÔNG chặn *.pdf, vì tài liệu gốc và báo cáo cuối đều là PDF.
+
+# --- Gói nộp bài: tạo ra trên máy, không đẩy lên ---
+/nop_bai/
+*.zip
+!/tai_lieu/goc/ppnckh_2026.zip
+
+# --- Hệ điều hành, trình soạn thảo, Office ---
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+~$*
+*.swp
+*.bak
+.idea/
+.vscode/
+
+# --- Cấu hình riêng từng máy và thông tin nhạy cảm ---
+.claude/settings.local.json
+CLAUDE.local.md
+.env
+.env.*
+
+# --- Python (nếu có script phụ) ---
+__pycache__/
+*.pyc

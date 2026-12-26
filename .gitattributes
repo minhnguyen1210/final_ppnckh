@@ -1,0 +1,9 @@
+# Thống nhất xuống dòng giữa Windows và macOS, tránh diff giả
+* text=auto eol=lf
+
+*.pdf  binary
+*.zip  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.ttf  binary
