@@ -1,6 +1,6 @@
 # Ghi chú của Minh (gói B)
 
-Nơi gom những phần không nằm trong báo cáo LaTeX. Minh lấy nội dung từ đây để ghép.
+Những phần không nằm trong báo cáo LaTeX. Câu hỏi phản biện cho tác giả luận văn viết ở [cau_hoi.tex](../../bao_cao/luan_van/B_Minh/cau_hoi.tex).
 
 ## 1. Tóm tắt Bài 2 để ôn vấn đáp
 
@@ -9,13 +9,7 @@ Nơi gom những phần không nằm trong báo cáo LaTeX. Minh lấy nội dun
 - **Ba điểm yếu lớn nhất:**
 - **Điểm trung bình và kết luận:**
 
-## 2. Câu hỏi phản biện cho tác giả luận văn (2–3 câu)
-
-1.
-2.
-3.
-
-## 3. Câu hỏi vấn đáp kèm đáp án (5 câu)
+## 2. Câu hỏi vấn đáp kèm đáp án (5 câu)
 
 Ít nhất một câu dạng "Vì sao nhóm chấm tiêu chí này … điểm?".
 
@@ -27,7 +21,7 @@ Nơi gom những phần không nằm trong báo cáo LaTeX. Minh lấy nội dun
 | 4 | | |
 | 5 | | |
 
-## 4. Góp ý đọc chéo: Bài 1 của Linh
+## 3. Góp ý đọc chéo: Bài 1 của Linh
 
 Tự chấm lại ít nhất 10 tiêu chí, ưu tiên chỗ được 1, 2 hoặc 5 điểm. Lệch từ 2 điểm trở lên thì hai người trao đổi để thống nhất. Góp ít nhất 3 ý, trong đó ít nhất 1 ý về điểm chưa khớp với lý giải hoặc thiếu dẫn chứng.
 
@@ -35,16 +29,16 @@ Tự chấm lại ít nhất 10 tiêu chí, ưu tiên chỗ được 1, 2 hoặc
 | --- | --- | --- | --- | --- |
 | | | | | |
 
-## 5. Nhật ký dùng AI
+## 4. Nhật ký dùng AI
 
-Ghi ngay khi dùng. Đây là căn cứ cho mục khai báo trong báo cáo. Nếu bạn dùng các gợi ý có sẵn trong repo thì cũng ghi vào.
+Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (bài báo) và `nguon_ai.tex` (luận văn). Nếu bạn dùng các gợi ý có sẵn trong repo thì cũng ghi vào.
 
 | Ngày | Công cụ | Dùng vào việc gì | Đã tự kiểm lại thế nào |
 | --- | --- | --- | --- |
 | 26/12/2026 | Claude Code | Đọc tài liệu gốc, soạn gợi ý bổ sung cho 4 gói, sắp xếp repo và viết tài liệu hướng dẫn | *(Minh điền)* |
 | | | | |
 
-## 6. Nguồn đã tra ngoài repo
+## 5. Nguồn đã tra ngoài repo
 
 Số trích dẫn, xếp hạng tạp chí, quy trình phản biện, bài báo liên quan.
 

@@ -5,28 +5,28 @@ Bạn tự cập nhật trang này. Xong việc nào thì đổi `- [ ]` thành 
 ## Báo cáo Bài 3
 
 - [ ] Đọc hết bài gốc
-- [ ] Phần I: 15 tiêu chí có lý giải và điểm
-- [ ] Phần II: 14 tiêu chí
-- [ ] Phần III: 9 tiêu chí
-- [ ] Phần IV: 1 tiêu chí
-- [ ] Tóm tắt nội dung bằng lời của mình (½–1 trang)
-- [ ] Tính điểm trung bình, viết kết luận và khuyến nghị
-- [ ] Tài liệu tham khảo và khai báo AI
-- [ ] Gửi điểm cho Minh
+- [ ] Phần I: 15 tiêu chí (`2_phan_I.tex`)
+- [ ] Phần II: 14 tiêu chí (`3_phan_II.tex`)
+- [ ] Phần III và IV: 10 tiêu chí (`4_phan_III_IV.tex`)
+- [ ] Thông tin công trình và tóm tắt (`1_thong_tin_tom_tat.tex`)
+- [ ] Kết luận và khuyến nghị (`5_ket_luan.tex`)
+- [ ] Tài liệu tham khảo và khai báo AI (`6_tai_lieu_ai.tex`)
+- [ ] PR đã được merge, PDF không còn chữ đỏ
 
 ## Luận văn
 
 - [ ] Đọc lướt toàn bộ, đọc kỹ Chương 5, danh mục và tài liệu tham khảo
-- [ ] Tiêu chí 7.4
-- [ ] Tiêu chí 7.5
-- [ ] Tiêu chí 7.6
-- [ ] Tiêu chí 7.7
-- [ ] Tiêu chí 7.8
-- [ ] Tiêu chí 7.9
-- [ ] Tiêu chí 7.10
+- [ ] Tiêu chí 7.4 (`buoc7.tex`)
+- [ ] Tiêu chí 7.5 (`buoc7.tex`)
+- [ ] Tiêu chí 7.6 (`buoc7.tex`)
+- [ ] Tiêu chí 7.7 (`buoc7.tex`)
+- [ ] Tiêu chí 7.8 (`buoc7.tex`)
+- [ ] Tiêu chí 7.9 (`buoc7.tex`)
+- [ ] Tiêu chí 7.10 (`buoc7.tex`)
 - [ ] Nhận xét chung và việc cần sửa chính của Bước 7 (hỏi thêm ý Linh về 7.1–7.3)
+- [ ] Nguồn và khai báo AI (`nguon_ai.tex`)
 - [ ] Ghi phát hiện vào sổ chung
-- [ ] 2–3 câu hỏi phản biện
+- [ ] 2–3 câu hỏi phản biện (`cau_hoi.tex`)
 
 ## Đọc chéo và vấn đáp
 

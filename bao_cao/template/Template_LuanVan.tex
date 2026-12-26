@@ -1,0 +1,79 @@
+% !TEX program = xelatex
+% ============================================================
+%  TEMPLATE 2: báo cáo đánh giá luận văn theo 7 bước.
+%  File này để XEM CÁCH VIẾT. Khi làm bài, viết vào thư mục của mình
+%  trong bao_cao/luan_van/, không viết ở đây.
+%  Nội dung bên dưới là ví dụ minh họa, không phải đánh giá thật.
+% ============================================================
+\documentclass[a4paper]{article}
+\makeatletter\def\input@path{{../chung/}}\makeatother
+\usepackage{nhom}
+\input{thong_tin_chung}
+\input{tieu_chi_luan_van}
+\hypersetup{pdftitle={Template đánh giá luận văn}}
+
+% ---- Nhận xét chung của bước: hiện ở dòng tô màu ----
+\begin{nhanxet}{1}
+Ví dụ: vấn đề được xác định đúng hướng, nhưng chưa phát biểu thành câu hỏi nghiên cứu.
+\end{nhanxet}
+
+% ---- Việc cần sửa chính: hiện ở bảng tổng hợp 7 bước ----
+\begin{viecsua}{1}
+Ví dụ: thêm 2--3 câu hỏi nghiên cứu vào cuối mục 1.2.
+\end{viecsua}
+
+\begin{tieuchi}{1.1}{5}
+\dat Ví dụ: tác giả nêu rõ đây là nghiên cứu mối liên hệ giữa hai biến (tr. 11).
+\end{tieuchi}
+
+% ---- Điểm từ 3 trở xuống phải có \goiy ----
+\begin{tieuchi}{1.2}{3}
+\dat Ví dụ: phạm vi được thu hẹp dần từ lĩnh vực chung đến một loại tín hiệu (tr. 12--13).
+
+\chuadat Ví dụ: tên đề tài rộng hơn nội dung thực hiện.
+
+\goiy Ví dụ: đổi tên đề tài cho khớp với phần đóng góp ở mục 5.1 của luận văn.
+\end{tieuchi}
+
+% ---- Tác giả đã tự nêu hạn chế thì phải ghi nhận ----
+\begin{tieuchi}{6.2}{2}
+\chuadat Ví dụ: chỉ chạy một lần, không có độ lệch chuẩn. Tác giả đã tự nêu hạn chế này ở mục 5.2 của luận văn (tr. 64).
+
+\goiy Ví dụ: chạy lại ít nhất 5 lần với seed khác nhau, báo cáo trung bình và độ lệch chuẩn.
+\end{tieuchi}
+
+\cauhoi{Ví dụ: vì sao tác giả chọn cửa sổ 8 giây mà không thử các độ dài khác?}
+\nguon{luanvan}{Luận văn được đánh giá (ví dụ), 2026.}
+\khaibaoai{Ví dụ: tên công cụ, phiên bản}{Đối chiếu số liệu giữa bảng và phần chữ}{Mở lại đúng trang và tính lại bằng tay}
+
+\begin{document}
+\TrangBia{BÁO CÁO PHÂN TÍCH VÀ\\ ĐÁNH GIÁ LUẬN VĂN}{Tên luận văn được đánh giá (template)}
+
+\renewcommand\thesection{\Roman{section}}
+\section{Thông tin chung và tóm tắt luận văn}
+Viết trong \texttt{D\_Loan/phan\_I.tex}.
+
+\section{Tiêu chí, thang điểm và cách hiểu}
+\input{thang_diem}
+
+\TrangNgang
+\section{Đánh giá chi tiết theo 7 bước}
+\BangDanhGia{Đánh giá luận văn theo 39 tiêu chí}{Tiêu chí}{Đối chiếu với nội dung luận văn}
+
+\clearpage
+\section{Tổng hợp theo 7 bước}
+\BangTongHop{Tổng hợp điểm và việc cần sửa chính}
+\TrangDoc
+
+\section{Kết luận}
+Điểm trung bình chung: \textbf{\DiemChung/5} (tương đương \DiemMuoi/10), xếp loại \textbf{\XepLoaiChung}.
+
+\section{Câu hỏi phản biện cho tác giả}
+\InCauHoi
+
+\InTaiLieu
+
+\section*{Khai báo sử dụng AI}
+\input{khai_bao_ai}
+\InKhaiBaoAI
+\end{document}

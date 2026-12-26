@@ -40,7 +40,7 @@ Bản rút gọn để tra nhanh. Quy định đầy đủ ở [PHAN_CONG.md](PH
 
 - Kiểm lại mọi nhận định của AI trong bản gốc, nhất là số trang, con số và câu trích. AI có thể đọc nhầm bảng hoặc hiểu sai một câu.
 - Không để AI tự quyết định điểm. Giảng viên có thể hỏi vì sao bạn chấm như vậy.
-- Ghi công cụ và việc đã dùng vào mục 5 của `GHI_CHU.md` ngay khi dùng xong.
+- Ghi công cụ và việc đã dùng vào mục 4 của `GHI_CHU.md` ngay khi dùng xong.
 
 ## Repo đang công khai
 
@@ -52,5 +52,7 @@ Ai cũng xem được repo. Không đưa lên email, số điện thoại, mật
 | --- | --- | --- |
 | 26/12/2026 | Nộp PDF và mã nguồn LaTeX (`.zip`), không cần `.docx` như đề ghi | Giảng viên đồng ý, Minh báo lại |
 | 26/12/2026 | Repo để công khai | Minh |
+| 26/12/2026 | Phần chữ giãn dòng 1,5, trong bảng 1,2 | Minh |
+| 26/12/2026 | PDF tự build và ghi thẳng vào `main`, thư mục `bao_cao/pdf/` | Minh |
 | 26/12/2026 | Commit và pull request không ghi AI là đồng tác giả | Minh |
 | 26/12/2026 | Sửa gợi ý Bài 2: DFT-Net có được mô tả trong bài, dưới tên "DR-Net" (tr. 8) | Đã đối chiếu bản gốc |

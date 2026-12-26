@@ -15,11 +15,11 @@ Mở trang của bạn trong bảng dưới. Trang đó ghi đủ việc cần l
 | C | Nguyễn Khánh Linh | 24127197 | Bài 1, Shen và cộng sự | 4.2, 4.3, 6.1–6.5, 7.1–7.3 | [Mở trang của Linh](thanh_vien/C_Linh/README.md) |
 | D | Bùi Thị Bích Loan | 24127072 | Bài 4, FedAU | 3.1–3.3, 4.1, 4.4, 5.1–5.6; phần I và V | [Mở trang của Loan](thanh_vien/D_Loan/README.md) |
 
-Chưa quen Git thì đọc [docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md), có cả cách sửa ngay trên web.
+Cách viết: [docs/HUONG_DAN_LATEX.md](docs/HUONG_DAN_LATEX.md). Cách lấy bài và đẩy lên: [docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md), có cả cách sửa ngay trên web. Bản PDF mới nhất: [bao_cao/pdf](bao_cao/pdf/).
 
 ## Năm điều phải nhớ
 
-1. **Chỉ sửa file của mình.** Muốn góp ý phần người khác thì ghi vào `GHI_CHU.md` của bạn, mục đọc chéo.
+1. **Chỉ sửa file của mình.** Danh sách file: [bao_cao/README.md](bao_cao/README.md). Muốn góp ý phần người khác thì ghi vào `GHI_CHU.md` của bạn, mục đọc chéo.
 2. **Tiêu chí nào cũng có điểm** nguyên từ 1 đến 5, hoặc KĐG kèm lý do. Điểm từ 3 trở xuống phải chỉ ra thiếu sót cụ thể và vị trí.
 3. **Nhận xét nào cũng có dẫn chứng:** trang, mục, bảng hoặc công thức. Số trang là số thứ tự trang của file PDF.
 4. **Gợi ý trong repo có dùng AI hỗ trợ,** nên phải tự kiểm lại trong bản gốc trước khi đưa vào báo cáo. Điểm do bạn quyết định và bạn phải giải thích được khi vấn đáp.
@@ -36,24 +36,29 @@ final_ppnckh/
 │   ├── PHAN_CONG.md        Nguồn chuẩn: phân công, tiêu chí, thang điểm, gợi ý
 │   ├── TIEN_DO.md          Tình trạng cả nhóm
 │   ├── LUU_Y.md            Quy tắc viết, lỗi dễ mắc, quyết định đã chốt
-│   ├── BANG_DIEM.md        Điểm trung bình của 5 báo cáo
+│   ├── BANG_DIEM.md        Điểm của 5 báo cáo, tự sinh
 │   ├── SO_PHAT_HIEN.md     Lỗi tìm thấy trong luận văn (dùng chung)
-│   └── HUONG_DAN_GIT.md    Cách lấy bài, sửa, đẩy lên
+│   ├── HUONG_DAN_LATEX.md  Cách điền điểm, nhận xét, xem PDF
+│   └── HUONG_DAN_GIT.md    Cách lấy bài, sửa, mở pull request
 ├── thanh_vien/             Mỗi người một thư mục
 │   └── A_DucAnh/, B_Minh/, C_Linh/, D_Loan/
 │       ├── README.md       Việc của bạn và gợi ý
 │       ├── TIEN_DO.md      Bạn tự đánh dấu việc đã xong
 │       └── GHI_CHU.md      Tóm tắt, câu hỏi, đọc chéo, khai báo AI
 ├── bao_cao/                Nơi viết báo cáo LaTeX
-│   ├── template/           Hai template gốc
-│   ├── paper_01/ … paper_04/
-│   ├── luan_van/
-│   └── bang_phan_cong/
+│   ├── chung/              Kiểu trình bày, tiêu chí, thang điểm
+│   ├── template/           Hai template mẫu có ví dụ
+│   ├── paper_01/ … paper_04/   Viết trong noi_dung/
+│   ├── luan_van/           Mỗi người một thư mục riêng
+│   ├── bang_phan_cong/     Bảng phân công nộp giảng viên
+│   └── pdf/                PDF mới nhất, tự build
 ├── tai_lieu/               Tài liệu gốc, chỉ đọc
 │   ├── bai_bao/            4 bài báo
 │   ├── luan_van/           Luận văn được đánh giá
 │   ├── huong_dan/          Đề bài, slide, 2 file mẫu
 │   └── goc/                File zip gốc giảng viên gửi
+├── tools/                  Script build và kiểm tra
+├── .github/                Tự kiểm tra PR và build PDF
 └── AGENTS.md, CLAUDE.md    Quy tắc cho trợ lý AI làm việc trong repo
 ```
 

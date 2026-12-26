@@ -18,7 +18,8 @@
 *.xdv
 _minted*/
 
-# Lưu ý: KHÔNG chặn *.pdf, vì tài liệu gốc và báo cáo cuối đều là PDF.
+# PDF và file tạm khi biên dịch trên máy. Bản chính thức do CI ghi vào bao_cao/pdf/
+/bao_cao/*/build/
 
 # --- Gói nộp bài: tạo ra trên máy, không đẩy lên ---
 /nop_bai/
@@ -34,7 +35,9 @@ __MACOSX/
 *.swp
 *.bak
 .idea/
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
 
 # --- Cấu hình riêng từng máy và thông tin nhạy cảm ---
 .claude/settings.local.json

@@ -1,0 +1,7 @@
+{
+  "ghi_chu": "Điền tên tài khoản GitHub của từng người vào 'github' để CI kiểm tra ai sửa file nào.",
+  "A": {"ten": "Đức Anh", "github": "", "thu_muc": ["thanh_vien/A_DucAnh/", "bao_cao/paper_03/noi_dung/", "bao_cao/luan_van/A_DucAnh/"]},
+  "B": {"ten": "Minh", "github": "minhnguyen1210", "nhom_truong": true, "thu_muc": ["thanh_vien/B_Minh/", "bao_cao/paper_02/noi_dung/", "bao_cao/luan_van/B_Minh/"]},
+  "C": {"ten": "Linh", "github": "", "thu_muc": ["thanh_vien/C_Linh/", "bao_cao/paper_01/noi_dung/", "bao_cao/luan_van/C_Linh/"]},
+  "D": {"ten": "Loan", "github": "", "thu_muc": ["thanh_vien/D_Loan/", "bao_cao/paper_04/noi_dung/", "bao_cao/luan_van/D_Loan/"]}
+}
