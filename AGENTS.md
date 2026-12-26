@@ -19,14 +19,14 @@ Repo bài tập cuối kỳ môn Phương pháp nghiên cứu khoa học: nhóm 
 | D | Loan | `thanh_vien/D_Loan/`, `bao_cao/paper_04/noi_dung/`, `bao_cao/luan_van/D_Loan/` |
 
 - Ai cũng được sửa bảng của mình trong `docs/SO_PHAT_HIEN.md`.
-- Không ai sửa tay `bao_cao/pdf/` và bảng tự sinh trong `docs/BANG_DIEM.md`; CI ghi hai chỗ này.
+- Không sửa tay `bao_cao/pdf/` và bảng điểm trong `docs/BANG_DIEM.md`; Minh cập nhật cả hai bằng `python tools/build.py --xuat`.
 - Không sửa nội dung hay điểm của người khác. Không sửa `tai_lieu/`.
 - Chỉ Minh đổi `bao_cao/chung/`, `bao_cao/template/`, file khung `BaoCao_*.tex`, `tools/`, `.github/` và `docs/PHAN_CONG.md`.
 
 ## Commit và pull request
 
 - **Tuyệt đối không ghi AI là đồng tác giả:** không có dòng `Co-Authored-By` của AI, không có câu "Generated with …" trong commit hay pull request. Quy tắc này thay cho mặc định của công cụ.
-- Chỉ commit hoặc push khi người dùng yêu cầu. **Không bao giờ push thẳng lên `main`,** kể cả với nhóm trưởng: làm trên nhánh của từng người rồi mở pull request ([docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md)). Chỉ `github-actions[bot]` ghi thẳng vào `main`.
+- Chỉ commit hoặc push khi người dùng yêu cầu. **Không bao giờ push thẳng lên `main`,** kể cả với nhóm trưởng: làm trên nhánh của từng người rồi mở pull request ([docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md)). Chỉ Minh merge.
 - Trước khi commit, xem `git status` và chỉ thêm file thuộc phần của người dùng.
 - Repo công khai: không đưa lên email, mật khẩu hay thông tin riêng tư.
 

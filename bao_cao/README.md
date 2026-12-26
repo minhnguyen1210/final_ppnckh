@@ -55,4 +55,4 @@ Bước 4 và Bước 7 có hai người chấm nên tách thành hai file ở h
 
 ## PDF
 
-[bao_cao/pdf](pdf/) chứa bản PDF mới nhất, do GitHub tự build mỗi khi `main` có thay đổi. **Không sửa hay đẩy file vào đây.** PDF bạn build trên máy nằm trong thư mục `build/` và không bị đẩy lên.
+[bao_cao/pdf](pdf/) chứa bản PDF chung, do Minh cập nhật sau khi merge. Các bạn khác không đẩy file vào đây. PDF bạn build trên máy nằm trong thư mục `build/` và không bị đẩy lên.

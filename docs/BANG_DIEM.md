@@ -1,6 +1,6 @@
 # Bảng tổng hợp điểm
 
-**Bảng này tự sinh từ các file LaTeX mỗi khi `main` có thay đổi. Đừng sửa tay.** Muốn đổi điểm thì sửa trong file `.tex` của mình. Cách tính: [PHAN_CONG.md, Mục 4.2](PHAN_CONG.md#42-thang-điểm-và-cách-tính-điểm-trung-bình-dùng-chung-cho-cả-5-báo-cáo).
+**Bảng này lấy từ các file LaTeX, Minh cập nhật bằng `python tools/build.py --xuat`. Đừng sửa tay.** Muốn đổi điểm thì sửa trong file `.tex` của mình. Cách tính: [PHAN_CONG.md, Mục 4.2](PHAN_CONG.md#42-thang-điểm-và-cách-tính-điểm-trung-bình-dùng-chung-cho-cả-5-báo-cáo).
 
 - Điểm phần (hoặc bước) = tổng điểm ÷ số tiêu chí đã chấm. Không tính tiêu chí KĐG.
 - **Điểm chung = tổng điểm của tất cả tiêu chí ÷ số tiêu chí đã chấm**, không phải trung bình của các điểm phần.

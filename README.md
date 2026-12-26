@@ -15,11 +15,11 @@ Mở trang của bạn trong bảng dưới. Trang đó ghi đủ việc cần l
 | C | Nguyễn Khánh Linh | 24127197 | Bài 1, Shen và cộng sự | 4.2, 4.3, 6.1–6.5, 7.1–7.3 | [Mở trang của Linh](thanh_vien/C_Linh/README.md) |
 | D | Bùi Thị Bích Loan | 24127072 | Bài 4, FedAU | 3.1–3.3, 4.1, 4.4, 5.1–5.6; phần I và V | [Mở trang của Loan](thanh_vien/D_Loan/README.md) |
 
-Cách viết: [docs/HUONG_DAN_LATEX.md](docs/HUONG_DAN_LATEX.md). Cách lấy bài và đẩy lên: [docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md), có cả cách sửa ngay trên web. Bản PDF mới nhất: [bao_cao/pdf](bao_cao/pdf/).
+Cách viết: [docs/HUONG_DAN_LATEX.md](docs/HUONG_DAN_LATEX.md). Cách lấy bài và đẩy lên: [docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md), có cả cách sửa ngay trên web. Bản PDF chung: [bao_cao/pdf](bao_cao/pdf/).
 
 ## Bảy điều phải nhớ
 
-1. **Mọi thay đổi đều qua pull request, không push thẳng lên `main`.** Xem [CONTRIBUTING.md](CONTRIBUTING.md).
+1. **Tự tạo nhánh và tự mở pull request, không push thẳng lên `main`.** Minh đọc lại rồi mới merge. Xem [CONTRIBUTING.md](CONTRIBUTING.md).
 2. **Không ghi AI là đồng tác giả** trong commit và pull request (`Co-Authored-By: Claude`, `Generated with ...`). Công cụ AI hay tự thêm, nhớ xóa trước khi đẩy lên.
 3. **Chỉ sửa file của mình.** Danh sách file: [bao_cao/README.md](bao_cao/README.md). Muốn góp ý phần người khác thì ghi vào `GHI_CHU.md` của bạn, mục đọc chéo.
 4. **Tiêu chí nào cũng có điểm** nguyên từ 1 đến 5, hoặc KĐG kèm lý do. Điểm từ 3 trở xuống phải chỉ ra thiếu sót cụ thể và vị trí.
@@ -40,7 +40,7 @@ final_ppnckh/
 │   ├── TIEN_DO.md          Tình trạng cả nhóm
 │   ├── LUU_Y.md            Quy tắc viết, lỗi dễ mắc, quyết định đã chốt
 │   ├── TRA_CUU.md          Số trang luận văn, slide; thông tin 4 bài báo
-│   ├── BANG_DIEM.md        Điểm của 5 báo cáo, tự sinh
+│   ├── BANG_DIEM.md        Điểm của 5 báo cáo
 │   ├── SO_PHAT_HIEN.md     Lỗi tìm thấy trong luận văn (dùng chung)
 │   ├── HUONG_DAN_LATEX.md  Cách điền điểm, nhận xét, xem PDF
 │   └── HUONG_DAN_GIT.md    Cách lấy bài, sửa, mở pull request
@@ -55,14 +55,14 @@ final_ppnckh/
 │   ├── paper_01/ … paper_04/   Viết trong noi_dung/
 │   ├── luan_van/           Mỗi người một thư mục riêng
 │   ├── bang_phan_cong/     Bảng phân công nộp giảng viên
-│   └── pdf/                PDF mới nhất, tự build
+│   └── pdf/                Bản PDF chung
 ├── tai_lieu/               Tài liệu gốc, chỉ đọc
 │   ├── bai_bao/            4 bài báo
 │   ├── luan_van/           Luận văn được đánh giá
 │   ├── huong_dan/          Đề bài, slide, 2 file mẫu
 │   └── goc/                File zip gốc giảng viên gửi
 ├── tools/                  Script build và kiểm tra
-├── .github/                Tự kiểm tra PR và build PDF
+├── .github/                Kiểm tra tự động cho PR
 └── AGENTS.md, CLAUDE.md    Quy tắc cho trợ lý AI làm việc trong repo
 ```
 
