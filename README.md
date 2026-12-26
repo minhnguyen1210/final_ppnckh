@@ -17,25 +17,29 @@ Mở trang của bạn trong bảng dưới. Trang đó ghi đủ việc cần l
 
 Cách viết: [docs/HUONG_DAN_LATEX.md](docs/HUONG_DAN_LATEX.md). Cách lấy bài và đẩy lên: [docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md), có cả cách sửa ngay trên web. Bản PDF mới nhất: [bao_cao/pdf](bao_cao/pdf/).
 
-## Năm điều phải nhớ
+## Bảy điều phải nhớ
 
-1. **Chỉ sửa file của mình.** Danh sách file: [bao_cao/README.md](bao_cao/README.md). Muốn góp ý phần người khác thì ghi vào `GHI_CHU.md` của bạn, mục đọc chéo.
-2. **Tiêu chí nào cũng có điểm** nguyên từ 1 đến 5, hoặc KĐG kèm lý do. Điểm từ 3 trở xuống phải chỉ ra thiếu sót cụ thể và vị trí.
-3. **Nhận xét nào cũng có dẫn chứng:** trang, mục, bảng hoặc công thức. Số trang là số thứ tự trang của file PDF.
-4. **Gợi ý trong repo có dùng AI hỗ trợ,** nên phải tự kiểm lại trong bản gốc trước khi đưa vào báo cáo. Điểm do bạn quyết định và bạn phải giải thích được khi vấn đáp.
-5. **Ghi lại mỗi lần dùng AI** vào `GHI_CHU.md`, vì báo cáo nào cũng phải khai báo.
+1. **Mọi thay đổi đều qua pull request, không push thẳng lên `main`.** Xem [CONTRIBUTING.md](CONTRIBUTING.md).
+2. **Không ghi AI là đồng tác giả** trong commit và pull request (`Co-Authored-By: Claude`, `Generated with ...`). Công cụ AI hay tự thêm, nhớ xóa trước khi đẩy lên.
+3. **Chỉ sửa file của mình.** Danh sách file: [bao_cao/README.md](bao_cao/README.md). Muốn góp ý phần người khác thì ghi vào `GHI_CHU.md` của bạn, mục đọc chéo.
+4. **Tiêu chí nào cũng có điểm** nguyên từ 1 đến 5, hoặc KĐG kèm lý do. Điểm từ 3 trở xuống phải chỉ ra thiếu sót cụ thể và vị trí.
+5. **Nhận xét nào cũng có dẫn chứng:** trang, mục, bảng hoặc công thức. Số trang là số thứ tự trang của file PDF.
+6. **Gợi ý trong repo có dùng AI hỗ trợ,** nên phải tự kiểm lại trong bản gốc trước khi đưa vào báo cáo. Điểm do bạn quyết định và bạn phải giải thích được khi vấn đáp.
+7. **Ghi lại mỗi lần dùng AI** vào `GHI_CHU.md`, vì báo cáo nào cũng phải khai báo.
 
-Quy tắc viết và các lỗi dễ mắc: [docs/LUU_Y.md](docs/LUU_Y.md).
+Quy tắc viết và các lỗi dễ mắc: [docs/LUU_Y.md](docs/LUU_Y.md). Tìm trang trong luận văn, slide và thông tin công bố của 4 bài: [docs/TRA_CUU.md](docs/TRA_CUU.md).
 
 ## Trong repo có gì
 
 ```text
 final_ppnckh/
 ├── README.md               Trang này
+├── CONTRIBUTING.md         Quy tắc commit và pull request, đọc trước khi commit
 ├── docs/
 │   ├── PHAN_CONG.md        Nguồn chuẩn: phân công, tiêu chí, thang điểm, gợi ý
 │   ├── TIEN_DO.md          Tình trạng cả nhóm
 │   ├── LUU_Y.md            Quy tắc viết, lỗi dễ mắc, quyết định đã chốt
+│   ├── TRA_CUU.md          Số trang luận văn, slide; thông tin 4 bài báo
 │   ├── BANG_DIEM.md        Điểm của 5 báo cáo, tự sinh
 │   ├── SO_PHAT_HIEN.md     Lỗi tìm thấy trong luận văn (dùng chung)
 │   ├── HUONG_DAN_LATEX.md  Cách điền điểm, nhận xét, xem PDF

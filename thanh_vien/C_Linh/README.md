@@ -37,20 +37,20 @@ Tài liệu: [paper_01.pdf](../../tai_lieu/bai_bao/paper_01.pdf) (28 trang). She
 
 ## Việc 2: phần luận văn
 
-Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf) (70 trang). Đọc lướt toàn bộ, đọc kỹ phần của mình. Mô tả từng tiêu chí ở [Mục 4.4](../../docs/PHAN_CONG.md#44-tiêu-chí-đánh-giá-luận-văn-39-tiêu-chí-theo-7-bước).
+Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf) (70 trang). Đọc lướt toàn bộ, đọc kỹ phần của mình. Mục lục có số trang của luận văn và slide: [TRA_CUU.md](../../docs/TRA_CUU.md). Mô tả từng tiêu chí ở [Mục 4.4](../../docs/PHAN_CONG.md#44-tiêu-chí-đánh-giá-luận-văn-39-tiêu-chí-theo-7-bước).
 
-| Tiêu chí | Nội dung | Đọc ở đâu trong luận văn |
+| Tiêu chí | Nội dung | Đọc ở đâu trong luận văn (trang của file PDF) |
 | --- | --- | --- |
-| 4.2 | Mô hình, thuật toán mô tả đủ chi tiết | 3.1.7, Bảng 3.1 |
-| 4.3 | So sánh công bằng giữa các mô hình | 3.1.7, Chương 4 |
-| 6.1 | Độ đo phù hợp, định nghĩa đúng | 3.1.8 |
-| 6.2 | Phân tích thống kê | Chương 4, 5.2 |
-| 6.3 | Mô tả, so sánh kết quả qua bảng và hình | 4.1 |
-| 6.4 | Số liệu nhất quán, tính lại được | Chương 4, 5.1 |
-| 6.5 | Chi phí tính toán, khả năng triển khai | 4.3, Bảng 4.5 |
-| 7.1 | Kết luận về giả thuyết và mục tiêu | 4.4, 5.1 |
-| 7.2 | Lý giải, so sánh với nghiên cứu trước | Chương 4 (thảo luận) |
-| 7.3 | Phân biệt kết quả với kết luận | 4.4, 5.1 |
+| 4.2 | Mô hình, thuật toán mô tả đủ chi tiết | 3.1.7 (tr. 42–46), Bảng 3.1 (tr. 43) |
+| 4.3 | So sánh công bằng giữa các mô hình | 3.1.7 (tr. 42–46), Chương 4 (tr. 50–60) |
+| 6.1 | Độ đo phù hợp, định nghĩa đúng | 3.1.8 (tr. 46–49) |
+| 6.2 | Phân tích thống kê | Chương 4 (tr. 50–60), 5.2 (tr. 63–64) |
+| 6.3 | Mô tả, so sánh kết quả qua bảng và hình | 4.1 (tr. 50–55) |
+| 6.4 | Số liệu nhất quán, tính lại được | Chương 4 (tr. 50–60), 5.1 (tr. 61–63) |
+| 6.5 | Chi phí tính toán, khả năng triển khai | 4.3 (tr. 59–60), Bảng 4.5 (tr. 53) |
+| 7.1 | Kết luận về giả thuyết và mục tiêu | 4.4 (tr. 60), 5.1 (tr. 61–63) |
+| 7.2 | Lý giải, so sánh với nghiên cứu trước | Chương 4 (thảo luận) (tr. 55–60) |
+| 7.3 | Phân biệt kết quả với kết luận | 4.4 (tr. 60), 5.1 (tr. 61–63) |
 
 Ngoài bảng điểm, bạn viết thêm:
 
@@ -71,6 +71,7 @@ Phối hợp với người khác ([ranh giới đầy đủ ở Mục 6.1](../.
 
 ### Bổ sung cho Bài 1
 
+- **II.1, II.3, II.8.1, IV:** DOI, số trích dẫn và chỗ tra xếp hạng đã có ở [TRA_CUU.md](../../docs/TRA_CUU.md).
 - I.5.3, I.5.6: tr. 15 ghi 7.489 lát cắt CT của 675 bệnh nhân, nhưng ba tập cộng lại là 2.413 + 656 + 4.043 = 7.112, thiếu 377. Số bệnh nhân thì khớp (225 + 56 + 394 = 675). Có thể sai từ bài gốc [95], nên chỉ ghi là số liệu trong bài không khớp.
 - I.5.x: không có bảng nào trong cả bài. Tr. 12–13 nói đặc trưng học bằng SAE cho kết quả đăng ký ảnh tốt hơn nhưng chỉ dẫn hình minh họa (Figure 6), không có con số.
 - I.6.3, II.4: tài liệu [38] (tr. 24) và [50] (tr. 25) là cùng một bài của Chen và cộng sự (AAAI 2016), chỉ khác số trang.

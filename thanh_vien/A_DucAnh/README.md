@@ -34,14 +34,14 @@ Tài liệu: [paper_03.pdf](../../tai_lieu/bai_bao/paper_03.pdf) (16 trang). Wan
 
 ## Việc 2: phần luận văn
 
-Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf) (70 trang). Đọc lướt toàn bộ, đọc kỹ phần của mình. Mô tả từng tiêu chí ở [Mục 4.4](../../docs/PHAN_CONG.md#44-tiêu-chí-đánh-giá-luận-văn-39-tiêu-chí-theo-7-bước).
+Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf) (70 trang). Đọc lướt toàn bộ, đọc kỹ phần của mình. Mục lục có số trang của luận văn và slide: [TRA_CUU.md](../../docs/TRA_CUU.md). Mô tả từng tiêu chí ở [Mục 4.4](../../docs/PHAN_CONG.md#44-tiêu-chí-đánh-giá-luận-văn-39-tiêu-chí-theo-7-bước).
 
-| Tiêu chí | Nội dung | Đọc ở đâu trong luận văn |
+| Tiêu chí | Nội dung | Đọc ở đâu trong luận văn (trang của file PDF) |
 | --- | --- | --- |
-| 7.4 | Ý nghĩa học thuật và thực tiễn, đóng góp | 5.1 |
-| 7.5 | Hạn chế, đề xuất, hướng phát triển | 5.2, 5.3 |
+| 7.4 | Ý nghĩa học thuật và thực tiễn, đóng góp | 5.1 (tr. 61–63) |
+| 7.5 | Hạn chế, đề xuất, hướng phát triển | 5.2 (tr. 63–64), 5.3 (tr. 64–66) |
 | 7.6 | Đủ thành phần báo cáo chuẩn, cấu trúc cân đối | Toàn văn, đối chiếu [Mục 4.5](../../docs/PHAN_CONG.md#45-đối-chiếu-cấu-trúc-luận-văn-với-cấu-trúc-báo-cáo-chuẩn-trong-slide) |
-| 7.7 | Danh sách viết tắt, mục lục, danh sách bảng và hình | tr. 5–10, Chương 4 |
+| 7.7 | Danh sách viết tắt, mục lục, danh sách bảng và hình | tr. 5–10, Chương 4 (tr. 50–60) |
 | 7.8 | Ngôn ngữ, chính tả, văn phong | Toàn văn |
 | 7.9 | Tài liệu tham khảo và trích dẫn đúng chuẩn | tr. 68–70 |
 | 7.10 | Trung thực khoa học | tr. 4, 67 |
@@ -65,6 +65,7 @@ Phối hợp với người khác ([ranh giới đầy đủ ở Mục 6.1](../.
 
 ### Bổ sung cho Bài 3
 
+- **II.1, II.3, IV:** bài đã đăng chính thức trên IEEE Transactions on Information Forensics and Security (tập 20, tr. 8525–8540, 2025), dù file được giao là bản arXiv. Thông tin công bố và số trích dẫn: [TRA_CUU.md](../../docs/TRA_CUU.md).
 - I.6.2, I.6.4: khi huấn luyện và kiểm tra trên cùng bộ dữ liệu, OrdCon không dẫn đầu ở mọi nơi. Trên MORPH II, MCGRL tốt hơn ở Setting I (2,10 so với 2,21) và II (2,28 so với 2,36); OrdCon chỉ tốt nhất ở Setting III (Table II, tr. 9). Trên FG-NET, OrdCon đạt 2,85, xếp sau BridgeNet 2,56, Mean-Var Loss 2,68 (cả hai có pretrain) và MCGRL 2,76 (không pretrain) (Table III, tr. 9).
 - I.5.3: tr. 9 viết MAE chéo bộ dữ liệu khi kiểm tra trên MORPH II chỉ "slightly higher" so với cùng bộ dữ liệu. Số của OrdCon là 6,37 và 10,72 (Table IV, tr. 10) so với 2,07–2,36 (Table II), tức khoảng 3 đến 5 lần.
 - I.5.1, I.5.4: tr. 12 bàn về việc dùng riêng soft proxy matching loss, nhưng Table IX không có dòng "chỉ soft proxy", chỉ có "chỉ hard proxy" (MAE 8,55). Từ hard sang soft khi đã có order learning, MAE chỉ giảm từ 6,15 xuống 5,95.
