@@ -1,0 +1,76 @@
+% !TEX program = xelatex
+% ============================================================
+%  Bảng phân công công việc cuối kỳ (nộp giảng viên). CHỈ MINH SỬA.
+%  Đề yêu cầu: ghi rõ nhiệm vụ và tỷ lệ hoàn thành của từng thành viên.
+%  Trước khi nộp: điền tỷ lệ hoàn thành thật ở 4 dòng dưới đây.
+% ============================================================
+\documentclass[a4paper]{article}
+\makeatletter\def\input@path{{../chung/}}\makeatother
+\usepackage{nhom}
+\input{thong_tin_chung}
+\hypersetup{pdftitle={Bảng phân công công việc}}
+
+% ---- TỶ LỆ HOÀN THÀNH: thay \candien{...} bằng số, ví dụ 100\% ----
+\newcommand\HoanThanhDucAnh{\candien{?\%}}
+\newcommand\HoanThanhLoan{\candien{?\%}}
+\newcommand\HoanThanhMinh{\candien{?\%}}
+\newcommand\HoanThanhLinh{\candien{?\%}}
+
+\newcommand\ThanhVien[3]{\textbf{#1}\par #2\par #3}
+
+\begin{document}
+\TrangNgang
+\begin{singlespace}
+\begin{center}
+{\large\bfseries \TenTruong}\par\vspace{3pt}
+Môn học: \TenMonHoc\qquad Giảng viên: \TenGiangVien\par\vspace{6pt}
+{\Large\bfseries BẢNG PHÂN CÔNG CÔNG VIỆC CUỐI KỲ}\par\vspace{3pt}
+Đọc hiểu, phân tích và đánh giá 4 bài báo khoa học và 1 luận văn
+\end{center}
+\end{singlespace}
+
+\begingroup
+\setstretch{1.05}\setlength\parindent{0pt}\setlength\parskip{0pt}\setlength\extrarowheight{2pt}\setlength\tabcolsep{2mm}
+\setlength\LTcapwidth{\textwidth}\setlength\LTpre{2pt}\captionsetup{skip=4pt}
+\begin{longtable}{|>{\RaggedRight}p{47mm}|>{\RaggedRight}p{110mm}|>{\RaggedRight}p{37mm}|>{\Centering}p{19mm}|>{\Centering\arraybackslash}p{23mm}|}
+\caption{Nhiệm vụ và tỷ lệ hoàn thành của từng thành viên}\tabularnewline\hline
+\rowcolor{xanhnhat}\bfseries Thành viên&\bfseries Nhiệm vụ được giao&\bfseries Sản phẩm&\bfseries Đóng góp&\bfseries Tỷ lệ hoàn thành\tabularnewline\hline\endfirsthead
+\hline\rowcolor{xanhnhat}\bfseries Thành viên&\bfseries Nhiệm vụ được giao&\bfseries Sản phẩm&\bfseries Đóng góp&\bfseries Tỷ lệ hoàn thành\tabularnewline\hline\endhead
+\ThanhVien{Lê Đức Anh}{24127013}{Thành viên}&
+\y Viết báo cáo đánh giá Bài 3 (OrdCon), 39 tiêu chí.
+\y Luận văn: chấm và viết lý giải 7 tiêu chí 7.4--7.10; nhận xét chung Bước 7.
+\y Đọc chéo báo cáo Bài 2; câu hỏi phản biện và vấn đáp.&
+BaoCao\_Paper03; BaoCao\_LuanVan (Bước 7)&25\%&\HoanThanhDucAnh\tabularnewline\hline
+\ThanhVien{Bùi Thị Bích Loan}{24127072}{Thành viên}&
+\y Viết báo cáo đánh giá Bài 4 (FedAU), 39 tiêu chí.
+\y Luận văn: chấm và viết lý giải 11 tiêu chí 3.1--3.3, 4.1, 4.4, 5.1--5.6; nhận xét chung Bước 3 và 5.
+\y Viết phần tóm tắt và phần kết luận của báo cáo luận văn.
+\y Đọc chéo báo cáo Bài 3; câu hỏi phản biện và vấn đáp.&
+BaoCao\_Paper04; BaoCao\_LuanVan (phần I, V, Bước 3, 4, 5)&25\%&\HoanThanhLoan\tabularnewline\hline
+\ThanhVien{Nguyễn Hữu Gia Minh}{24127078}{Nhóm trưởng}&
+\y Viết báo cáo đánh giá Bài 2 (xử lý ảnh số), 39 tiêu chí.
+\y Luận văn: chấm và viết lý giải 11 tiêu chí 1.1--1.6, 2.1--2.5; nhận xét chung Bước 1 và 2.
+\y Đọc chéo báo cáo Bài 1; câu hỏi phản biện và vấn đáp.
+\y Phụ trách các việc chung ở Bảng~2.&
+BaoCao\_Paper02; BaoCao\_LuanVan (Bước 1, 2); sản phẩm chung&25\%&\HoanThanhMinh\tabularnewline\hline
+\ThanhVien{Nguyễn Khánh Linh}{24127197}{Thành viên}&
+\y Viết báo cáo đánh giá Bài 1 (ảnh y tế), 39 tiêu chí.
+\y Luận văn: chấm và viết lý giải 10 tiêu chí 4.2, 4.3, 6.1--6.5, 7.1--7.3; nhận xét chung Bước 4 và 6.
+\y Đọc chéo báo cáo Bài 4; câu hỏi phản biện và vấn đáp.&
+BaoCao\_Paper01; BaoCao\_LuanVan (Bước 4, 6, 7)&25\%&\HoanThanhLinh\tabularnewline\hline
+\end{longtable}
+
+\begin{longtable}{|>{\Centering}p{12mm}|>{\RaggedRight}p{120mm}|>{\RaggedRight\arraybackslash}p{117mm}|}
+\caption{Việc chung do nhóm trưởng phụ trách, không tính vào tỷ lệ đóng góp nội dung}\tabularnewline\hline
+\rowcolor{xanhnhat}\bfseries STT&\bfseries Việc&\bfseries Sản phẩm\tabularnewline\hline\endfirsthead
+\hline\rowcolor{xanhnhat}\bfseries STT&\bfseries Việc&\bfseries Sản phẩm\tabularnewline\hline\endhead
+1&Dựng hai template và file luận văn dùng chung&Template\_BaiBao, Template\_LuanVan\tabularnewline\hline
+2&Điều phối, nhắc tiến độ, chủ trì buổi họp chốt luận văn&Điểm luận văn đã thống nhất\tabularnewline\hline
+3&Tổng hợp và kiểm điểm trung bình của 5 báo cáo&Bảng tổng hợp điểm\tabularnewline\hline
+4&Ghép báo cáo luận văn, tổng hợp câu hỏi vấn đáp&BaoCao\_LuanVan, bộ câu hỏi vấn đáp\tabularnewline\hline
+5&Soát hình thức, xuất PDF, đóng gói mã nguồn và nộp&Thư mục nộp bài\tabularnewline\hline
+\end{longtable}
+\endgroup
+
+\noindent Tỷ lệ đóng góp nội dung tính trên phần đọc, phân tích, chấm điểm và viết. Tỷ lệ hoàn thành tính trên nhiệm vụ được giao cho từng người.
+\end{document}

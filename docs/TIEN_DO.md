@@ -26,16 +26,18 @@ Ký hiệu: ⬜ chưa có trong repo · 🟡 đang làm · ✅ xong
 | Việc | Tình trạng | Ghi chú |
 | --- | --- | --- |
 | Dựng repo và tài liệu hướng dẫn | ✅ | 26/12 |
-| Template 1, bài báo | ⬜ | `bao_cao/template/Template_BaiBao.tex` |
-| Template 2, luận văn, và file luận văn dùng chung | ⬜ | `bao_cao/template/Template_LuanVan.tex` |
+| Template 1, bài báo | ✅ | [Template_BaiBao.tex](../bao_cao/template/Template_BaiBao.tex) và 4 bộ file cho từng người |
+| Template 2, luận văn | ✅ | [Template_LuanVan.tex](../bao_cao/template/Template_LuanVan.tex), chia file theo từng người |
+| CI kiểm tra PR và tự build PDF | ✅ | [bao-cao.yml](../.github/workflows/bao-cao.yml) |
+| Điền tên trường, tên giảng viên ở trang bìa | ⬜ | [thong_tin_chung.tex](../bao_cao/chung/thong_tin_chung.tex) |
 | Mời cả nhóm vào repo | ⬜ | Cần tài khoản GitHub của 3 bạn |
 | Đoạn khai báo dùng AI chung | ⬜ | Tổng hợp từ các file `GHI_CHU.md` |
 | Chủ trì buổi họp chốt luận văn | ⬜ | |
-| Nhập và kiểm điểm trung bình | ⬜ | [BANG_DIEM.md](BANG_DIEM.md) |
-| Ghép báo cáo luận văn | ⬜ | |
+| Soát điểm trung bình | ⬜ | [BANG_DIEM.md](BANG_DIEM.md), tự sinh |
+| Soát báo cáo luận văn đã ghép | ⬜ | File khung tự ghép phần của 4 người |
 | Tổng hợp câu hỏi vấn đáp | ⬜ | |
-| Bảng phân công cuối kỳ | ⬜ | `bao_cao/bang_phan_cong/` |
-| Soát hình thức, xuất PDF, nén, nộp | ⬜ | [Checklist trước khi nộp](PHAN_CONG.md#13-checklist-trước-khi-nộp) |
+| Bảng phân công cuối kỳ | 🟡 | [BangPhanCong.tex](../bao_cao/bang_phan_cong/BangPhanCong.tex); còn tỷ lệ hoàn thành |
+| Soát hình thức, xuất PDF, nén, nộp | ⬜ | Chạy `python tools/kiem_tra.py --nop-bai` rồi xem [checklist trước khi nộp](PHAN_CONG.md#13-checklist-trước-khi-nộp) |
 
 ## Đang chờ
 

@@ -355,9 +355,7 @@ Luận văn có 5 chương, slide quy định Đặt vấn đề + 4 chương. D
 
 ### 4.6 Bảng tổng hợp điểm (Minh cập nhật)
 
-Mỗi người gửi điểm cho Minh khi xong bản nháp; Minh nhập bảng và kiểm lại phép tính.
-
-**Bảng điểm đang dùng: [BANG_DIEM.md](BANG_DIEM.md).** Không ghi điểm vào file này.
+**Bảng điểm: [BANG_DIEM.md](BANG_DIEM.md), tự sinh từ các file LaTeX.** Muốn đổi điểm thì sửa trong file `.tex` của mình.
 
 ## 5. Bảng cân đối khối lượng nội dung
 
@@ -613,7 +611,7 @@ Hai loại công trình có hai bộ tiêu chí khác nhau, nên dùng **hai fil
 |  | **Template 1 – Bài báo** | **Template 2 – Luận văn** |
 | --- | --- | --- |
 | Tên file (trong [bao_cao/template](../bao_cao/template/)) | `Template_BaiBao.tex` | `Template_LuanVan.tex` |
-| Dùng cho | 4 báo cáo, mỗi người một file | 1 báo cáo, cả nhóm điền chung một file |
+| Dùng cho | 4 báo cáo, mỗi người một thư mục | 1 báo cáo, chia file riêng cho từng người ([bao_cao/README.md](../bao_cao/README.md)) |
 | Tiêu chí | 39 tiêu chí, phần I–IV (Mục 4.1) | 39 tiêu chí, 7 bước (Mục 4.4) |
 | Các cột | STT · Tiêu chí đánh giá · Lý giải dựa vào nội dung bài báo · Đánh giá · Điểm | Mã · Tiêu chí · Đối chiếu với nội dung luận văn · Đánh giá · Điểm |
 | Dòng đặc biệt | 5 dòng tiêu đề nhóm (I.5, I.6, II.2, II.6, II.8) ghi trung bình mục con; dòng điểm trung bình cuối mỗi phần | 7 dòng tên bước, có nhận xét chung và điểm trung bình bước |
@@ -648,7 +646,7 @@ Ai viết phần nào: xem Mục 6.3.
 
 ### 8.3 Định dạng chung cho cả hai template
 
-- Times New Roman 13, giãn dòng 1,5; trang bìa khổ dọc, bảng đánh giá khổ ngang (giống bài lab cá nhân trước).
+- Times New Roman 13, giãn dòng 1,5 (trong bảng 1,2); trang bìa khổ dọc, bảng đánh giá khổ ngang (giống bài lab cá nhân trước).
 - Mỗi dòng tiêu chí có lý giải khoảng 3–8 dòng, kèm vị trí dẫn chứng.
 - Cột Điểm căn giữa, in đậm; điểm trung bình ghi 2 chữ số thập phân, dùng dấu phẩy.
 - Bảng, hình đánh số và có chú thích; thuật ngữ thống nhất trong cả 5 báo cáo.
@@ -656,12 +654,12 @@ Ai viết phần nào: xem Mục 6.3.
 
 ### 8.4 Kiểm tra template trước khi gửi nhóm
 
-- [ ]  Template 1 đủ 39 dòng chấm điểm (I: 15, II: 14, III: 9, IV: 1) và 5 dòng tiêu đề nhóm
-- [ ]  Template 2 đủ 39 dòng chấm điểm (6, 5, 3, 4, 6, 5, 10) và 7 dòng tên bước
-- [ ]  Cả hai có cột Điểm, dòng điểm trung bình, bảng tổng hợp và bảng thang điểm
-- [ ]  Dòng tiêu đề của bảng tự lặp lại khi sang trang; bìa khổ dọc, bảng khổ ngang
-- [ ]  Các dòng trong Template 2 có ghi chú tạm ai phụ trách (A, B, C, D), xóa trước khi nộp
-- [ ]  Đã xuất thử PDF, không vỡ bảng hay lỗi font tiếng Việt
+- [ ] Template 1 đủ 39 dòng chấm điểm (I: 15, II: 14, III: 9, IV: 1) và 5 dòng tiêu đề nhóm
+- [ ] Template 2 đủ 39 dòng chấm điểm (6, 5, 3, 4, 6, 5, 10) và 7 dòng tên bước
+- [ ] Cả hai có cột Điểm, dòng điểm trung bình, bảng tổng hợp và bảng thang điểm
+- [ ] Dòng tiêu đề của bảng tự lặp lại khi sang trang; bìa khổ dọc, bảng khổ ngang
+- [ ] Mỗi file luận văn ghi rõ người phụ trách ở phần chú thích đầu file (không in ra PDF)
+- [ ] Đã xuất thử PDF, không vỡ bảng hay lỗi font tiếng Việt
 
 ## 9. Sổ phát hiện chung (luận văn)
 
@@ -712,17 +710,17 @@ Vòng đọc chéo: A (Đức Anh) đọc báo cáo của B (Minh), B đọc c�
 
 ## 13. Checklist trước khi nộp
 
-- [ ]  Đủ 5 báo cáo, mỗi báo cáo có bản .pdf và mã nguồn LaTeX; mã nguồn sau khi giải nén biên dịch lại được
-- [ ]  Mỗi báo cáo bài báo chấm đủ 39 tiêu chí của phần I–IV
-- [ ]  Báo cáo luận văn chấm đủ 39 tiêu chí của 7 bước, có bảng tổng hợp và câu hỏi phản biện
-- [ ]  Mọi tiêu chí đều có mức đánh giá và điểm (hoặc KĐG kèm lý do)
-- [ ]  Có điểm trung bình từng phần/bước và điểm trung bình chung; đã kiểm lại phép tính
-- [ ]  Điểm trong báo cáo khớp với bảng tổng hợp ở Mục 4.6
-- [ ]  Điểm có phân hóa, khớp với lý giải; mọi nhận xét đều có dẫn chứng vị trí
-- [ ]  Số liệu đã tính lại được ghi rõ cách tính
-- [ ]  4 báo cáo bài báo đúng Template 1, báo cáo luận văn đúng Template 2; cùng kiểu trích dẫn, cùng thang điểm
-- [ ]  Đã xóa ghi chú tạm (tên người phụ trách, gợi ý điền) trong cả 5 báo cáo
-- [ ]  Mỗi báo cáo có mục khai báo dùng AI
-- [ ]  Có bảng phân công ghi rõ nhiệm vụ và tỷ lệ hoàn thành từng người
-- [ ]  Tên file đúng quy ước; thư mục đặt tên `MSSV1-MSSV2-MSSV3-MSSV4`
-- [ ]  Đã nén .zip và nộp trước hạn
+- [ ] Đủ 5 báo cáo, mỗi báo cáo có bản .pdf và mã nguồn LaTeX; mã nguồn sau khi giải nén biên dịch lại được
+- [ ] Mỗi báo cáo bài báo chấm đủ 39 tiêu chí của phần I–IV
+- [ ] Báo cáo luận văn chấm đủ 39 tiêu chí của 7 bước, có bảng tổng hợp và câu hỏi phản biện
+- [ ] Mọi tiêu chí đều có mức đánh giá và điểm (hoặc KĐG kèm lý do)
+- [ ] Có điểm trung bình từng phần/bước và điểm trung bình chung; đã kiểm lại phép tính
+- [ ] Điểm trong báo cáo khớp với bảng tổng hợp ở Mục 4.6
+- [ ] Điểm có phân hóa, khớp với lý giải; mọi nhận xét đều có dẫn chứng vị trí
+- [ ] Số liệu đã tính lại được ghi rõ cách tính
+- [ ] 4 báo cáo bài báo đúng Template 1, báo cáo luận văn đúng Template 2; cùng kiểu trích dẫn, cùng thang điểm
+- [ ] Đã xóa ghi chú tạm (tên người phụ trách, gợi ý điền) trong cả 5 báo cáo
+- [ ] Mỗi báo cáo có mục khai báo dùng AI
+- [ ] Có bảng phân công ghi rõ nhiệm vụ và tỷ lệ hoàn thành từng người
+- [ ] Tên file đúng quy ước; thư mục đặt tên `MSSV1-MSSV2-MSSV3-MSSV4`
+- [ ] Đã nén .zip và nộp trước hạn

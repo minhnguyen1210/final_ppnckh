@@ -1,0 +1,75 @@
+% !TEX program = xelatex
+% ============================================================
+%  Báo cáo đánh giá luận văn: file khung. CHỈ MINH SỬA.
+%
+%  Mỗi người chỉ sửa file trong thư mục của mình:
+%    A_DucAnh/  buoc7 (7.4-7.10, nhận xét Bước 7)
+%    B_Minh/    buoc1, buoc2 (kèm nhận xét Bước 1, 2)
+%    C_Linh/    buoc4 (4.2, 4.3, nhận xét Bước 4), buoc6 (kèm nhận xét), buoc7 (7.1-7.3)
+%    D_Loan/    buoc3, buoc5 (kèm nhận xét), buoc4 (4.1, 4.4), phan_I, phan_V
+%    và cau_hoi, nguon_ai trong mỗi thư mục.
+%  Bảng tự xếp đúng thứ tự 1.1 đến 7.10, không phụ thuộc thứ tự nạp file.
+%
+%  Biên dịch: bấm nút Build trong VS Code,
+%  hoặc chạy ở thư mục gốc: python tools/build.py luan_van
+% ============================================================
+\documentclass[a4paper]{article}
+\makeatletter\def\input@path{{../chung/}}\makeatother
+\usepackage{nhom}
+\input{thong_tin_chung}
+\input{tieu_chi_luan_van}
+\hypersetup{pdftitle={Báo cáo đánh giá luận văn}}
+
+% Nạp điểm và nhận xét của 4 người
+\input{B_Minh/buoc1}% có nhận xét chung Bước 1
+\input{B_Minh/buoc2}% có nhận xét chung Bước 2
+\input{D_Loan/buoc3}% có nhận xét chung Bước 3
+\input{C_Linh/buoc4}% có nhận xét chung Bước 4
+\input{D_Loan/buoc4}
+\input{D_Loan/buoc5}% có nhận xét chung Bước 5
+\input{C_Linh/buoc6}% có nhận xét chung Bước 6
+\input{A_DucAnh/buoc7}% có nhận xét chung Bước 7
+\input{C_Linh/buoc7}
+
+% Câu hỏi phản biện, nguồn tham khảo, khai báo AI
+\nguon{luanvan}{\emph{Xây dựng mô hình nhận dạng sinh trắc học dựa trên tín hiệu nhịp tim quang học}, luận văn thạc sĩ, Trường Đại học Công nghệ Thông tin, 2026.}
+\input{A_DucAnh/cau_hoi}
+\input{A_DucAnh/nguon_ai}
+\input{B_Minh/cau_hoi}
+\input{B_Minh/nguon_ai}
+\input{C_Linh/cau_hoi}
+\input{C_Linh/nguon_ai}
+\input{D_Loan/cau_hoi}
+\input{D_Loan/nguon_ai}
+
+\begin{document}
+\TrangBia{BÁO CÁO PHÂN TÍCH VÀ\\ ĐÁNH GIÁ LUẬN VĂN}{Xây dựng mô hình nhận dạng sinh trắc học dựa trên tín hiệu nhịp tim quang học}
+
+\renewcommand\thesection{\Roman{section}}
+\section{Thông tin chung và tóm tắt luận văn}
+\input{D_Loan/phan_I}
+
+\section{Tiêu chí, thang điểm và cách hiểu}
+\input{phan_II}
+
+\TrangNgang
+\section{Đánh giá chi tiết theo 7 bước}
+\BangDanhGia{Đánh giá luận văn theo 39 tiêu chí}{Tiêu chí}{Đối chiếu với nội dung luận văn}
+
+\clearpage
+\section{Tổng hợp theo 7 bước}
+\BangTongHop{Tổng hợp điểm và việc cần sửa chính}
+\TrangDoc
+
+\section{Kết luận}
+\input{D_Loan/phan_V}
+
+\section{Câu hỏi phản biện cho tác giả}
+\InCauHoi
+
+\InTaiLieu
+
+\section*{Khai báo sử dụng AI}
+\input{khai_bao_ai}
+\InKhaiBaoAI
+\end{document}

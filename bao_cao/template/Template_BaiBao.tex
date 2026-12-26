@@ -1,0 +1,88 @@
+% !TEX program = xelatex
+% ============================================================
+%  TEMPLATE 1: báo cáo đánh giá bài báo.
+%  File này để XEM CÁCH VIẾT. Khi làm bài, viết vào
+%  bao_cao/paper_0X/noi_dung/, không viết ở đây.
+%  Nội dung bên dưới là ví dụ minh họa, không phải đánh giá thật.
+% ============================================================
+\documentclass[a4paper]{article}
+\makeatletter\def\input@path{{../chung/}}\makeatother
+\usepackage{nhom}
+\input{thong_tin_chung}
+\input{tieu_chi_bai_bao}
+\hypersetup{pdftitle={Template đánh giá bài báo}}
+
+% ---- Nhận xét chung của một phần: 1-2 câu ----
+\begin{nhanxet}{I}
+Ví dụ: chủ đề có giá trị, nhưng phần thực nghiệm còn thiếu độ lệch chuẩn.
+\end{nhanxet}
+
+% ---- Một tiêu chí bình thường: mã, điểm, rồi lý giải ----
+\begin{tieuchi}{I.1}{4}
+\dat Ví dụ: bài toán được nêu rõ ở mục 1 (tr. 2), kèm lý do vì sao khó: "dữ liệu huấn luyện ít và lệch nhóm tuổi". Tác giả dẫn các công trình gần đây để cho thấy vấn đề còn mở \cite{baibao}.
+
+\chuadat Ví dụ: chưa nói chủ đề này khác gì so với hướng gần nhất (tr. 3).
+\end{tieuchi}
+
+% ---- Nhiều ý thì dùng \y ở đầu mỗi đoạn ----
+\begin{tieuchi}{I.2}{3}
+\dat Ví dụ: có mục Related Work riêng, chia thành ba hướng (tr. 3--4).
+
+\chuadat Ví dụ: phần tổng quan còn hai điểm yếu:
+
+\y Chủ yếu liệt kê, chưa so sánh ưu và nhược điểm giữa các hướng.
+
+\y Không nhắc tới nhóm phương pháp công bố trong hai năm gần nhất.
+\end{tieuchi}
+
+% ---- Số liệu tính lại: ghi luôn cách tính. Dấu phần trăm gõ \% ----
+\begin{tieuchi}{I.3}{2}
+\chuadat Ví dụ: tóm tắt nói sai số giảm 20\%, nhưng tính lại từ Table 2 (tr. 7) chỉ được $(5{,}0-4{,}4)/5{,}0 = 12\%$.
+\end{tieuchi}
+
+% ---- Không đủ căn cứ để chấm: dùng KDG và nêu lý do ----
+\begin{tieuchi}{I.4}{KDG}
+Ví dụ: phần này nằm trong phụ lục, nhưng file không có phụ lục nên không kiểm chứng được.
+\end{tieuchi}
+
+% ---- Dòng tiêu đề nhóm: chỉ viết nhận xét, điểm tự tính từ mục con ----
+\begin{nhanxet}{I.5}
+Ví dụ: thực nghiệm khá đầy đủ nhưng chưa có ablation.
+\end{nhanxet}
+
+\begin{tieuchi}{I.5.1}{5}
+\dat Ví dụ: đủ cả ba trường hợp nêu ở mục tiêu, mỗi trường hợp có bảng riêng (Table 3--5, tr. 8--9).
+\end{tieuchi}
+
+\begin{tieuchi}{I.5.2}{4}
+\dat Ví dụ: có giải thích lý do chọn bộ dữ liệu (tr. 7).
+
+\chuadat Ví dụ: không giải thích tỷ lệ chia tập.
+\end{tieuchi}
+
+\nguon{baibao}{A. Nguyen and B. Tran, “Tên bài báo ví dụ,” \emph{Tên tạp chí}, vol. 1, no. 2, pp. 1--10, 2024.}
+\khaibaoai{Ví dụ: tên công cụ, phiên bản}{Gợi ý các điểm cần soi}{Mở bản gốc kiểm lại từng trang và tự tính lại số liệu}
+
+\begin{document}
+\TrangBia{BÁO CÁO PHÂN TÍCH VÀ\\ ĐÁNH GIÁ BÀI BÁO KHOA HỌC}{Tên bài báo được đánh giá (template)}
+
+\section{Thang điểm và cách tính}
+\input{thang_diem}
+
+\TrangNgang
+\section{Đánh giá chi tiết}
+\BangDanhGia{Đánh giá bài báo theo 39 tiêu chí}{Tiêu chí đánh giá}{Lý giải dựa vào nội dung bài báo}
+\TrangDoc
+
+\section{Tổng hợp điểm}
+\BangTongHop{Tổng hợp điểm theo bốn phần}
+
+\section{Kết luận chung}
+Điểm trong câu văn cũng tự lấy từ bảng: \textbf{\DiemChung/5} (tương đương \DiemMuoi/10), xếp loại \textbf{\XepLoaiChung}. Phần I đạt \DiemPhan{I}, xếp loại \XepLoaiPhan{I}.
+
+\InTaiLieu
+
+\section*{Khai báo sử dụng AI}
+\input{khai_bao_ai}
+\InKhaiBaoAI
+\end{document}

@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Biên dịch các báo cáo LaTeX.
+
+Cách dùng (chạy ở thư mục gốc của repo):
+    python tools/build.py                 biên dịch tất cả
+    python tools/build.py paper_01        chỉ một báo cáo
+    python tools/build.py luan_van paper_02
+    python tools/build.py --xuat          biên dịch rồi chép PDF vào bao_cao/pdf (CI dùng)
+
+PDF nằm trong thư mục build/ của từng báo cáo và không đẩy lên GitHub.
+"""
+import shutil
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+GOC = Path(__file__).resolve().parent.parent / "bao_cao"
+BAO_CAO = {
+    "paper_01": "paper_01/BaoCao_Paper01.tex",
+    "paper_02": "paper_02/BaoCao_Paper02.tex",
+    "paper_03": "paper_03/BaoCao_Paper03.tex",
+    "paper_04": "paper_04/BaoCao_Paper04.tex",
+    "luan_van": "luan_van/BaoCao_LuanVan.tex",
+    "bang_phan_cong": "bang_phan_cong/BangPhanCong.tex",
+    "mau_bai_bao": "template/Template_BaiBao.tex",
+    "mau_luan_van": "template/Template_LuanVan.tex",
+}
+NOP = [k for k in BAO_CAO if not k.startswith("mau_")]
+
+
+def bien_dich(ten):
+    tex = GOC / BAO_CAO[ten]
+    lenh = ["latexmk", "-xelatex", "-interaction=nonstopmode", "-halt-on-error",
+            "-file-line-error", "-outdir=build", tex.name]
+    kq = subprocess.run(lenh, cwd=tex.parent, capture_output=True)
+    log = tex.parent / "build" / (tex.stem + ".log")
+    nd = log.read_text(encoding="utf-8", errors="replace") if log.exists() else kq.stdout.decode("utf-8", "replace")
+    dong = nd.splitlines()
+    loi = []
+    for i, d in enumerate(dong):
+        if d.startswith("! ") or (".tex:" in d and d.split(".tex:")[1][:1].isdigit()):
+            loi += dong[i:i + 4]
+        if len(loi) > 12:
+            break
+    canh_bao = [d for d in dong if "undefined" in d and "Warning" in d or "Missing character" in d]
+    return ten, kq.returncode, loi, canh_bao, tex.parent / "build" / (tex.stem + ".pdf")
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    xuat = "--xuat" in sys.argv
+    chon = [a.strip("/\\") for a in sys.argv[1:] if not a.startswith("--")] or list(BAO_CAO)
+    sai = [c for c in chon if c not in BAO_CAO]
+    if sai:
+        sys.exit(f"Không có báo cáo: {', '.join(sai)}. Chọn trong: {', '.join(BAO_CAO)}")
+    if not shutil.which("latexmk"):
+        sys.exit("Chưa cài LaTeX (không thấy lệnh latexmk). Xem docs/HUONG_DAN_LATEX.md.")
+    hong = 0
+    with ThreadPoolExecutor(max_workers=3) as nhom:
+        for ten, ma, loi, cb, pdf in nhom.map(bien_dich, chon):
+            if ma:
+                hong += 1
+                print(f"[LỖI] {ten}")
+                print("      " + "\n      ".join(loi or ["Không đọc được lỗi, xem file .log trong build/"]))
+                continue
+            print(f"[OK]  {ten}: {pdf.relative_to(GOC.parent).as_posix()}")
+            for d in sorted(set(cb))[:5]:
+                print(f"      Cảnh báo: {d.strip()}")
+            if xuat and ten in NOP:
+                (GOC / "pdf").mkdir(exist_ok=True)
+                shutil.copyfile(pdf, GOC / "pdf" / pdf.name)
+    sys.exit(1 if hong else 0)
+
+
+if __name__ == "__main__":
+    main()

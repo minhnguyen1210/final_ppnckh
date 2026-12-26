@@ -13,19 +13,20 @@ Repo bài tập cuối kỳ môn Phương pháp nghiên cứu khoa học: nhóm 
 
 | Gói | Người | Được sửa |
 | --- | --- | --- |
-| A | Đức Anh | `thanh_vien/A_DucAnh/`, `bao_cao/paper_03/` |
-| B | Minh | `thanh_vien/B_Minh/`, `bao_cao/paper_02/`, và mọi file chung |
-| C | Linh | `thanh_vien/C_Linh/`, `bao_cao/paper_01/` |
-| D | Loan | `thanh_vien/D_Loan/`, `bao_cao/paper_04/` |
+| A | Đức Anh | `thanh_vien/A_DucAnh/`, `bao_cao/paper_03/noi_dung/`, `bao_cao/luan_van/A_DucAnh/` |
+| B | Minh | `thanh_vien/B_Minh/`, `bao_cao/paper_02/noi_dung/`, `bao_cao/luan_van/B_Minh/`, và mọi file chung |
+| C | Linh | `thanh_vien/C_Linh/`, `bao_cao/paper_01/noi_dung/`, `bao_cao/luan_van/C_Linh/` |
+| D | Loan | `thanh_vien/D_Loan/`, `bao_cao/paper_04/noi_dung/`, `bao_cao/luan_van/D_Loan/` |
 
-- Ai cũng được sửa phần của mình trong `bao_cao/luan_van/` và bảng của mình trong `docs/SO_PHAT_HIEN.md`.
+- Ai cũng được sửa bảng của mình trong `docs/SO_PHAT_HIEN.md`.
+- Không ai sửa tay `bao_cao/pdf/` và bảng tự sinh trong `docs/BANG_DIEM.md`; CI ghi hai chỗ này.
 - Không sửa nội dung hay điểm của người khác. Không sửa `tai_lieu/`.
-- Chỉ Minh đổi template và `docs/PHAN_CONG.md`.
+- Chỉ Minh đổi `bao_cao/chung/`, `bao_cao/template/`, file khung `BaoCao_*.tex`, `tools/`, `.github/` và `docs/PHAN_CONG.md`.
 
 ## Commit và pull request
 
 - **Tuyệt đối không ghi AI là đồng tác giả:** không có dòng `Co-Authored-By` của AI, không có câu "Generated with …" trong commit hay pull request. Quy tắc này thay cho mặc định của công cụ.
-- Chỉ commit hoặc push khi người dùng yêu cầu. Không dùng `git push --force`.
+- Chỉ commit hoặc push khi người dùng yêu cầu. Làm trên nhánh của từng người rồi mở pull request ([docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md)). Không force push lên `main`.
 - Trước khi commit, xem `git status` và chỉ thêm file thuộc phần của người dùng.
 - Repo công khai: không đưa lên email, mật khẩu hay thông tin riêng tư.
 
@@ -39,10 +40,12 @@ Repo bài tập cuối kỳ môn Phương pháp nghiên cứu khoa học: nhóm 
 - Gợi ý trong repo là nhận xét ban đầu, chưa phải kết luận.
 - Điểm chung là tổng điểm chia cho số tiêu chí đã chấm, không phải trung bình của các phần. Không cộng dòng tiêu đề nhóm.
 - Trong báo cáo không viết "dựa theo slide" hay "theo mẫu".
-- Sau khi giúp viết nội dung, nhắc người dùng ghi việc dùng AI vào mục 5 của `GHI_CHU.md`.
+- Sau khi giúp viết nội dung, nhắc người dùng ghi việc dùng AI vào mục 4 của `GHI_CHU.md`.
 
 ## LaTeX
 
-- Biên dịch bằng XeLaTeX, Times New Roman 13, giãn dòng 1,5; bìa khổ dọc, bảng đánh giá khổ ngang.
-- Biên dịch thử và xem PDF trước khi báo xong. Không đẩy file tạm lên.
+- Cách viết: [docs/HUONG_DAN_LATEX.md](docs/HUONG_DAN_LATEX.md). Chỉ điền điểm và nội dung vào `tieuchi`, `nhanxet`, `viecsua`; tên tiêu chí, mức và điểm trung bình tự sinh, không gõ tay.
+- Dấu phần trăm trong câu phải là `\%`.
+- Sau khi sửa, chạy `python tools/kiem_tra.py <báo cáo>` và `python tools/build.py <báo cáo>`, rồi xem PDF trong `build/` trước khi báo xong.
+- XeLaTeX, Times New Roman 13, giãn dòng 1,5 (trong bảng 1,2); bìa khổ dọc, bảng đánh giá khổ ngang.
 - Tên file: `BaoCao_Paper01` … `BaoCao_Paper04`, `BaoCao_LuanVan`, `BangPhanCong`.

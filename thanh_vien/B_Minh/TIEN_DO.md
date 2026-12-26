@@ -5,32 +5,32 @@ Bạn tự cập nhật trang này. Xong việc nào thì đổi `- [ ]` thành 
 ## Báo cáo Bài 2
 
 - [ ] Đọc hết bài gốc
-- [ ] Phần I: 15 tiêu chí có lý giải và điểm
-- [ ] Phần II: 14 tiêu chí
-- [ ] Phần III: 9 tiêu chí
-- [ ] Phần IV: 1 tiêu chí
-- [ ] Tóm tắt nội dung bằng lời của mình (½–1 trang)
-- [ ] Tính điểm trung bình, viết kết luận và khuyến nghị
-- [ ] Tài liệu tham khảo và khai báo AI
-- [ ] Gửi điểm cho Minh
+- [ ] Phần I: 15 tiêu chí (`2_phan_I.tex`)
+- [ ] Phần II: 14 tiêu chí (`3_phan_II.tex`)
+- [ ] Phần III và IV: 10 tiêu chí (`4_phan_III_IV.tex`)
+- [ ] Thông tin công trình và tóm tắt (`1_thong_tin_tom_tat.tex`)
+- [ ] Kết luận và khuyến nghị (`5_ket_luan.tex`)
+- [ ] Tài liệu tham khảo và khai báo AI (`6_tai_lieu_ai.tex`)
+- [ ] PR đã được merge, PDF không còn chữ đỏ
 
 ## Luận văn
 
 - [ ] Đọc lướt toàn bộ, đọc kỹ Mở đầu, Chương 1 và 2
-- [ ] Tiêu chí 1.1
-- [ ] Tiêu chí 1.2
-- [ ] Tiêu chí 1.3
-- [ ] Tiêu chí 1.4
-- [ ] Tiêu chí 1.5
-- [ ] Tiêu chí 1.6
-- [ ] Tiêu chí 2.1
-- [ ] Tiêu chí 2.2
-- [ ] Tiêu chí 2.3
-- [ ] Tiêu chí 2.4
-- [ ] Tiêu chí 2.5
+- [ ] Tiêu chí 1.1 (`buoc1.tex`)
+- [ ] Tiêu chí 1.2 (`buoc1.tex`)
+- [ ] Tiêu chí 1.3 (`buoc1.tex`)
+- [ ] Tiêu chí 1.4 (`buoc1.tex`)
+- [ ] Tiêu chí 1.5 (`buoc1.tex`)
+- [ ] Tiêu chí 1.6 (`buoc1.tex`)
+- [ ] Tiêu chí 2.1 (`buoc2.tex`)
+- [ ] Tiêu chí 2.2 (`buoc2.tex`)
+- [ ] Tiêu chí 2.3 (`buoc2.tex`)
+- [ ] Tiêu chí 2.4 (`buoc2.tex`)
+- [ ] Tiêu chí 2.5 (`buoc2.tex`)
 - [ ] Nhận xét chung và việc cần sửa chính của Bước 1 và Bước 2
+- [ ] Nguồn và khai báo AI (`nguon_ai.tex`)
 - [ ] Ghi phát hiện vào sổ chung
-- [ ] 2–3 câu hỏi phản biện
+- [ ] 2–3 câu hỏi phản biện (`cau_hoi.tex`)
 
 ## Đọc chéo và vấn đáp
 
