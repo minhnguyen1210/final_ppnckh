@@ -5,10 +5,12 @@ Cách dùng (chạy ở thư mục gốc của repo):
     python tools/build.py                 biên dịch tất cả
     python tools/build.py paper_01        chỉ một báo cáo
     python tools/build.py luan_van paper_02
-    python tools/build.py --xuat          biên dịch rồi chép PDF vào bao_cao/pdf (CI dùng)
+    python tools/build.py --xuat          (Minh) biên dịch tất cả, chép PDF vào bao_cao/pdf
+                                          và cập nhật docs/BANG_DIEM.md
 
 PDF nằm trong thư mục build/ của từng báo cáo và không đẩy lên GitHub.
 """
+import os
 import shutil
 import subprocess
 import sys
@@ -60,6 +62,10 @@ def main():
         sys.exit(f"Không có báo cáo: {', '.join(sai)}. Chọn trong: {', '.join(BAO_CAO)}")
     if not shutil.which("latexmk"):
         sys.exit("Chưa cài LaTeX (không thấy lệnh latexmk). Xem docs/HUONG_DAN_LATEX.md.")
+    if xuat:
+        # Cố định thời gian trong PDF để file chỉ đổi khi nội dung đổi
+        gio = subprocess.run(["git", "log", "-1", "--format=%ct", "--", "bao_cao", ":!bao_cao/pdf"], cwd=GOC.parent, capture_output=True, text=True).stdout.strip()
+        os.environ.update(SOURCE_DATE_EPOCH=gio or "0", FORCE_SOURCE_DATE="1")
     hong = 0
     with ThreadPoolExecutor(max_workers=3) as nhom:
         for ten, ma, loi, cb, pdf in nhom.map(bien_dich, chon):
@@ -74,6 +80,9 @@ def main():
             if xuat and ten in NOP:
                 (GOC / "pdf").mkdir(exist_ok=True)
                 shutil.copyfile(pdf, GOC / "pdf" / pdf.name)
+    if xuat and not hong:
+        subprocess.run([sys.executable, str(GOC.parent / "tools/kiem_tra.py"), "--bang-diem"], stdout=subprocess.DEVNULL)
+        print("Đã cập nhật bao_cao/pdf/ và docs/BANG_DIEM.md")
     sys.exit(1 if hong else 0)
 
 

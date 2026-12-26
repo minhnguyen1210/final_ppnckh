@@ -53,8 +53,8 @@ Ai cũng xem được repo. Không đưa lên email, số điện thoại, mật
 | 26/12/2026 | Nộp PDF và mã nguồn LaTeX (`.zip`), không cần `.docx` như đề ghi | Giảng viên đồng ý, Minh báo lại |
 | 26/12/2026 | Repo để công khai | Minh |
 | 26/12/2026 | Phần chữ giãn dòng 1,5, trong bảng 1,2 | Minh |
-| 26/12/2026 | PDF tự build và ghi thẳng vào `main`, thư mục `bao_cao/pdf/` | Minh |
+| 26/12/2026 | CI chỉ kiểm tra PR, không tự commit. Minh cập nhật PDF chung trong `bao_cao/pdf/` | Minh |
 | 26/12/2026 | Commit và pull request không ghi AI là đồng tác giả | Minh |
-| 26/12/2026 | Mọi thay đổi qua pull request, không ai push thẳng lên `main` | Minh |
+| 26/12/2026 | Mỗi người tự tạo nhánh và PR; Minh đọc lại rồi mới merge; không ai push thẳng lên `main` | Minh |
 | 26/12/2026 | Bài 3 đã đăng chính thức trên IEEE TIFS, không còn là bản thảo ([TRA_CUU.md](TRA_CUU.md)) | Đã đối chiếu Crossref và arXiv |
 | 26/12/2026 | Sửa gợi ý Bài 2: DFT-Net có được mô tả trong bài, dưới tên "DR-Net" (tr. 8) | Đã đối chiếu bản gốc |

@@ -1,12 +1,11 @@
-name: Báo cáo LaTeX
+# CI chỉ kiểm tra pull request và biên dịch thử PDF.
+# Không commit, không ghi gì vào repo.
+name: Kiểm tra báo cáo
 
 on:
   pull_request:
     branches: [main]
     types: [opened, synchronize, reopened, edited]
-  push:
-    branches: [main]
-    paths: ["bao_cao/**", "tools/**", ".github/workflows/bao-cao.yml", "!bao_cao/pdf/**"]
   workflow_dispatch:
     inputs:
       nop_bai:
@@ -14,101 +13,60 @@ on:
         type: boolean
         default: false
 
+permissions:
+  contents: read
+
 concurrency:
   group: bao-cao-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
-
-permissions:
-  contents: write        # đẩy PDF và bảng điểm lên main
-  pull-requests: write   # bình luận kết quả vào PR
+  cancel-in-progress: true
 
 jobs:
-  kiem-tra-va-build:
+  kiem-tra:
     name: Kiểm tra và build PDF
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
-    env:
-      GH_TOKEN: ${{ github.token }}
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Kiểm tra nội dung
-        id: kiem_tra
         env:
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}
           PR_NOI_DUNG: ${{ github.event.pull_request.body }}
-          BASE: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+          BASE: ${{ github.base_ref }}
           HEAD: ${{ github.event.pull_request.head.sha }}
           NOP_BAI: ${{ inputs.nop_bai }}
         run: |
-          tham_so=(--bao-cao ket_qua.md)
-          if [ -n "$BASE" ]; then tham_so+=(--pr "$BASE" "$HEAD"); fi
+          tham_so=()
+          if [ -n "$BASE" ]; then tham_so+=(--pr "origin/$BASE" "$HEAD"); fi
           if [ "$NOP_BAI" = "true" ]; then tham_so+=(--nop-bai); fi
-          ma=0; python3 tools/kiem_tra.py "${tham_so[@]}" || ma=$?
-          cat ket_qua.md >> "$GITHUB_STEP_SUMMARY"
-          echo "ma=$ma" >> "$GITHUB_OUTPUT"
+          python3 tools/kiem_tra.py "${tham_so[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Cài LaTeX và phông chữ
+        if: ${{ !cancelled() }}
         run: |
           echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends latexmk texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-liberation poppler-utils
-          # Times New Roman tải từ SourceForge, đôi khi lỗi mạng: thử lại, không được thì dùng Liberation Serif
-          for lan in 1 2 3; do
-            sudo apt-get install -y -qq --reinstall ttf-mscorefonts-installer || true
-            fc-cache -f
-            if fc-list | grep -q "Times New Roman"; then break; fi
-            sleep 10
-          done
-          fc-list | grep -q "Times New Roman" || echo "::warning::Không tải được Times New Roman, PDF dùng Liberation Serif (cùng độ rộng chữ)."
+          sudo apt-get install -y -qq --no-install-recommends latexmk texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-liberation
+          # Không tải được Times New Roman thì template tự dùng Liberation Serif (cùng độ rộng chữ)
+          sudo apt-get install -y -qq ttf-mscorefonts-installer || true
 
       - name: Biên dịch
-        id: build
+        if: ${{ !cancelled() }}
         run: |
-          export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- bao_cao ':!bao_cao/pdf')
-          export FORCE_SOURCE_DATE=1
-          ma=0; python3 tools/build.py --xuat > build.txt 2>&1 || ma=$?
-          cat build.txt
-          { echo; echo "### Biên dịch"; echo; echo '```text'; cat build.txt; echo '```'; } | tee -a ket_qua.md >> "$GITHUB_STEP_SUMMARY"
-          echo "ma=$ma" >> "$GITHUB_OUTPUT"
+          { echo; echo "### Biên dịch"; echo; echo '```text'; } >> "$GITHUB_STEP_SUMMARY"
+          ma=0; python3 tools/build.py | tee -a "$GITHUB_STEP_SUMMARY" || ma=$?
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          exit $ma
 
-      - name: Lưu PDF để xem thử
-        id: luu
+      - name: Đính kèm PDF để xem thử
+        if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v7
         with:
           name: PDF
-          path: bao_cao/pdf/*.pdf
+          path: bao_cao/*/build/*.pdf
           retention-days: 14
-          if-no-files-found: warn
-
-      - name: Bình luận vào PR
-        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
-        env:
-          LINK: ${{ steps.luu.outputs.artifact-url }}
-          SO_PR: ${{ github.event.pull_request.number }}
-        run: |
-          { echo; echo "[Tải PDF của PR này]($LINK)"; } >> ket_qua.md
-          gh pr comment "$SO_PR" --body-file ket_qua.md --edit-last --create-if-none
-
-      - name: Dừng nếu có lỗi
-        if: steps.kiem_tra.outputs.ma != '0' || steps.build.outputs.ma != '0'
-        run: |
-          echo "::error::Có lỗi phải sửa, xem phần Kết quả kiểm tra."
-          exit 1
-
-      - name: Cập nhật PDF và bảng điểm trên main
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        run: |
-          python3 tools/kiem_tra.py --bang-diem > /dev/null || true
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add bao_cao/pdf docs/BANG_DIEM.md
-          if git diff --cached --quiet; then echo "PDF và bảng điểm không đổi."; exit 0; fi
-          git commit -q -m "Tự động cập nhật PDF và bảng điểm [skip ci]"
-          for lan in 1 2 3; do
-            if git push -q origin HEAD:main; then exit 0; fi
-            git pull -q --rebase origin main
-          done
-          echo "::error::Không đẩy được PDF lên main."; exit 1

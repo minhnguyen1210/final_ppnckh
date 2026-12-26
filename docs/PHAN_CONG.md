@@ -355,7 +355,7 @@ Luận văn có 5 chương, slide quy định Đặt vấn đề + 4 chương. D
 
 ### 4.6 Bảng tổng hợp điểm (Minh cập nhật)
 
-**Bảng điểm: [BANG_DIEM.md](BANG_DIEM.md), tự sinh từ các file LaTeX.** Muốn đổi điểm thì sửa trong file `.tex` của mình.
+**Bảng điểm: [BANG_DIEM.md](BANG_DIEM.md), lấy từ các file LaTeX.** Muốn đổi điểm thì sửa trong file `.tex` của mình.
 
 ## 5. Bảng cân đối khối lượng nội dung
 

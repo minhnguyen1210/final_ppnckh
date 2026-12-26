@@ -5,7 +5,7 @@ Cách dùng (chạy ở thư mục gốc của repo):
     python tools/kiem_tra.py                    kiểm tra tất cả
     python tools/kiem_tra.py paper_01           chỉ một báo cáo
     python tools/kiem_tra.py --nop-bai          chế độ nghiêm: cảnh báo cũng tính là lỗi
-    python tools/kiem_tra.py --bang-diem        ghi điểm vào docs/BANG_DIEM.md (CI dùng)
+    python tools/kiem_tra.py --bang-diem        ghi điểm vào docs/BANG_DIEM.md
     python tools/kiem_tra.py --pr origin/main HEAD   kiểm tra thêm file và commit của một PR
 
 LỖI thì không merge được. CẢNH BÁO là việc còn phải làm.
@@ -248,9 +248,6 @@ def kiem_pr(goc, dinh):
             kq.loi.append("Đã sửa file của người khác: " + ", ".join(f"`{f}`" for f in files if chu(f) not in (None, goi)) + ".")
         elif not goi and len(cac_goi) > 1:
             kq.loi.append("Một PR chỉ nên có file của một người, PR này đụng tới: " + ", ".join(GOI[g]["ten"] for g in sorted(cac_goi)) + ".")
-    pdf = [f for f in files if f.startswith("bao_cao/pdf/")]
-    if pdf:
-        kq.loi.append("Không đẩy file trong `bao_cao/pdf/`; CI tự tạo các file này.")
     tam = [f for f in files if re.search(r"\.(aux|log|toc|out|fls|fdb_latexmk|xdv|synctex.*)$", f) or "/build/" in f]
     if tam:
         kq.loi.append("Có file tạm của LaTeX: " + ", ".join(f"`{f}`" for f in tam[:5]) + ".")

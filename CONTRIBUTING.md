@@ -5,9 +5,9 @@
 ## 1. Mọi thay đổi đều qua pull request
 
 - **Không push thẳng lên `main`.** Kể cả nhóm trưởng, kể cả sửa một chữ.
-- Làm trên nhánh của mình (`ducanh`, `minh`, `linh`, `loan`), đẩy lên, rồi mở pull request vào `main`.
-- Chờ GitHub kiểm tra xong. **Chỉ merge khi có dấu xanh.** Minh là người merge, bằng kiểu *Create a merge commit*.
-- Chỉ `github-actions[bot]` được ghi thẳng vào `main`, để cập nhật PDF và bảng điểm.
+- Mỗi người tự tạo nhánh của mình (`ducanh`, `linh`, `loan`, `minh`), đẩy lên, rồi tự mở pull request vào `main`.
+- GitHub tự kiểm tra PR. **Phải có dấu xanh.**
+- Minh đọc lại rồi mới merge. Không ai tự merge PR của mình.
 
 Từng bước: [docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md).
 

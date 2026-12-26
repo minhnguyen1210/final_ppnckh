@@ -49,7 +49,7 @@ Xem ví dụ đầy đủ ở [Template_BaiBao.tex](../bao_cao/template/Template
 
 ## Xem PDF
 
-**Không cài gì:** đẩy bài lên và mở pull request. Sau vài phút, GitHub bình luận vào PR kèm link tải PDF.
+**Không cài gì:** mở pull request, đợi khoảng 2 phút rồi tải PDF trong phần Summary của lần kiểm tra ([cách xem](HUONG_DAN_GIT.md#đọc-kết-quả-kiểm-tra-trên-pr)).
 
 **Trên máy** (nhanh hơn, nên dùng nếu viết nhiều):
 

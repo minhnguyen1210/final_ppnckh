@@ -1,6 +1,6 @@
 # Hướng dẫn dùng repo
 
-**Không ai push thẳng lên `main`.** Mỗi người làm trên nhánh của mình, xong một phần thì mở **pull request** (viết tắt PR, nghĩa là xin gộp phần của mình vào bản chung). GitHub tự kiểm tra và build PDF, rồi Minh merge.
+**Không ai push thẳng lên `main`.** Mỗi người tự tạo một nhánh mới, viết trên nhánh đó, xong một phần thì tự mở **pull request** (viết tắt PR, nghĩa là xin gộp phần của mình vào bản chung). GitHub kiểm tra, Minh đọc lại rồi mới merge.
 
 | Người | Tên nhánh |
 | --- | --- |
@@ -70,20 +70,27 @@ Sau đó mở trang repo trên GitHub, bấm **Compare & pull request**, rồi *
 
 ## Đọc kết quả kiểm tra trên PR
 
-Khoảng 2 phút sau khi mở PR, GitHub bình luận bảng kết quả và link tải PDF.
+Khoảng 2 phút sau khi mở PR, cuối trang PR hiện kết quả **Kiểm tra và build PDF**. Bấm vào đó, chọn **Summary** ở góc trái: trang này có bảng kết quả, danh sách lỗi và file **PDF** để tải về ở cuối trang.
 
-- Dấu ✅: không có lỗi, Minh merge được. Cảnh báo vẫn có thể còn, đó là việc chưa làm xong.
-- Dấu ❌: xem mục **Lỗi** và **Biên dịch** trong bình luận, sửa rồi đẩy lại. Không merge khi còn đỏ.
-
-Sau khi merge, PDF trong `bao_cao/pdf/` và `docs/BANG_DIEM.md` tự cập nhật bằng một commit của `github-actions[bot]`. Vì vậy luôn lấy bản mới trước khi làm tiếp.
+- Dấu ✅: không có lỗi. Cảnh báo vẫn có thể còn, đó là việc chưa làm xong.
+- Dấu ❌: xem mục **Lỗi** và **Biên dịch**, sửa rồi đẩy lại trên cùng nhánh.
 
 ## Dành cho Minh: cách merge
 
-1. Mở PR, xem bình luận của CI: phải có dấu xanh.
-2. Mở PDF đính kèm xem phần vừa viết.
+1. Mở PR: phải có dấu xanh. Đọc tab **Files changed** và PDF trong phần Summary.
+2. Bấm **Review changes**, chọn **Approve**. Cần sửa thì chọn **Request changes** và ghi rõ.
 3. Bấm mũi tên cạnh nút merge, chọn **Create a merge commit**. Không dùng *Squash* hay *Rebase*, vì nhánh của người viết sẽ lệch với `main` và lần sau dễ xung đột.
 
-Minh cũng làm trên nhánh `minh` và mở PR như mọi người.
+Minh cũng làm trên nhánh `minh` và mở PR như mọi người. GitHub không cho tự duyệt PR của mình, nên với PR của Minh thì tích ô cho phép bỏ qua duyệt rồi merge.
+
+Khi muốn cập nhật PDF và bảng điểm chung, chạy trên nhánh `minh` rồi mở PR:
+
+```bash
+git pull --rebase origin main
+python tools/build.py --xuat
+git add bao_cao/pdf docs/BANG_DIEM.md
+git commit -m "Cập nhật PDF và bảng điểm"
+```
 
 ## Khi gặp lỗi
 
