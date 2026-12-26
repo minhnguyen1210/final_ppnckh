@@ -19,7 +19,7 @@
 > 2. **Mục 3:** đọc phần giới thiệu bài của mình, rồi đọc file gốc.
 > 3. **Mục 4:** đọc tiêu chí bài báo (4.1), thang điểm và cách tính trung bình (4.2), tiêu chí luận văn (4.4).
 > 4. **Mục 7:** mở gói của mình để xem nhiệm vụ và các điểm cần soi. Đây chỉ là gợi ý, phải tự kiểm lại trong bản gốc.
-> 5. **Mục 8:** Minh gửi hai template riêng cho bài báo và luận văn. Chờ template rồi mới dàn trang; trong lúc chờ cứ đọc bài và ghi nháp ý theo từng tiêu chí.
+> 5. **Mục 8:** cấu trúc hai template. File của từng người đã có sẵn ở [bao_cao](../bao_cao/README.md); cách điền ở [HUONG_DAN_LATEX.md](HUONG_DAN_LATEX.md).
 >
 > **Việc chung** (điều phối, tổng hợp điểm, bảng phân công, bộ câu hỏi vấn đáp, soát hình thức, xuất file, nộp) do Minh làm, không tính vào 25% (Mục 5.3).
 
@@ -446,8 +446,8 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 | III. Đánh giá chi tiết: bảng 39 tiêu chí theo 7 bước, mỗi bước có dòng nhận xét chung và điểm trung bình | 4 người điền dòng của mình; nhận xét chung theo Mục 6.1 |
 | IV. Tổng hợp theo 7 bước: Bước · Điểm TB · Xếp loại · Việc cần sửa chính | Người viết nhận xét chung của bước ghi việc cần sửa chính; Minh tính điểm và ghép |
 | V. Kết luận: điểm trung bình chung, xếp loại, điểm mạnh, hạn chế, tính lặp của quy trình | Cả nhóm chốt ở buổi họp luận văn, D viết |
-| VI. Câu hỏi phản biện cho tác giả | Mỗi người gửi 2–3 câu; cả nhóm chọn ở buổi họp luận văn, Minh ghép |
-| Tài liệu tham khảo, khai báo dùng AI | Mỗi người gửi nguồn mình đã dùng và việc mình đã dùng AI; Minh ghép |
+| VI. Câu hỏi phản biện cho tác giả | Mỗi người viết 2–3 câu vào `cau_hoi.tex` của mình; cả nhóm chọn ở buổi họp luận văn |
+| Tài liệu tham khảo, khai báo dùng AI | Mỗi người ghi nguồn và việc đã dùng AI vào `nguon_ai.tex` của mình |
 
 ## 7. Nhiệm vụ chi tiết từng gói
 
