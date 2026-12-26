@@ -444,7 +444,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 | I. Thông tin chung và tóm tắt luận văn (bằng lời của nhóm) | D |
 | II. Tiêu chí, thang điểm, cách hiểu các bước với một luận văn đã hoàn thành | Minh đưa sẵn vào Template 2, lấy từ Mục 4.2 và 4.4 |
 | III. Đánh giá chi tiết: bảng 39 tiêu chí theo 7 bước, mỗi bước có dòng nhận xét chung và điểm trung bình | 4 người điền dòng của mình; nhận xét chung theo Mục 6.1 |
-| IV. Tổng hợp theo 7 bước: Bước · Điểm TB · Xếp loại · Việc cần sửa chính | Người viết nhận xét chung của bước ghi việc cần sửa chính; Minh tính điểm và ghép |
+| IV. Tổng hợp theo 7 bước: Bước · Điểm TB · Xếp loại · Việc cần sửa chính | Người viết nhận xét chung của bước ghi việc cần sửa chính; điểm tự tính |
 | V. Kết luận: điểm trung bình chung, xếp loại, điểm mạnh, hạn chế, tính lặp của quy trình | Cả nhóm chốt ở buổi họp luận văn, D viết |
 | VI. Câu hỏi phản biện cho tác giả | Mỗi người viết 2–3 câu vào `cau_hoi.tex` của mình; cả nhóm chọn ở buổi họp luận văn |
 | Tài liệu tham khảo, khai báo dùng AI | Mỗi người ghi nguồn và việc đã dùng AI vào `nguon_ai.tex` của mình |
@@ -480,7 +480,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 - 7.5: LV 5.2 nêu 7 hạn chế, viết thẳng thắn (điểm mạnh), gồm cả việc chưa chạy lặp và chưa kiểm định; nhưng cách chia dữ liệu lẽ ra phải nằm ở Chương 3. Hướng phát triển ở LV 5.3 bám sát các hạn chế.
 - 7.6: không có trang Tóm tắt, không có Phụ lục (đối chiếu Mục 4.5).
 - 7.7: đánh số mục Chương 4 bị trùng (4.1, 4.2, 4.1, 4.2, 4.3, 4.4); Bảng 4.3, 4.4, 4.6 thực chất là hình; danh sách hình chỉ có 1 hình; tiêu đề đầu trang của trang 67 (Danh mục công bố) ghi nhầm "CHƯƠNG 4. MÔ HÌNH ĐỀ XUẤT VÀ THỰC NGHIỆM"; danh mục viết tắt thiếu nhiều từ.
-- 7.8: lỗi chính tả "PPG-Dialia", "tính hiệu", "quan học", "Contrasitve", "Triple Loss", "Regresion", "bộ dữ được giới thiệu" (tr. 28), "được được accepted" (tr. 67); dấu thập phân lúc chấm (Chương 4) lúc phẩy (Chương 5).
+- 7.8: lỗi chính tả "PPG-Dialia" (tr. 9, 50, 51), "tính hiệu" (tr. 10, 27, 64), "quan học" (tr. 10, 27), "Contrasitve", "Triple Loss", "Regresion" (tr. 15), "bộ dữ được giới thiệu" (tr. 28), "được được accepted" (tr. 67); dấu thập phân lúc chấm (Chương 4) lúc phẩy (Chương 5).
 - 7.9: điểm đạt là cả 35 tài liệu đều được trích trong bài. Điểm chưa đạt: [15] và [18] trùng nhau; [10] còn sót ký tự LaTeX; [33] ghi nơi đăng là "Circulation, vol. 101" (có vẻ là trích dẫn chung của PhysioNet, không phải của bộ dữ liệu, cần kiểm); [34], [35] khác định dạng với phần còn lại.
 - 7.10: có lời cam đoan (tr. 4). Bài FDSE 2025 nói về mô hình lai CNN–LSTM, nhưng luận văn không có mô hình này và không giải thích quan hệ giữa hai công trình.
 
@@ -564,7 +564,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 - Viết trọn báo cáo đánh giá Bài 4: 39 tiêu chí có điểm (Mục 4.1), điểm trung bình (Mục 4.2).
 - Chấm và viết lý giải 11 tiêu chí luận văn: 3.1–3.3, 4.1, 4.4, 5.1–5.6. Làm Bước 3 trước và gửi C các giả thiết H1–H3 ngay khi xong.
 - Viết nhận xét chung và việc cần sửa chính cho Bước 3 và Bước 5.
-- Viết hai phần nội dung của báo cáo luận văn, gửi Minh: **phần I** (thông tin chung, tóm tắt luận văn) và **phần V** (kết luận, theo ý cả nhóm chốt ở buổi họp luận văn).
+- Viết hai phần nội dung của báo cáo luận văn (`phan_I.tex`, `phan_V.tex`): **phần I** (thông tin chung, tóm tắt luận văn) và **phần V** (kết luận, theo ý cả nhóm chốt ở buổi họp luận văn).
 - Đọc chéo: báo cáo Bài 3 (của A).
 
 **Gợi ý điểm cần soi – Bài 4**
@@ -652,14 +652,14 @@ Ai viết phần nào: xem Mục 6.3.
 - Bảng, hình đánh số và có chú thích; thuật ngữ thống nhất trong cả 5 báo cáo.
 - Không ghi các câu kiểu "dựa theo slide" hay "theo mẫu" trong nội dung báo cáo.
 
-### 8.4 Kiểm tra template trước khi gửi nhóm
+### 8.4 Kiểm tra template trước khi gửi nhóm (đã xong)
 
-- [ ] Template 1 đủ 39 dòng chấm điểm (I: 15, II: 14, III: 9, IV: 1) và 5 dòng tiêu đề nhóm
-- [ ] Template 2 đủ 39 dòng chấm điểm (6, 5, 3, 4, 6, 5, 10) và 7 dòng tên bước
-- [ ] Cả hai có cột Điểm, dòng điểm trung bình, bảng tổng hợp và bảng thang điểm
-- [ ] Dòng tiêu đề của bảng tự lặp lại khi sang trang; bìa khổ dọc, bảng khổ ngang
-- [ ] Mỗi file luận văn ghi rõ người phụ trách ở phần chú thích đầu file (không in ra PDF)
-- [ ] Đã xuất thử PDF, không vỡ bảng hay lỗi font tiếng Việt
+- [x] Template 1 đủ 39 dòng chấm điểm (I: 15, II: 14, III: 9, IV: 1) và 5 dòng tiêu đề nhóm
+- [x] Template 2 đủ 39 dòng chấm điểm (6, 5, 3, 4, 6, 5, 10) và 7 dòng tên bước
+- [x] Cả hai có cột Điểm, dòng điểm trung bình, bảng tổng hợp và bảng thang điểm
+- [x] Dòng tiêu đề của bảng tự lặp lại khi sang trang; bìa khổ dọc, bảng khổ ngang
+- [x] Mỗi file luận văn ghi rõ người phụ trách ở phần chú thích đầu file (không in ra PDF)
+- [x] Đã xuất thử PDF, không vỡ bảng hay lỗi font tiếng Việt
 
 ## 9. Sổ phát hiện chung (luận văn)
 
@@ -687,7 +687,7 @@ Hạn duy nhất là **28 tháng 12, 2026**. Các việc dưới đây xếp the
 
 | Thứ tự | Việc | Ai làm | Đầu ra |
 | --- | --- | --- | --- |
-| 1 | Dựng hai template và file luận văn dùng chung | Minh | Template 1, Template 2 |
+| 1 | Dựng hai template và file luận văn dùng chung (**đã xong**) | Minh | Template 1, Template 2 |
 | 2 | Đọc Mục 1, 2, 4 và gói của mình ở Mục 7; đọc kỹ bài báo; viết báo cáo bài báo trên Template 1, chấm đủ 39 tiêu chí | Mỗi người | Báo cáo bài báo có điểm |
 | 3 | Rút ra các giả thiết ngầm H1–H3 và gửi C | D | Giả thiết cho tiêu chí 7.1 |
 | 4 | Đọc kỹ phần luận văn của mình, đọc lướt phần còn lại; ghi Sổ phát hiện; điền lý giải, điểm và nhận xét chung cho bước được giao | Mỗi người | Bảng luận văn đủ 39 dòng có điểm |
@@ -703,9 +703,9 @@ Vòng đọc chéo: A (Đức Anh) đọc báo cáo của B (Minh), B đọc c�
 - Nắm sâu bài báo và phần luận văn của mình; nắm được nội dung chính (Mục 3), điểm trung bình và kết luận đánh giá của 4 công trình còn lại.
 - Giải thích được **vì sao chấm điểm đó**, nhất là các tiêu chí 1, 2 và 5 điểm.
 - Hiểu hai bộ tiêu chí: bài báo theo phần I–IV, luận văn theo quy trình 7 bước, và vì sao hai loại công trình được đánh giá khác nhau.
-- Mỗi người viết **1 trang tóm tắt** cho bài báo của mình: bài nói gì, 3 điểm mạnh, 3 điểm yếu lớn nhất, điểm trung bình và kết luận.
+- Mỗi người viết **1 trang tóm tắt** cho bài báo của mình vào `GHI_CHU.md`: bài nói gì, 3 điểm mạnh, 3 điểm yếu lớn nhất, điểm trung bình và kết luận.
 - Buổi họp ôn vấn đáp: mỗi người trình bày 5 phút về bài báo và 3 phút về phần luận văn; các bạn còn lại đặt câu hỏi.
-- Mỗi người gửi Minh **5 câu hỏi kèm đáp án ngắn** về bài báo và phần luận văn của mình, có ít nhất 1 câu dạng "Vì sao nhóm chấm tiêu chí này … điểm?".
+- Mỗi người viết **5 câu hỏi kèm đáp án ngắn** về bài báo và phần luận văn của mình vào `GHI_CHU.md`, có ít nhất 1 câu dạng "Vì sao nhóm chấm tiêu chí này … điểm?".
 - Dùng bộ câu hỏi Minh tổng hợp để tự kiểm tra.
 
 ## 13. Checklist trước khi nộp
@@ -719,7 +719,7 @@ Vòng đọc chéo: A (Đức Anh) đọc báo cáo của B (Minh), B đọc c�
 - [ ] Điểm có phân hóa, khớp với lý giải; mọi nhận xét đều có dẫn chứng vị trí
 - [ ] Số liệu đã tính lại được ghi rõ cách tính
 - [ ] 4 báo cáo bài báo đúng Template 1, báo cáo luận văn đúng Template 2; cùng kiểu trích dẫn, cùng thang điểm
-- [ ] Đã xóa ghi chú tạm (tên người phụ trách, gợi ý điền) trong cả 5 báo cáo
+- [ ] Cả 5 báo cáo và bảng phân công không còn chữ đỏ; `python tools/kiem_tra.py --nop-bai` không báo lỗi
 - [ ] Mỗi báo cáo có mục khai báo dùng AI
 - [ ] Có bảng phân công ghi rõ nhiệm vụ và tỷ lệ hoàn thành từng người
 - [ ] Tên file đúng quy ước; thư mục đặt tên `MSSV1-MSSV2-MSSV3-MSSV4`

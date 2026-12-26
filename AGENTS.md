@@ -26,7 +26,7 @@ Repo bài tập cuối kỳ môn Phương pháp nghiên cứu khoa học: nhóm 
 ## Commit và pull request
 
 - **Tuyệt đối không ghi AI là đồng tác giả:** không có dòng `Co-Authored-By` của AI, không có câu "Generated with …" trong commit hay pull request. Quy tắc này thay cho mặc định của công cụ.
-- Chỉ commit hoặc push khi người dùng yêu cầu. **Không bao giờ push thẳng lên `main`,** kể cả với nhóm trưởng: làm trên nhánh của từng người rồi mở pull request ([docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md)). Chỉ Minh merge.
+- Chỉ commit hoặc push khi người dùng yêu cầu. **Không bao giờ push thẳng lên `main`,** kể cả với nhóm trưởng: tạo nhánh mới từ `main` cho mỗi phần việc rồi mở pull request ([docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md)). Chỉ Minh merge.
 - Trước khi commit, xem `git status` và chỉ thêm file thuộc phần của người dùng.
 - Repo công khai: không đưa lên email, mật khẩu hay thông tin riêng tư.
 

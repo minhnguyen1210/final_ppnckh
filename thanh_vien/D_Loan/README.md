@@ -93,7 +93,7 @@ Phối hợp với người khác ([ranh giới đầy đủ ở Mục 6.1](../.
 
 - [ ] Đủ 39 dòng có điểm (hoặc KĐG kèm lý do); điểm khớp với lý giải
 - [ ] Mỗi nhận xét có trang, mục, bảng hoặc công thức; đã mở bản gốc kiểm lại
-- [ ] Trong PDF không còn chữ đỏ ở phần của mình
+- [ ] Trong PDF không còn chữ đỏ ở phần của mình (tên trường, giảng viên ở bìa do Minh điền)
 - [ ] Hạn chế tác giả đã tự nêu được ghi rõ là tác giả đã nêu
 - [ ] Có khai báo AI, nguồn và ngày tra; không còn `\candien`
 - [ ] Đã đọc [LUU_Y.md](../../docs/LUU_Y.md)
