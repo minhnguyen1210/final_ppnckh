@@ -39,7 +39,9 @@ Xem ví dụ đầy đủ ở [Template_BaiBao.tex](../bao_cao/template/Template
 | --- | --- |
 | 27,8% | `27,8\%`. Quên dấu `\` thì phần sau của dòng **biến mất** |
 | R&D, PPG_DaLiA | `R\&D`, `PPG\_DaLiA` |
-| Đoạn mới | Để một dòng trống. Nên tách đoạn dài để bảng ngắt trang đẹp |
+| Đoạn mới | Để một dòng trống. Đoạn dài quá một trang sẽ **bị cắt mất chữ**, CI báo lỗi; hãy tách ra |
+| Chữ đậm, nghiêng | `\textbf{đậm}`, `\emph{nghiêng}`. Không dùng `**đậm**` |
+| Đường link có dấu % | `\url{https://a.com/b\%20c}` |
 | Dấu ngoặc kép | Gõ `"..."` bình thường, tự thành “...” |
 | Khoảng số trang | `tr. 57--59` |
 | Công thức | Đặt giữa hai dấu `$`, ví dụ `$(0{,}103-0{,}061)/0{,}103$` |
@@ -55,7 +57,7 @@ Xem ví dụ đầy đủ ở [Template_BaiBao.tex](../bao_cao/template/Template
 2. Mở **thư mục gốc của repo** bằng VS Code và cài tiện ích LaTeX Workshop khi được gợi ý. Cấu hình đã có sẵn.
 3. Mở file của mình, lưu lại là tự build. Bấm biểu tượng xem PDF ở góc phải trên.
 
-Hoặc dùng dòng lệnh ở thư mục gốc:
+Hoặc dùng dòng lệnh ở thư mục gốc (cần [Python](https://www.python.org/downloads/) 3.9 trở lên):
 
 ```bash
 python tools/build.py paper_03      # một báo cáo
