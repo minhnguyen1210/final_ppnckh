@@ -5,9 +5,9 @@
 ## 1. Mọi thay đổi đều qua pull request
 
 - **Không push thẳng lên `main`.** Kể cả nhóm trưởng, kể cả sửa một chữ.
-- Mỗi người tự tạo nhánh của mình (`ducanh`, `linh`, `loan`, `minh`), đẩy lên, rồi tự mở pull request vào `main`.
+- Mỗi lần làm một phần: tự tạo **nhánh mới** từ `main` (ví dụ `linh-bai1-phan1`), đẩy lên, rồi tự mở pull request vào `main`.
 - GitHub tự kiểm tra PR. **Phải có dấu xanh.**
-- Minh đọc lại rồi mới merge. Không ai tự merge PR của mình.
+- Minh đọc lại rồi mới merge, sau đó xóa nhánh. Không ai tự merge PR của mình.
 
 Từng bước: [docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md).
 
@@ -24,7 +24,7 @@ Quy tắc này áp dụng cho mọi công cụ: Claude, ChatGPT, Copilot, Gemini
 
 - Nhiều công cụ **tự thêm** dòng này. Đọc lại lời commit trước khi đẩy lên.
 - PR có dòng này sẽ báo đỏ.
-- Lỡ ghi ở commit mới nhất: chạy `git commit --amend`, xóa dòng đó, lưu lại, rồi `git push --force-with-lease`.
+- Lỡ ghi ở commit mới nhất: chạy `git commit --amend`, xóa dòng đó, lưu lại, rồi `git push --force-with-lease` lên nhánh của mình.
 - Lỡ ghi ở commit cũ hơn: nhắn Minh.
 
 Việc dùng AI **vẫn phải khai báo**, nhưng khai trong báo cáo (`\khaibaoai`) và trong `GHI_CHU.md`, không phải trong commit.

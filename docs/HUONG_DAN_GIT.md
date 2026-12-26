@@ -1,15 +1,14 @@
 # Hướng dẫn dùng repo
 
-**Không ai push thẳng lên `main`.** Mỗi người tự tạo một nhánh mới, viết trên nhánh đó, xong một phần thì tự mở **pull request** (viết tắt PR, nghĩa là xin gộp phần của mình vào bản chung). GitHub kiểm tra, Minh đọc lại rồi mới merge.
+**Không ai push thẳng lên `main`** (GitHub đã khóa). Mỗi lần làm một phần, bạn đi đúng một vòng:
 
-| Người | Tên nhánh |
-| --- | --- |
-| Đức Anh | `ducanh` |
-| Minh | `minh` |
-| Linh | `linh` |
-| Loan | `loan` |
+> Tạo nhánh mới từ `main` → viết → mở **pull request** (PR) → GitHub kiểm tra → Minh đọc và merge → xóa nhánh
 
-Chọn **một** trong hai cách dưới đây và dùng xuyên suốt; làm lẫn cả hai dễ bị lệch bản.
+PR nghĩa là xin gộp phần của mình vào bản chung. Vòng sau lại tạo nhánh mới.
+
+**Tên nhánh:** tên bạn, gạch ngang, việc đang làm; không dấu, không khoảng trắng. Ví dụ `linh-bai1-phan1`, `ducanh-luanvan-buoc7`.
+
+**Nên chia nhỏ:** mỗi PR một phần, ví dụ một phần của bài báo hoặc một bước của luận văn. PR nhỏ thì Minh đọc nhanh, và bạn không mất bài nếu máy hỏng.
 
 ## Trước khi bắt đầu
 
@@ -18,44 +17,40 @@ Chọn **một** trong hai cách dưới đây và dùng xuyên suốt; làm l�
 
 ## Cách 1: làm trên web, không cần cài gì
 
-Lần đầu, tạo nhánh của mình:
-
-1. Mở trang repo, bấm ô chọn nhánh đang ghi `main`.
-2. Gõ tên nhánh của bạn (ví dụ `linh`), bấm **Create branch linh from main**.
-
-Mỗi lần làm việc:
-
-1. Kiểm tra ô chọn nhánh **đang là nhánh của bạn**, không phải `main`.
-2. Mở file cần viết, bấm biểu tượng bút chì, sửa nội dung.
-3. Bấm **Commit changes**, ghi ngắn việc đã làm, chọn **Commit directly to the ... branch** (nhánh của bạn).
-4. Sửa xong các file thì mở tab **Pull requests**, bấm **New pull request**, chọn `base: main` và `compare:` nhánh của bạn, rồi **Create pull request**.
-
-PR đang mở tự cập nhật mỗi khi bạn sửa thêm trên nhánh đó, không cần mở PR mới.
-
-Sau khi PR được merge, cứ viết tiếp trên nhánh đó rồi mở PR mới. Đừng xóa nhánh.
+1. Mở [trang repo](https://github.com/minhnguyen1210/final_ppnckh), bấm ô chọn nhánh đang ghi `main`, gõ tên nhánh mới, bấm **Create branch ... from main**.
+2. Kiểm tra ô chọn nhánh **đang là nhánh của bạn**. Mở file cần viết, bấm biểu tượng bút chì, sửa nội dung.
+3. Bấm **Commit changes**, ghi ngắn việc đã làm, chọn **Commit directly to the ... branch**. Lặp lại bước 2 và 3 cho các file khác.
+4. Mở tab **Pull requests**, bấm **New pull request**, chọn `base: main` và `compare:` nhánh của bạn, rồi **Create pull request**.
 
 ## Cách 2: làm trên máy
 
-Cài [Git](https://git-scm.com/downloads). Lần đầu:
+Cài [Git](https://git-scm.com/downloads). Lần đầu tiên:
 
 ```bash
 git clone https://github.com/minhnguyen1210/final_ppnckh.git
 cd final_ppnckh
-git switch -c ducanh            # thay bằng tên nhánh của bạn
 ```
 
-Mỗi lần làm việc:
+Mỗi vòng làm việc:
 
 ```bash
-git pull --rebase origin main   # 1. lấy bản mới nhất TRƯỚC khi sửa
-# ... sửa file của mình ...
-git status                      # 2. xem đã sửa những file nào, và đang ở nhánh nào
-git add thanh_vien/A_DucAnh bao_cao/paper_03 bao_cao/luan_van/A_DucAnh   # 3. chỉ thêm file của mình
-git commit -m "Bài 3: viết xong phần I"                                  # 4. ghi ngắn việc đã làm
-git push -u origin ducanh --force-with-lease                             # 5. đẩy NHÁNH CỦA MÌNH lên
+git switch main                 # 1. về main
+git pull                        # 2. lấy bản mới nhất
+git switch -c linh-bai1-phan1   # 3. tạo nhánh mới (đổi thành tên của bạn)
+
+# ... viết, lưu file ...
+
+git status                      # 4. xem đã sửa những file nào
+git add thanh_vien/C_Linh bao_cao/paper_01      # 5. chỉ thêm file của mình
+git commit -m "Bài 1: viết xong phần I"         # 6. ghi ngắn việc đã làm
+git push -u origin linh-bai1-phan1              # 7. đẩy nhánh lên
 ```
 
-Bước 3, thay bằng thư mục của bạn:
+Sau đó mở trang repo trên GitHub, bấm **Compare & pull request**, rồi **Create pull request**.
+
+Cần sửa thêm khi PR đang mở thì vẫn ở nhánh đó: sửa, `git add`, `git commit`, `git push`. PR tự cập nhật.
+
+Thư mục của từng người, dùng cho bước 5:
 
 | Người | Lệnh |
 | --- | --- |
@@ -63,10 +58,6 @@ Bước 3, thay bằng thư mục của bạn:
 | Minh | `git add thanh_vien/B_Minh bao_cao/paper_02 bao_cao/luan_van/B_Minh docs/SO_PHAT_HIEN.md` |
 | Linh | `git add thanh_vien/C_Linh bao_cao/paper_01 bao_cao/luan_van/C_Linh docs/SO_PHAT_HIEN.md` |
 | Loan | `git add thanh_vien/D_Loan bao_cao/paper_04 bao_cao/luan_van/D_Loan docs/SO_PHAT_HIEN.md` |
-
-Sau đó mở trang repo trên GitHub, bấm **Compare & pull request**, rồi **Create pull request**. PR đang mở tự cập nhật mỗi khi bạn đẩy thêm.
-
-`--force-with-lease` cần thiết vì `rebase` viết lại các commit của bạn. Chỉ dùng trên nhánh của mình, **không bao giờ dùng trên `main`**.
 
 ## Đọc kết quả kiểm tra trên PR
 
@@ -79,28 +70,26 @@ Khoảng 2 phút sau khi mở PR, cuối trang PR hiện kết quả **Kiểm tr
 
 1. Mở PR: phải có dấu xanh. Đọc tab **Files changed** và PDF trong phần Summary.
 2. Bấm **Review changes**, chọn **Approve**. Cần sửa thì chọn **Request changes** và ghi rõ.
-3. Bấm mũi tên cạnh nút merge, chọn **Create a merge commit**. Không dùng *Squash* hay *Rebase*, vì nhánh của người viết sẽ lệch với `main` và lần sau dễ xung đột.
+3. Bấm mũi tên cạnh nút merge, chọn **Create a merge commit**, rồi bấm **Delete branch**.
 
-Minh cũng làm trên nhánh `minh` và mở PR như mọi người. GitHub không cho tự duyệt PR của mình, nên với PR của Minh thì tích ô cho phép bỏ qua duyệt rồi merge.
+GitHub không cho tự duyệt PR của mình, nên với PR của Minh thì tích ô cho phép bỏ qua duyệt rồi merge.
 
-Khi muốn cập nhật PDF và bảng điểm chung, chạy trên nhánh `minh` rồi mở PR:
+Cập nhật PDF và bảng điểm chung: tạo nhánh mới như trên, chạy hai lệnh này, rồi commit và mở PR.
 
 ```bash
-git pull --rebase origin main
 python tools/build.py --xuat
 git add bao_cao/pdf docs/BANG_DIEM.md
-git commit -m "Cập nhật PDF và bảng điểm"
 ```
 
 ## Khi gặp lỗi
 
 | Hiện tượng | Cách xử lý |
 | --- | --- |
-| Báo `CONFLICT` | Chạy `git rebase --abort` để quay về trước đó, rồi nhắn Minh |
-| `cannot pull with rebase: You have unstaged changes` | Commit phần đang làm trước, rồi pull lại |
-| `push` bị từ chối, báo `stale info` | Nhánh của bạn trên GitHub có thay đổi mà máy chưa có, thường do sửa cả trên web. Nhắn Minh trước khi làm gì tiếp |
-| Lỡ commit khi đang ở `main`, chưa push | `git switch -c <nhánh của bạn>` nếu chưa có nhánh, rồi push nhánh đó. Đã có nhánh thì nhắn Minh |
+| `push` báo `Changes must be made through a pull request` | Bạn đang ở `main`. Chạy `git switch -c <tên nhánh mới>` rồi push nhánh đó; bài đã commit vẫn còn |
+| `git switch main` báo `would be overwritten` | Đang có phần chưa commit. Commit vào nhánh hiện tại trước |
+| `git pull` ở `main` báo xung đột hoặc `diverged` | Nhắn Minh, đừng tự xử lý |
 | Lỡ sửa file của người khác, chưa commit | `git restore <đường dẫn file>` (mất phần vừa sửa ở file đó) |
+| PR báo `This branch has conflicts` | Nhắn Minh |
 | `push` báo không có quyền | Chưa được mời, hoặc chưa nhận lời mời trong email của GitHub |
 
 ## Quy ước
