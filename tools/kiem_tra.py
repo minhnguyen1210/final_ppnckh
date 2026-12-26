@@ -89,6 +89,11 @@ def ky_tu_dac_biet(kq, duong_dan, tho):
             continue
         if re.search(r"\d\s?(?<!\\)%", d):
             kq.loi.append(f"`{duong_dan}` dòng {i}: dấu % phải gõ là `\\%`, nếu không phần sau của dòng sẽ mất.")
+        if re.search(r"\\(?:url|href)\{[^}]*(?<!\\)%", d):
+            kq.loi.append(f"`{duong_dan}` dòng {i}: dấu % trong đường link cũng phải gõ là `\\%`.")
+            continue
+        if "**" in d:
+            kq.loi.append(f"`{duong_dan}` dòng {i}: `**` là cú pháp Markdown; chữ đậm trong LaTeX là `\\textbf{{...}}`.")
         s = re.sub(r"(?<!\\)%.*", "", d)
         s = re.sub(r"(?<!\\)\$[^$]*\$", "", s)
         s = re.sub(r"\\(?:url|cite|input|label|ref|includegraphics|nguon|href)(?:\[[^\]]*\])?\{[^}]*\}", "", s)
@@ -218,8 +223,13 @@ def git(*a):
     return subprocess.run(["git", "-c", "core.quotepath=false", *a], cwd=GOC, capture_output=True, check=True).stdout.decode("utf-8", "replace")
 
 
+AI = r"co-authored-by:.*(claude|anthropic|openai|chatgpt|copilot|gemini|cursor|codex)|generated (with|by) .*(claude|chatgpt|copilot|gemini|cursor|codex)"
+
+
 def kiem_pr(goc, dinh):
     kq = KetQua("Pull request")
+    if re.search(AI, os.environ.get("PR_NOI_DUNG", ""), re.I):
+        kq.loi.append("Phần mô tả PR ghi AI là tác giả. Bấm Edit và xóa dòng đó.")
     files = [f for f in git("diff", "--name-only", f"{goc}...{dinh}").splitlines() if f]
     tac_gia = os.environ.get("PR_AUTHOR", "").lower()
     biet = {v["github"].lower(): k for k, v in GOI.items() if v["github"]}
@@ -247,7 +257,7 @@ def kiem_pr(goc, dinh):
     for khoi in git("log", "--format=%h%x00%B%x01", f"{goc}..{dinh}").split("\x01"):
         if "\x00" in khoi:
             ma, nd = khoi.strip().split("\x00", 1)
-            if re.search(r"co-authored-by:.*(claude|anthropic|openai|chatgpt|copilot|gemini|cursor|codex)|generated with .*(claude|chatgpt|copilot|cursor|codex)", nd, re.I):
+            if re.search(AI, nd, re.I):
                 kq.loi.append(f"Commit {ma} ghi AI là đồng tác giả. Xóa dòng đó khỏi lời commit.")
     return kq
 

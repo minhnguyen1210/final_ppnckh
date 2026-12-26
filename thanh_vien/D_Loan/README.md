@@ -38,21 +38,21 @@ Tài liệu: [paper_04.pdf](../../tai_lieu/bai_bao/paper_04.pdf) (9 trang). Gu v
 
 ## Việc 2: phần luận văn
 
-Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf) (70 trang). Đọc lướt toàn bộ, đọc kỹ phần của mình. Mô tả từng tiêu chí ở [Mục 4.4](../../docs/PHAN_CONG.md#44-tiêu-chí-đánh-giá-luận-văn-39-tiêu-chí-theo-7-bước).
+Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf) (70 trang). Đọc lướt toàn bộ, đọc kỹ phần của mình. Mục lục có số trang của luận văn và slide: [TRA_CUU.md](../../docs/TRA_CUU.md). Mô tả từng tiêu chí ở [Mục 4.4](../../docs/PHAN_CONG.md#44-tiêu-chí-đánh-giá-luận-văn-39-tiêu-chí-theo-7-bước).
 
-| Tiêu chí | Nội dung | Đọc ở đâu trong luận văn |
+| Tiêu chí | Nội dung | Đọc ở đâu trong luận văn (trang của file PDF) |
 | --- | --- | --- |
 | 3.1 | Có giả thiết kiểm định được | Không có |
-| 3.2 | Phân loại giả thiết, biến độc lập và phụ thuộc | Suy ra từ 1.2, 2.5 |
-| 3.3 | Giả thiết mạnh, so với giả thiết cạnh tranh | Suy ra từ 1.2, 2.5 |
-| 4.1 | Khung phân tích, quy trình mạch lạc | 3.1, Hình 3.1 |
-| 4.4 | Thực hiện đúng kế hoạch | 1.2, 3.1.5, 3.1.6 |
-| 5.1 | Dữ liệu thứ cấp | 3.1.1 |
-| 5.2 | Dữ liệu sơ cấp, đủ cấu hình để làm lại | 3.1.7, 4.3 |
-| 5.3 | Chọn mẫu, chia tập dữ liệu | 3.1.1, 5.2 |
-| 5.4 | Tiền xử lý có căn cứ | 3.1.2–3.1.4 |
-| 5.5 | Kiểm soát rò rỉ dữ liệu | Hình 3.1, 3.1.3, 3.1.4, 5.2 |
-| 5.6 | Đạo đức dữ liệu | 3.1.1, 5.3 |
+| 3.2 | Phân loại giả thiết, biến độc lập và phụ thuộc | Suy ra từ 1.2 (tr. 14–15), 2.5 (tr. 26) |
+| 3.3 | Giả thiết mạnh, so với giả thiết cạnh tranh | Suy ra từ 1.2 (tr. 14–15), 2.5 (tr. 26) |
+| 4.1 | Khung phân tích, quy trình mạch lạc | 3.1 (tr. 27), Hình 3.1 (tr. 27) |
+| 4.4 | Thực hiện đúng kế hoạch | 1.2 (tr. 14–15), 3.1.5 (tr. 38–41), 3.1.6 (tr. 41–42) |
+| 5.1 | Dữ liệu thứ cấp | 3.1.1 (tr. 28–31) |
+| 5.2 | Dữ liệu sơ cấp, đủ cấu hình để làm lại | 3.1.7 (tr. 42–46), 4.3 (tr. 59–60) |
+| 5.3 | Chọn mẫu, chia tập dữ liệu | 3.1.1 (tr. 28–31), 5.2 (tr. 63–64) |
+| 5.4 | Tiền xử lý có căn cứ | 3.1.2–3.1.4 (tr. 31–38) |
+| 5.5 | Kiểm soát rò rỉ dữ liệu | Hình 3.1 (tr. 27), 3.1.3 (tr. 35–37), 3.1.4 (tr. 37–38), 5.2 (tr. 63–64) |
+| 5.6 | Đạo đức dữ liệu | 3.1.1 (tr. 28–31), 5.3 (tr. 64–66) |
 
 Ngoài bảng điểm, bạn viết thêm:
 
@@ -75,6 +75,7 @@ Phối hợp với người khác ([ranh giới đầy đủ ở Mục 6.1](../.
 
 ### Bổ sung cho Bài 4
 
+- **II.1, II.3, II.4, II.8.1, IV:** DOI, số trích dẫn, hạng CORE, quy trình phản biện và giới hạn số trang của IJCAI 2024 đã có ở [TRA_CUU.md](../../docs/TRA_CUU.md). Trang đó cũng nói về bản arXiv có phụ lục.
 - I.5.3: tr. 7 nói độ chính xác trên dữ liệu còn lại của CIFAR10 giảm "less than 1.5%". Với quên mẫu (Table 1, tr. 6), FedAU đạt 86,24: thấp hơn mô hình gốc (87,77) là 1,53, thấp hơn Retraining (87,36) là 1,12. Bài không nói rõ so với mốc nào.
 - I.5.3: tr. 7 nói khi số client cần quên tăng, FedAU "approaches" Retraining, nhưng ở Figure 3 bên trái, khoảng cách trên dữ liệu còn lại giãn ra khi đi từ 1 đến 10 client.
 - I.5.4: mục 4.3 liệt kê hệ số α, β là một phần của ablation nhưng kết quả nằm ở phụ lục, nên không kiểm chứng được.

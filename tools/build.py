@@ -43,6 +43,10 @@ def bien_dich(ten):
             loi += dong[i:i + 4]
         if len(loi) > 12:
             break
+    tran = [d for d in dong if d.startswith("Overfull \\vbox") and float(d.split("(")[1].split("pt")[0]) > 20]
+    if tran and not kq.returncode:
+        loi = ["Có nội dung tràn khỏi trang nên bị mất chữ. Tách đoạn quá dài bằng dòng trống."]
+        return ten, 1, loi, [], tex.parent / "build" / (tex.stem + ".pdf")
     canh_bao = [d for d in dong if "undefined" in d and "Warning" in d or "Missing character" in d]
     return ten, kq.returncode, loi, canh_bao, tex.parent / "build" / (tex.stem + ".pdf")
 

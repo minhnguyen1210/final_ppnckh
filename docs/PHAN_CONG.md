@@ -88,7 +88,7 @@ Trước khi ghép, cả 4 người họp chốt luận văn; mỗi người g�
 
 ### Bài 3 – OrdCon: từ ước lượng tuổi đến nhận dạng khuôn mặt bất biến theo tuổi (gói A)
 
-- **Thông tin:** Wang, Sanchez, Li, Clarke. *From Age Estimation to Age-Invariant Face Recognition: Generalized Age Feature Extraction Using Order-Enhanced Contrastive Learning*, bản arXiv 2501.01760v2, 2025. Bài đề xuất phương pháp, 16 trang.
+- **Thông tin:** Wang, Sanchez, Li, Clarke. *From Age Estimation to Age-Invariant Face Recognition: Generalized Age Feature Extraction Using Order-Enhanced Contrastive Learning*, bản arXiv 2501.01760v2, 2025; đã đăng chính thức trên IEEE Transactions on Information Forensics and Security, 2025 ([TRA_CUU.md](TRA_CUU.md)). Bài đề xuất phương pháp, 16 trang.
 - **Chủ đề:** trích xuất đặc trưng tuổi có khả năng tổng quát cao, dùng cho hai bài toán: ước lượng tuổi từ ảnh khuôn mặt và nhận dạng một người qua các độ tuổi khác nhau (AIFR).
 - **Phương pháp:** một khung học tương phản (contrastive learning) có hai mục tiêu:
     - **Order learning:** ép hướng của vector nối hai đặc trưng trùng với chiều "già đi" hoặc "trẻ lại".
@@ -230,7 +230,7 @@ Giữ đúng số thứ tự và tên tiêu chí của mẫu. Cột "Lý giải"
 
 - Mỗi điểm phải khớp với lý giải: điểm 5 không đi kèm hạn chế lớn; điểm từ 3 trở xuống phải chỉ ra thiếu sót cụ thể kèm vị trí.
 - Khi đọc chéo, người đọc tự chấm lại **ít nhất 10 tiêu chí**, ưu tiên những chỗ được 1, 2 hoặc 5 điểm. Lệch từ 2 điểm trở lên thì hai người trao đổi và thống nhất.
-- Tính điểm bằng Excel hoặc Google Sheets (hàm AVERAGE bỏ qua ô chữ "KĐG"), không cộng tay.
+- Điểm trung bình do template LaTeX tự tính, không cộng tay.
 
 ### 4.3 Làm tốt hơn hai file mẫu như thế nào
 
@@ -247,7 +247,7 @@ Hai file mẫu chỉ để tham khảo bố cục, chưa phải bài đánh giá
 
 ### 4.4 Tiêu chí đánh giá luận văn (39 tiêu chí theo 7 bước)
 
-Khung chính là quy trình NCKH 7 bước (slide Bài 2). Các tiêu chí con lấy thêm từ phần tổng quan tài liệu (Bài 3), cách viết đề cương (Bài 4), mô hình toán và thuật toán (Bài 5, 5.1), đánh giá kết quả bằng thống kê (Bài 5, 5.2) và cấu trúc báo cáo chuẩn (Bài 5, 5.3).
+Khung chính là quy trình NCKH 7 bước (slide Bài 2). Số trang slide của từng căn cứ nằm ở [TRA_CUU.md](TRA_CUU.md). Các tiêu chí con lấy thêm từ phần tổng quan tài liệu (Bài 3), cách viết đề cương (Bài 4), mô hình toán và thuật toán (Bài 5, 5.1), đánh giá kết quả bằng thống kê (Bài 5, 5.2) và cấu trúc báo cáo chuẩn (Bài 5, 5.3).
 
 > **Khác gì so với file mẫu đánh giá theo 7 bước?** File mẫu đó chấm một **đề cương**, còn ta chấm một **luận văn đã hoàn thành**, nên có điều chỉnh:
 >
@@ -470,7 +470,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 - III.4: ký hiệu trong công thức (13)–(16) thiếu nhất quán (dùng x thay cho z, L_proxy thiếu log); độ đo mới được gọi là "matrix" thay cho "metric" ở nhiều chỗ (tr. 2, 7, 13); tác giả tự nói phần chứng minh lý thuyết nằm ngoài phạm vi bài (tr. 2).
 - III.4: ở AIFR, λ_grl được nói là "tăng dần" sau epoch 500 theo công thức (26); nhưng với γ = 10 và t là epoch thì giá trị gần như bằng 1 ngay (tr. 8).
 - I.6.5: chi phí huấn luyện lớn: ở bước pre-training, batch 4096, 400 epoch cho ước lượng tuổi và 1000 epoch cho AIFR; có dùng nhiều GPU nhưng không nêu loại GPU hay thời gian chạy (tr. 8). II.8.2: không nói có công bố mã nguồn của OrdCon.
-- II.1, II.3, IV: bản arXiv dùng template "Journal of LaTeX Class Files"; tra xem bài đã được tạp chí nào nhận chưa.
+- II.1, II.3, IV: file được giao là bản arXiv dùng template "Journal of LaTeX Class Files", nhưng bài đã được đăng trên IEEE Transactions on Information Forensics and Security, tập 20, 2025 ([TRA_CUU.md](TRA_CUU.md)). Đừng chấm như một bài chưa công bố.
 - II.8.2.1: tuyên bố "đầu tiên" (tr. 2, "To the best of our knowledge…") cần kiểm lại.
 - III.6: có một đoạn ngắn về quyền riêng tư của thông tin tuổi (tr. 13), nhưng không bàn về nguy cơ giám sát, nguồn ảnh căn cước của MORPH II hay mất cân bằng giới tính, chủng tộc.
 
@@ -679,7 +679,7 @@ Loại: Nội dung / Phương pháp / Số liệu / Trích dẫn / Hình thức.
 - Đầu mỗi báo cáo ghi đầy đủ thông tin trích dẫn của công trình được đánh giá.
 - Cuối mỗi báo cáo có **mục khai báo dùng AI** (công cụ, dùng vào việc gì), theo đoạn mẫu Minh soạn.
 - Tên file: `BaoCao_Paper01` … `BaoCao_Paper04`, `BaoCao_LuanVan`, `BangPhanCong`; mỗi báo cáo có mã nguồn .tex và bản .pdf.
-- Không tự sửa phần hay điểm của người khác; góp ý bằng comment.
+- Không tự sửa phần hay điểm của người khác; góp ý trong `GHI_CHU.md` của mình hoặc bình luận trên PR.
 
 ## 11. Trình tự làm việc
 

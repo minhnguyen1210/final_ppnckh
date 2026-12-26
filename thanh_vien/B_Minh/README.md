@@ -38,21 +38,21 @@ Tài liệu: [paper_02.pdf](../../tai_lieu/bai_bao/paper_02.pdf) (33 trang). Arc
 
 ## Việc 2: phần luận văn
 
-Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf) (70 trang). Đọc lướt toàn bộ, đọc kỹ phần của mình. Mô tả từng tiêu chí ở [Mục 4.4](../../docs/PHAN_CONG.md#44-tiêu-chí-đánh-giá-luận-văn-39-tiêu-chí-theo-7-bước).
+Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf) (70 trang). Đọc lướt toàn bộ, đọc kỹ phần của mình. Mục lục có số trang của luận văn và slide: [TRA_CUU.md](../../docs/TRA_CUU.md). Mô tả từng tiêu chí ở [Mục 4.4](../../docs/PHAN_CONG.md#44-tiêu-chí-đánh-giá-luận-văn-39-tiêu-chí-theo-7-bước).
 
-| Tiêu chí | Nội dung | Đọc ở đâu trong luận văn |
+| Tiêu chí | Nội dung | Đọc ở đâu trong luận văn (trang của file PDF) |
 | --- | --- | --- |
-| 1.1 | Loại vấn đề nghiên cứu | Mở đầu, 1.1 |
-| 1.2 | Thu hẹp vấn đề; tên đề tài phản ánh đúng nội dung | Tên đề tài, Mở đầu, 1.1 |
-| 1.3 | Am hiểu khái niệm, thuật ngữ thống nhất | Mở đầu, 2.1–2.2 |
-| 1.4 | Ý nghĩa thực tiễn, tính khả thi, trình bày rõ | Mở đầu, 1.1, 1.3 |
-| 1.5 | Mục tiêu, đối tượng, phạm vi | 1.2, 1.3 |
+| 1.1 | Loại vấn đề nghiên cứu | Mở đầu (tr. 11–12), 1.1 (tr. 13) |
+| 1.2 | Thu hẹp vấn đề; tên đề tài phản ánh đúng nội dung | Tên đề tài, Mở đầu (tr. 11–12), 1.1 (tr. 13) |
+| 1.3 | Am hiểu khái niệm, thuật ngữ thống nhất | Mở đầu (tr. 11–12), 2.1–2.2 (tr. 17–19) |
+| 1.4 | Ý nghĩa thực tiễn, tính khả thi, trình bày rõ | Mở đầu (tr. 11–12), 1.1 (tr. 13), 1.3 (tr. 15) |
+| 1.5 | Mục tiêu, đối tượng, phạm vi | 1.2 (tr. 14–15), 1.3 (tr. 15) |
 | 1.6 | Câu hỏi nghiên cứu | Không có |
-| 2.1 | Tóm tắt đủ lý thuyết và nghiên cứu trước | 2.1–2.4 |
-| 2.2 | Chỉ dùng lý thuyết liên quan, sắp xếp hợp lý | 2.3 |
-| 2.3 | Đánh giá ưu, nhược điểm, rút bài học | 2.3–2.4 |
-| 2.4 | Khoảng trống nghiên cứu | 2.5 |
-| 2.5 | Chất lượng nguồn, trích dẫn đúng ngữ cảnh | Chương 2, tài liệu tham khảo |
+| 2.1 | Tóm tắt đủ lý thuyết và nghiên cứu trước | 2.1–2.4 (tr. 17–26) |
+| 2.2 | Chỉ dùng lý thuyết liên quan, sắp xếp hợp lý | 2.3 (tr. 19–22) |
+| 2.3 | Đánh giá ưu, nhược điểm, rút bài học | 2.3–2.4 (tr. 19–26) |
+| 2.4 | Khoảng trống nghiên cứu | 2.5 (tr. 26) |
+| 2.5 | Chất lượng nguồn, trích dẫn đúng ngữ cảnh | Chương 2 (tr. 17–26), tài liệu tham khảo (tr. 68–70) |
 
 Ngoài bảng điểm, bạn viết thêm:
 
@@ -73,6 +73,7 @@ Phối hợp với người khác ([ranh giới đầy đủ ở Mục 6.1](../.
 
 ### Bổ sung cho Bài 2
 
+- **II.1, II.3, II.8.1, IV:** DOI, số trích dẫn và chỗ tra xếp hạng đã có ở [TRA_CUU.md](../../docs/TRA_CUU.md).
 - III.2: tóm tắt xếp R2R vào tăng cường ảnh và HLF-DIP vào trích xuất đặc trưng, trong khi Table 1 xếp cả hai vào khử nhiễu.
 - III.5: phần thảo luận (tr. 28) xếp AFD-UNet vào instance segmentation, còn bảng phân đoạn xếp vào semantic.
 - III.5, số liệu trong bảng khác phần chữ: 93,4% ghi cho Kong và cộng sự trong Table 5 nhưng ghi cho "Ma et al. (2022)" ở tr. 26; Zhang 97% và 97,6%; Quan ghi năm 2020 dù tài liệu là 2021; Liu (nhận dạng mống mắt) ghi 2020 trong bảng, 2019 trong phần chữ.

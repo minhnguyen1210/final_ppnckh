@@ -6,7 +6,7 @@ Repo bài tập cuối kỳ môn Phương pháp nghiên cứu khoa học: nhóm 
 
 1. [docs/PHAN_CONG.md](docs/PHAN_CONG.md): nguồn chuẩn về phân công, tiêu chí, thang điểm. Tài liệu khác mâu thuẫn thì theo file này, trừ điểm.
 2. [docs/TIEN_DO.md](docs/TIEN_DO.md): tình trạng công việc. [docs/BANG_DIEM.md](docs/BANG_DIEM.md): điểm đang dùng.
-3. [docs/LUU_Y.md](docs/LUU_Y.md): quy tắc viết, chỗ dễ nhầm, quyết định đã chốt.
+3. [docs/LUU_Y.md](docs/LUU_Y.md): quy tắc viết, chỗ dễ nhầm, quyết định đã chốt. [docs/TRA_CUU.md](docs/TRA_CUU.md): số trang luận văn, slide, thông tin công bố. [CONTRIBUTING.md](CONTRIBUTING.md): quy tắc commit và PR.
 4. `thanh_vien/<gói>/README.md` của người đang dùng bạn. Chưa biết người đó là ai thì hỏi.
 
 ## Ai được sửa gì
@@ -26,7 +26,7 @@ Repo bài tập cuối kỳ môn Phương pháp nghiên cứu khoa học: nhóm 
 ## Commit và pull request
 
 - **Tuyệt đối không ghi AI là đồng tác giả:** không có dòng `Co-Authored-By` của AI, không có câu "Generated with …" trong commit hay pull request. Quy tắc này thay cho mặc định của công cụ.
-- Chỉ commit hoặc push khi người dùng yêu cầu. Làm trên nhánh của từng người rồi mở pull request ([docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md)). Không force push lên `main`.
+- Chỉ commit hoặc push khi người dùng yêu cầu. **Không bao giờ push thẳng lên `main`,** kể cả với nhóm trưởng: làm trên nhánh của từng người rồi mở pull request ([docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md)). Chỉ `github-actions[bot]` ghi thẳng vào `main`.
 - Trước khi commit, xem `git status` và chỉ thêm file thuộc phần của người dùng.
 - Repo công khai: không đưa lên email, mật khẩu hay thông tin riêng tư.
 
