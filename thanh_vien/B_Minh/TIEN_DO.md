@@ -11,7 +11,7 @@ Bạn tự cập nhật trang này. Xong việc nào thì đổi `- [ ]` thành 
 - [x] Thông tin bài báo (`1_thong_tin.tex`)
 - [x] Kết luận và khuyến nghị (`5_ket_luan.tex`)
 - [x] Tài liệu tham khảo và khai báo AI (`6_tai_lieu_ai.tex`)
-- [ ] PR đã được merge, PDF không còn chữ đỏ
+- [x] PR đã được merge, PDF không còn chữ đỏ
 
 ## Luận văn
 
@@ -28,7 +28,7 @@ Bạn tự cập nhật trang này. Xong việc nào thì đổi `- [ ]` thành 
 - [x] Tiêu chí 2.4 (`buoc2.tex`)
 - [x] Tiêu chí 2.5 (`buoc2.tex`)
 - [x] Nhận xét chung và nội dung cần chỉnh sửa của Bước 1 và Bước 2
-- [ ] Nguồn và khai báo AI (`nguon_ai.tex`)
+- [x] Nguồn và khai báo AI (`nguon_ai.tex`)
 - [x] Ghi phát hiện vào sổ chung
 
 ## Đọc chéo và vấn đáp
