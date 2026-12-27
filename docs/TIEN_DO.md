@@ -17,9 +17,9 @@ Ký hiệu: ⬜ chưa có trong repo · 🟡 đang làm · ✅ xong
 | Gói | Thành viên | Báo cáo bài báo | Phần luận văn | Đọc chéo | Câu hỏi vấn đáp | Chi tiết |
 | --- | --- | --- | --- | --- | --- | --- |
 | A | Đức Anh | ⬜ Bài 3 | ⬜ 7 tiêu chí | ⬜ Bài 2 | ⬜ | [Xem](../thanh_vien/A_DucAnh/TIEN_DO.md) |
-| B | Minh | 🟡 Bài 2, đã viết xong, chờ PR | 🟡 11 tiêu chí, đã viết xong, chờ PR | ⬜ Bài 1 | ⬜ | [Xem](../thanh_vien/B_Minh/TIEN_DO.md) |
+| B | Minh | ✅ Bài 2 | ✅ 11 tiêu chí | ⬜ Bài 1 | ⬜ | [Xem](../thanh_vien/B_Minh/TIEN_DO.md) |
 | C | Linh | ⬜ Bài 1 | ⬜ 10 tiêu chí | ⬜ Bài 4 | ⬜ | [Xem](../thanh_vien/C_Linh/TIEN_DO.md) |
-| D | Loan | ⬜ Bài 4 | ⬜ 11 tiêu chí; tóm tắt, kết luận | ⬜ Bài 3 | ⬜ | [Xem](../thanh_vien/D_Loan/TIEN_DO.md) |
+| D | Loan | ✅ Bài 4 | 🟡 11 tiêu chí và tóm tắt đã xong; kết luận chờ họp nhóm | ⬜ Bài 3 | ⬜ | [Xem](../thanh_vien/D_Loan/TIEN_DO.md) |
 
 ## Việc chung (Minh)
 
@@ -30,7 +30,7 @@ Ký hiệu: ⬜ chưa có trong repo · 🟡 đang làm · ✅ xong
 | Template 2, luận văn | ✅ | [Template_LuanVan.tex](../bao_cao/template/Template_LuanVan.tex), chia file theo từng người |
 | CI: kiểm tra PR, build PDF, tạo gói nộp | ✅ | [bao-cao.yml](../.github/workflows/bao-cao.yml) |
 | Trang bìa: trường, giảng viên, nhóm, lớp | ✅ | [thong_tin_chung.tex](../bao_cao/chung/thong_tin_chung.tex) |
-| Mời cả nhóm vào repo | 🟡 | Linh và Loan đã vào; chờ Đức Anh nhận lời mời |
+| Mời cả nhóm vào repo | ✅ | Cả nhóm đã vào repo |
 | Khai báo dùng AI | 🟡 | Câu mở đầu có sẵn trong template; mỗi người khai công cụ của mình, Minh rà lại |
 | Chủ trì buổi họp chốt luận văn | ⬜ | |
 | Soát điểm trung bình | ⬜ | [BANG_DIEM.md](BANG_DIEM.md) |
@@ -43,5 +43,5 @@ Ký hiệu: ⬜ chưa có trong repo · 🟡 đang làm · ✅ xong
 
 | Việc | Chờ ai |
 | --- | --- |
-| Nhận lời mời GitHub trong email | Đức Anh |
-| Báo tình trạng bài viết hiện có | Đức Anh, Linh, Loan |
+| Bài báo và phần luận văn, chưa có trên repo | Đức Anh, Linh |
+| Kết luận chung của luận văn, sau buổi họp nhóm | Loan |

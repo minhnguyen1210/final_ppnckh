@@ -1,19 +1,19 @@
 % !TEX root = ../BaoCao_Paper04.tex
-\newcommand\KhuyenNghi{\candien{Chọn mức khuyến nghị}}
+\newcommand\KhuyenNghi{Sửa nhỏ}
 
 \begin{ketluanchung}
-\dongtt{Nhận định chung}{\candien{Tóm lược đóng góp chính và chất lượng tổng thể của bài báo trong 2--3 câu}}
+\dongtt{Nhận định chung}{FedAU chuẩn bị mô-đun phụ trong giai đoạn học để giảm thời gian xử lý yêu cầu quên. Bằng chứng hiện có đến từ các bài toán phân loại ảnh được mô phỏng \cite[tr. 3--7]{baibao}.}
 \dongtt{Ưu điểm}{%
-  \muc \candien{Ưu điểm thứ nhất, kèm dẫn chứng}
-  \muc \candien{Ưu điểm thứ hai}
-  \muc \candien{Ưu điểm thứ ba}}
+  \muc Tách rõ mục tiêu giữ dự đoán và quên dữ liệu \cite[tr. 2--3]{baibao}.
+  \muc Cùng một khung hỗ trợ quên mẫu, lớp, client và yêu cầu từ nhiều client \cite[tr. 4--7]{baibao}.
+  \muc Báo độ chính xác kèm độ phân tán và cho thấy lợi thế về thời gian xử lý trên CIFAR10 \cite[Bảng 1--2, tr. 6--7]{baibao}.}
 \dongtt{Hạn chế}{%
-  \muc \candien{Hạn chế thứ nhất, kèm dẫn chứng}
-  \muc \candien{Hạn chế thứ hai}
-  \muc \candien{Hạn chế thứ ba}}
+  \muc Cần biết dữ liệu mục tiêu đủ sớm để chuẩn bị mô-đun phụ \cite[tr. 4--5]{baibao}.
+  \muc Độ chính xác phản ánh đầu ra. Chưa đủ bằng chứng về ảnh hưởng còn lại trong mô hình và chi phí đầu cuối \cite[tr. 3, 5--7]{baibao}.
+  \muc Bảng chính thiếu kết quả CIFAR100, còn mức giảm độ chính xác cần ghi mốc so sánh \cite[tr. 6--7]{baibao}.}
 \dongtt{Đề xuất}{%
-  \muc \candien{Đề xuất cải thiện thứ nhất, gắn với hạn chế đã nêu}
-  \muc \candien{Đề xuất cải thiện thứ hai}}
-\dongtt{Giá trị tham khảo}{\candien{Nêu đối tượng phù hợp và mục đích sử dụng bài báo}}
-\dongtt{Khuyến nghị}{\textbf{\KhuyenNghi.} \candien{Nêu lý do trong 1--2 câu}}
+  \muc Ghi rõ mốc so sánh độ chính xác, phạm vi đo thời gian và diễn giải từng đồ thị trong Hình 3.
+  \muc Dẫn cụ thể các phụ lục về cấu hình, hệ số và độ đo bổ sung. Khi đánh giá khả năng triển khai, cần đo thêm chi phí đầu cuối và thử yêu cầu đến bất ngờ.}
+\dongtt{Giá trị tham khảo}{Đối chứng cho nghiên cứu quên nhiều cấp trong học liên kết \cite[tr. 2--7]{baibao}.}
+\dongtt{Khuyến nghị}{\textbf{\KhuyenNghi.} Bằng chứng hiện có cho thấy lợi thế về thời gian của bước quên trên CIFAR10. Bản chính cần làm rõ phạm vi kết luận, mốc so sánh và vị trí tra cấu hình \cite[tr. 6--7]{baibao}\cite[Phụ lục A và C]{fedau-arxiv}.}
 \end{ketluanchung}

@@ -1,63 +1,63 @@
 % !TEX root = ../BaoCao_LuanVan.tex
 
 \begin{nhanxet}{5}
-
+Hai nguồn PPG có mô tả thiết bị, người tham gia và hoạt động rõ. Mô tả cách chia mẫu, ước lượng tham số chuẩn hóa, cấu hình huấn luyện và quy định tái sử dụng dữ liệu còn thiếu chi tiết cần thiết để đối chiếu hoặc tái lập thực nghiệm \cite[tr. 28--38, 42--46, 63--64]{luanvan}.
 \end{nhanxet}
 
 \begin{viecsua}{5}
-
+Thêm bảng phiên bản dữ liệu, số mẫu ở từng tập và cấu hình thực nghiệm. Đồng bộ sơ đồ với quy trình chạy, nêu biện pháp kiểm soát chồng lấn và bổ sung thông tin giấy phép, đồng thuận và bảo vệ dữ liệu sinh trắc \cite[tr. 27--31, 36--38, 63--66]{luanvan}.
 \end{viecsua}
 
-\begin{tieuchi}{5.1}{}[]
-\dat
+\begin{tieuchi}{5.1}{4}[Nguồn phù hợp, cần ghi phiên bản]
+\dat PPG-DaLiA và ScientISST MOVE đều cung cấp tín hiệu cổ tay ở 64 Hz. Luận văn nêu thiết bị, điều kiện vận động, số người tham gia và lý do chọn PPG ở cổ tay. Mô tả số người và nguồn tín hiệu phù hợp với hồ sơ công bố dữ liệu \cite[tr. 28--31, 34]{luanvan}\cite{D-dalia,D-move}.
 
-\chuadat
+\chuadat hai bộ vốn được thu cho nghiên cứu sinh lý hoặc hoạt động, nên khả năng đại diện cho sinh trắc học có giới hạn. Luận văn thừa nhận quy mô nhỏ ở mục 5.2, nhưng phần mô tả thực nghiệm chưa ghi rõ phiên bản tệp và danh mục phiên dùng để tái lập \cite[tr. 28--31, 63]{luanvan}.
 
-\goiy
-
-\end{tieuchi}
-
-\begin{tieuchi}{5.2}{}[]
-\dat
-
-\chuadat
-
-\goiy
+\goiy ghi mã hoặc DOI phiên bản dữ liệu, kênh được lấy, danh mục phiên đã dùng và các điều kiện đo chưa được bao phủ.
 
 \end{tieuchi}
 
-\begin{tieuchi}{5.3}{}[]
-\dat
+\begin{tieuchi}{5.2}{2}[Thiếu cấu hình để thực nghiệm lại]
+\dat trong phạm vi báo cáo này, dữ liệu thực nghiệm do tác giả tạo là kết quả huấn luyện và đánh giá trên hai nguồn thứ cấp. Mục 3.1.7 mô tả các nhóm mô hình và mục 4.3 báo số tham số, phép tính và độ trễ suy luận \cite[tr. 42--46, 59]{luanvan}.
 
-\chuadat
+\chuadat phần thực nghiệm chưa cung cấp bộ cấu hình đủ để huấn luyện lại, chẳng hạn số epoch, tốc độ học, kích thước lô và seed tương ứng cho từng mô hình. Tác giả cũng nêu chưa có đánh giá lặp qua nhiều lần khởi tạo \cite[tr. 42--46, 63--64]{luanvan}.
 
-\goiy
-
-\end{tieuchi}
-
-\begin{tieuchi}{5.4}{}[]
-\dat
-
-\chuadat
-
-\goiy
+\goiy liệt kê cấu hình theo mô hình và tập dữ liệu, ghi nguồn mã hoặc giả mã chi tiết, phiên bản thư viện, phần cứng và các lần chạy lặp.
 
 \end{tieuchi}
 
-\begin{tieuchi}{5.5}{}[]
-\dat
+\begin{tieuchi}{5.3}{3}[Có cách chia, thiếu số lượng]
+\dat do dữ liệu thu thập bị thiếu, tác giả loại dữ liệu của đối tượng ID06 (PPG-DaLiA) và 93JD (ScientISST MOVE) khỏi huấn luyện và đánh giá. Hai bộ còn lần lượt 14 và 16 người. Mục 5.2 cho biết tập huấn luyện và kiểm tra được chia theo thứ tự thời gian, có tập xác thực để hiệu chỉnh ngưỡng theo người \cite[tr. 29--30, 63--64]{luanvan}.
 
-\chuadat
+\chuadat phần phương pháp chưa mô tả cách tạo tập xác thực, tỷ lệ hoặc số cửa sổ của từng tập và mốc cắt giữa các đoạn. Quy mô người dùng nhỏ và các đoạn ở cùng phiên ghi hạn chế khả năng suy rộng \cite[tr. 37--38, 63--64]{luanvan}.
 
-\goiy
+\goiy công bố bảng số người, phiên và cửa sổ theo từng tập. Nêu cách hiệu chỉnh ngưỡng và cách kiểm tra trên một phiên độc lập khi dữ liệu phù hợp.
 
 \end{tieuchi}
 
-\begin{tieuchi}{5.6}{}[]
-\dat
+\begin{tieuchi}{5.4}{3}[Có lý giải, thiếu khảo sát tham số]
+\dat luận văn giải thích chọn Butterworth thông dải và cửa sổ 8 giây để có đủ chu kỳ tim. Mô tả có thể kiểm tra được ở bước phân đoạn: 8 giây tại 64 Hz bằng 512 mẫu, với bước trượt 2 giây bằng 128 mẫu \cite[tr. 34--38]{luanvan}.
 
-\chuadat
+\chuadat lý giải hai dải $0{,}1$--$10$ Hz và $0{,}35$--$20$ Hz chủ yếu là định tính. Cả hai bộ đều có chuyển động nhưng chưa có phép so sánh áp cùng dải để kiểm tra lợi ích. Mục lọc cũng chưa nêu bậc lọc hoặc cách xử lý pha \cite[tr. 33--35]{luanvan}.
 
-\goiy
+\goiy nêu bậc lọc và cách triển khai, sau đó thử cùng một số dải lọc và độ dài cửa sổ trên hai bộ dữ liệu để đánh giá độ nhạy của các kết quả chính.
+
+\end{tieuchi}
+
+\begin{tieuchi}{5.5}{2}[Mô tả kiểm soát chưa nhất quán]
+\dat phần chữ nêu chia theo thời gian, áp dụng cửa sổ trượt riêng cho từng tập và không lấy tham số chuẩn hóa từ tập kiểm tra. Mục 5.2 thừa nhận hạn chế do các đoạn vẫn thuộc cùng phiên ghi \cite[tr. 36--38, 63--64]{luanvan}.
+
+\chuadat Hình 3.1 cho thấy chuẩn hóa và phân đoạn trước khối chia tập, trong khi mục 3.1.4 mô tả phân đoạn riêng sau khi chia. Công thức (3.1)--(3.4) mô tả trung bình và độ lệch chuẩn của một đoạn, còn lời văn nói ước lượng từ tập huấn luyện. Hai điểm chưa nhất quán khiến cách kiểm soát rò rỉ chưa xác minh được từ tài liệu \cite[tr. 27, 36--38]{luanvan}.
+
+\goiy xác định đơn vị ước lượng Z-score, cập nhật hình theo trình tự thực tế, công bố mốc chia và kiểm tra không có cửa sổ vượt ranh giới giữa các tập.
+
+\end{tieuchi}
+
+\begin{tieuchi}{5.6}{2}[Có nhắc quyền riêng tư, thiếu hồ sơ]
+\dat luận văn ghi bước ẩn danh khi giới thiệu ScientISST MOVE và nêu hướng bảo vệ mẫu sinh trắc, giảm dữ liệu lưu trữ trong phần phát triển \cite[tr. 30, 66]{luanvan}.
+
+\chuadat luận văn chưa ghi điều khoản cấp phép của hai bộ và chưa mô tả cách xử lý mẫu trong phạm vi thực nghiệm. Hồ sơ UCI và PhysioNet công bố CC BY 4.0. PhysioNet còn mô tả đồng thuận cho việc chia sẻ ẩn danh phục vụ nghiên cứu. Đó là thông tin của nguồn dữ liệu cần được dẫn rõ trong luận văn \cite[tr. 28--31, 66]{luanvan}\cite{D-dalia,D-move}.
+
+\goiy bổ sung tên phiên bản, giấy phép, phạm vi đồng thuận có thể kiểm tra từ nguồn và cách bảo quản mẫu cùng điểm nhận dạng do thí nghiệm tạo ra.
 
 \end{tieuchi}
