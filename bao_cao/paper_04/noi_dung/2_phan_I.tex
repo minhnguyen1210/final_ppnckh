@@ -24,32 +24,29 @@
 %   trong lĩnh vực nghiên cứu của bạn
 % Nêu bài toán, vì sao khó, đã nhiều hay ít người làm (dẫn mục Introduction). Nhận xét
 % tính thời sự của chủ đề ở thời điểm công bố và hiện nay.
-\begin{tieuchi}{I.1}{}[]
-\dat
-
-\chuadat
-
+\begin{tieuchi}{I.1}{5}[Vấn đề sát nhu cầu]
+\dat bài đặt vấn đề giảm ảnh hưởng của dữ liệu được yêu cầu xóa trong học liên kết. Hai yêu cầu giảm thời gian xử lý và hỗ trợ quên theo nhiều cấp làm rõ thách thức trong bối cảnh nhiều bên cùng học. Các hướng huấn luyện lại, cập nhật mô hình và cắt tỉa đã tồn tại, nên khoảng trống nằm ở việc đáp ứng đồng thời hai yêu cầu \cite[tr. 1--2]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
 % I.2 (trong PDF: 1.2)  Đọc những khảo sát liên quan đến lĩnh vực nghiên cứu
 % Phần Related Work có đủ các hướng chính, có phân tích ưu và nhược điểm, hay chỉ liệt kê?
-\begin{tieuchi}{I.2}{}[]
-\dat
+\begin{tieuchi}{I.2}{4}[So sánh hướng còn định tính]
+\dat mục 2 phân biệt học liên kết, quên máy nói chung và quên máy liên kết. Phần liên quan nêu hạn chế của huấn luyện lại, thay đổi mô hình và thêm nhiễu trong bối cảnh nhiều bên có thể cùng gửi yêu cầu \cite[tr. 2]{baibao}.
 
-\chuadat
-
+\chuadat bài chưa lập bảng đối chiếu phạm vi quên và điều kiện áp dụng của từng nhóm. Quan hệ giữa các nhóm ở phần mở đầu và các đối chứng thực nghiệm còn phải lần theo từng mục \cite[tr. 1--2, 6]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
 % I.3 (trong PDF: 1.3)  Tốn nhiều thời gian cho tham khảo
 % Số lượng, độ cập nhật và chất lượng tài liệu tham khảo; có bỏ sót hướng quan trọng nào
 % không; tỷ lệ tự trích dẫn.
-\begin{tieuchi}{I.3}{}[]
-\dat
+\begin{tieuchi}{I.3}{4}[Nguồn khá mới, có mục trùng]
+\dat danh mục có 35 mục in. Sau khi gộp hai mục Liu 2022a và 2022b, còn 34 công trình riêng, trong đó 19 công trình từ năm 2021 đến 2023. Danh mục kết hợp nguồn nền tảng như FedAvg với các nghiên cứu gần thời điểm công bố về quên máy liên kết \cite[tr. 8--9]{baibao}.
 
-\chuadat
+\nhan{Tự trích dẫn} đối chiếu tác giả cho thấy hai công trình trong danh mục có đồng tác giả Qiang Yang, gồm Cheng và cộng sự (2020) và Yang và cộng sự (2019). Tỷ lệ theo công trình riêng là $2/34\approx5{,}88\%$ \cite[tr. 1, 8--9]{baibao}.
 
+\chuadat hai mục Liu 2022a và 2022b có cùng tác giả, hội nghị và dải trang 1749--1758. Nên gộp lại để thống nhất số nguồn và dẫn chiếu trong bài \cite[tr. 9]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -57,11 +54,12 @@
 %   hành thực nghiệm
 % Bài toán có phát biểu rõ (đầu vào, đầu ra, giả định) không; bộ dữ liệu có phải chuẩn, có
 % phù hợp không; cài đặt có đủ chi tiết để làm lại không.
-\begin{tieuchi}{I.4}{}[]
-\dat
+\begin{tieuchi}{I.4}{3}[Rõ mục tiêu, thiếu cấu hình]
+\dat mục 3.1 định nghĩa bài toán theo mẫu, lớp hoặc client. Mục 4.1 nêu MNIST với LeNet, CIFAR10 với AlexNet, CIFAR100 với ResNet18 và mô phỏng 10 client trong điều kiện IID và Non-IID \cite[tr. 2--3, 6]{baibao}.
 
-\chuadat
+\chuadat hai thuật toán nhận tập cần quên trong phần đầu vào trước giai đoạn huấn luyện mô-đun phụ. Cấu hình đầy đủ được dẫn sang Phụ lục A. Bản chính vì vậy mô tả được thiết lập nhưng chưa đủ để lặp lại toàn bộ \cite[tr. 5--6]{baibao}.
 
+\goiy công bố cấu hình, cách chia dữ liệu và một kịch bản đánh giá yêu cầu chỉ xuất hiện sau khi huấn luyện.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -72,11 +70,12 @@
 % I.5.1 (trong PDF: 1.5.1)  Bài báo có phân tích đủ chi tiết với các trường hợp thực
 %   nghiệm chưa?
 % Liệt kê các trường hợp đã thử và chỉ ra trường hợp còn thiếu.
-\begin{tieuchi}{I.5.1}{}[]
-\dat
+\begin{tieuchi}{I.5.1}{3}[Bảng chính còn thiếu trường hợp]
+\dat Bảng 1 báo cáo ba cấp độ quên trên MNIST và CIFAR10. Hình 3 và Hình 4 xem thêm số lượng client gửi yêu cầu và mức không đồng nhất của dữ liệu \cite[tr. 6--7]{baibao}.
 
-\chuadat
+\chuadat CIFAR100 được nêu ở phần cài đặt nhưng vắng khỏi Bảng 1. FedRecovery chỉ xuất hiện ở bảng thời gian. Kết quả của thước đo suy luận thành viên được dẫn sang phụ lục \cite[tr. 6--7]{baibao}.
 
+\goiy thêm bảng tổng hợp theo tập dữ liệu, loại yêu cầu và độ đo, ghi rõ đối chứng nào không hỗ trợ trường hợp nào.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -84,21 +83,40 @@
 %   của thí nghiệm? b) Làm thế nào lựa chọn thí nghiệm? Tại sao chọn thực nghiệm này?
 % Nêu lựa chọn về dữ liệu, cách chia, baseline, độ đo; tác giả có giải thích lý do không;
 % lựa chọn đó có hợp lý không.
-\begin{tieuchi}{I.5.2}{}[]
-\dat
+\begin{tieuchi}{I.5.2}{3}[Có đối chứng, thiếu căn cứ chọn]
+\dat thiết kế dùng FedAvg làm mốc trước khi quên và huấn luyện lại làm đối chứng quên. Độ chính xác trên tập cần quên, tập còn lại và thời gian giúp theo dõi ba mục tiêu khác nhau \cite[Bảng 1--2, tr. 6--7]{baibao}.
 
-\chuadat
+\chuadat bài chính mô tả các tỷ lệ và trường hợp được chọn nhưng chưa giải thích vì sao chúng đại diện cho ứng dụng thực tế, hoặc nêu đủ giao thức để đối chiếu mức tinh chỉnh giữa các phương pháp \cite[mục 4.1, tr. 6]{baibao}.
 
+\goiy giải thích cách chọn tỷ lệ cần quên, cách chia ở từng client và cách dùng cùng điều kiện khi so sánh.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
 % I.5.3 (trong PDF: 1.5.3)  Kết quả thực nghiệm có tính nhất quán với kết luận không?
 % Tự tính lại các con số tác giả nêu ở tóm tắt và kết luận, đối chiếu với bảng.
-\begin{tieuchi}{I.5.3}{}[]
-\dat
+\begin{tieuchi}{I.5.3}{3}[Xu hướng đúng, mốc chưa rõ]
+\dat tốc độ xử lý sau yêu cầu phù hợp với xu hướng tác giả nêu. Khi quên mẫu CIFAR10, độ chính xác tập còn lại của FedAU là 86,24\%, gần đối chứng huấn luyện lại 87,36\% \cite[Bảng 1--2, tr. 6--7]{baibao}.
 
-\chuadat
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.68\linewidth]{noi_dung/hinh_trich/bang-1-cac-moc.png}\hspace{.015\linewidth}%
+  \includegraphics[width=.295\linewidth]{noi_dung/hinh_trich/bang-1-fedau.png}\\[3pt]
+  {\small\itshape Trích Bảng 1 \cite[tr. 6]{baibao}. Khối CIFAR10 với các cột FedAvg, Retraining và FedAU. Rm-Acc là độ chính xác trên tập còn lại.}
+}
+\]
 
+\chuadat mức giảm lần lượt là $87{,}77-86{,}24=1{,}53$ điểm phần trăm so với FedAvg và $87{,}36-86{,}24=1{,}12$ điểm so với huấn luyện lại. Nhận định giảm dưới 1,5\% cần chỉ rõ mốc. Ở Hình 3 bên trái, khoảng cách so với huấn luyện lại tăng khi số client yêu cầu tăng từ 1 lên 10 \cite[tr. 6--7]{baibao}.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.91\linewidth]{noi_dung/hinh_trich/hinh-3-so-client.png}\\[3pt]
+  {\small\itshape Trích Hình 3 \cite[tr. 7]{baibao}. Độ chính xác trên tập còn lại (trái) và tập cần quên (phải) khi số client yêu cầu quên thay đổi.}
+}
+\]
+
+\goiy ghi mốc so sánh và đơn vị cho từng mức giảm, tách nhận xét về tập còn lại và tập cần quên.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -106,22 +124,30 @@
 %   hơn hoặc tệ hơn không? Nếu có thì dùng hình minh họa hoặc bảng hiển thị hiệu suất hệ
 %   thống
 % Có ablation, phân tích độ nhạy siêu tham số không; dẫn bảng hoặc hình cụ thể.
-\begin{tieuchi}{I.5.4}{}[]
-\dat
+\begin{tieuchi}{I.5.4}{3}[Có khảo sát, thiếu hệ số chính]
+\dat Hình 3 thay đổi số client yêu cầu, còn Hình 4 thay đổi mức không đồng nhất của dữ liệu. Hai thí nghiệm cho thấy mỗi yếu tố ảnh hưởng thế nào đến độ chính xác trên tập cần quên và tập còn lại \cite[tr. 7]{baibao}.
 
-\chuadat
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.91\linewidth]{noi_dung/hinh_trich/hinh-4-non-iid.png}\\[3pt]
+  {\small\itshape Trích Hình 4 \cite[tr. 7]{baibao}. Kết quả trên CIFAR10 khi so sánh dữ liệu IID với hai mức Non-IID.}
+}
+\]
 
+\chuadat tác giả nêu sẽ khảo sát hệ số $\alpha$ và $\beta$, nhưng dẫn kết quả sang Phụ lục C. Bản được giao chưa cho phép kiểm tra miền giá trị ổn định của hai hệ số \cite[mục 4.3, tr. 7]{baibao}.
+
+\goiy đưa ít nhất một đồ thị quét hệ số vào phần chính, kèm độ phân tán qua các lần chạy.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
 % I.5.5 (trong PDF: 1.5.5)  Kết quả thực nghiệm có tương ứng với mục tiêu bài báo hay
 %   không?
 % Đối chiếu từng đóng góp tác giả tuyên bố với bằng chứng thực nghiệm tương ứng.
-\begin{tieuchi}{I.5.5}{}[]
-\dat
+\begin{tieuchi}{I.5.5}{4}[Đo đúng mục tiêu chính]
+\dat Bảng 1 đo đồng thời độ chính xác trên dữ liệu cần quên và dữ liệu còn lại. Bảng 2 và Hình 3 bổ sung thời gian xử lý và tình huống nhiều client, bám sát hai mục tiêu về thời gian và phạm vi quên \cite[tr. 1, 6--7]{baibao}.
 
-\chuadat
-
+\chuadat thời gian trong Bảng 2 chủ yếu mô tả công đoạn quên, còn chi phí chuẩn bị được nêu riêng. Kết quả trên đầu ra cũng chưa đủ để đánh giá mức ảnh hưởng còn lại trong bộ trích xuất đặc trưng \cite[tr. 3, 6--7]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -130,11 +156,12 @@
 % Chỉ ra điểm bất thường có thật trong bài (baseline yếu, thiếu độ lệch chuẩn, nghi rò rỉ
 % dữ liệu, số liệu lệch nhau), không viết chung chung như mẫu. Càng ít bất thường, điểm
 % càng cao.
-\begin{tieuchi}{I.5.6}{}[]
-\dat
+\begin{tieuchi}{I.5.6}{3}[Thiết lập mô phỏng còn hẹp]
+\dat Bảng 1 có giá trị trung tâm kèm độ phân tán, đồng thời ghi dấu gạch ở các phép so sánh không có kết quả \cite[tr. 6]{baibao}.
 
-\chuadat
+\chuadat thí nghiệm quên mẫu dựa vào một thiết lập mô phỏng và chỉ có 10 client. Bảng thời gian không nêu cấu hình phần cứng tại vị trí trình bày kết quả \cite[mục 4.1 và Bảng 2, tr. 6--7]{baibao}.
 
+\goiy thử thêm yêu cầu quên trên mẫu tự nhiên và công bố điều kiện đo thời gian, số lần chạy và ý nghĩa của ký hiệu phân tán.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -145,33 +172,28 @@
 % I.6.1 (trong PDF: 1.6.1)  Vấn đề cần giải quyết chính xác là gì?
 % Phát biểu lại bằng lời mình, trong 2–3 câu; chấm theo mức độ rõ ràng mà bài báo nêu vấn
 % đề.
-\begin{tieuchi}{I.6.1}{}[]
-\dat
-
-\chuadat
-
+\begin{tieuchi}{I.6.1}{5}[Bài toán được định nghĩa rõ]
+\dat bài xét mô hình đã học từ dữ liệu phân tán và yêu cầu giảm ảnh hưởng của một phần dữ liệu do client chỉ định. Mục 3 tách yêu cầu giữ dự đoán trên dữ liệu còn lại khỏi yêu cầu thay đổi dự đoán trên dữ liệu cần quên, đồng thời phân biệt yêu cầu theo mẫu, lớp và client \cite[tr. 2--3]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
 % I.6.2 (trong PDF: 1.6.2)  Ý tưởng đang xem xét có hiệu quả đáng kể không?
 % Mức cải thiện cụ thể; có độ lệch chuẩn, kiểm định thống kê hay chạy lặp nhiều lần không
 % (trung bình, độ lệch chuẩn, t-test, mức độ ảnh hưởng).
-\begin{tieuchi}{I.6.2}{}[]
-\dat
+\begin{tieuchi}{I.6.2}{4}[Hiệu quả thực nghiệm đáng kể]
+\dat ở trường hợp quên mẫu CIFAR10, FedAU đạt độ chính xác $0{,}35\pm0{,}07\%$ trên tập cần quên và $86{,}24\pm0{,}16\%$ trên tập còn lại. Huấn luyện lại tương ứng đạt $1{,}90\pm0{,}20\%$ và $87{,}36\pm0{,}23\%$. Bảng 2 cho thấy lợi thế rõ về bậc thời gian của bước xử lý \cite[tr. 6--7]{baibao}.
 
-\chuadat
-
+\chuadat độ phân tán trong bảng hữu ích, nhưng phần chính chưa cho thấy kiểm định chênh lệch hiệu năng hay phép đo ảnh hưởng còn lại bên trong bộ đặc trưng \cite[tr. 3, 6--7]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
 % I.6.3 (trong PDF: 1.6.3)  Chất lượng của những bài báo nghiên cứu tham chiếu thế nào?
 % Nơi đăng của các tài liệu chính, độ cập nhật; có dựa nhiều vào preprint hay tự trích dẫn
 % không.
-\begin{tieuchi}{I.6.3}{}[]
-\dat
+\begin{tieuchi}{I.6.3}{4}[Nguồn chính có nơi công bố]
+\dat các đối chứng và nền tảng có nguồn từ AISTATS, AAAI, INFOCOM, ICML, IEEE/ACM Transactions on Networking và IEEE TIFS. Những nguồn này phù hợp để giải thích thiết lập FedAvg, huấn luyện lại và các hướng quên hiện có \cite[tr. 8--9]{baibao}.
 
-\chuadat
-
+\chuadat một số nguồn khảo sát hoặc kiểm chứng vẫn được ghi dưới dạng preprint. Hai dòng Liu 2022a và 2022b trùng thông tin công bố, làm tăng số mục tham khảo mà không bổ sung bằng chứng \cite[tr. 8--9]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -179,11 +201,12 @@
 %   đây có tốt, có hiệu quả hay không?
 % So sánh có công bằng không (cùng dữ liệu, cùng backbone, cùng điều kiện); baseline có đủ
 % mạnh và đủ mới không.
-\begin{tieuchi}{I.6.4}{}[]
-\dat
+\begin{tieuchi}{I.6.4}{3}[Đối chứng phủ chưa đều]
+\dat Bảng 1 so sánh FedAU với huấn luyện lại, Amnesiac, Class-dis và FedEraser theo cùng cặp dữ liệu và kiến trúc ở từng khối. Đối chứng huấn luyện lại có kết quả cho cả ba cấp quên \cite[tr. 6]{baibao}.
 
-\chuadat
+\chuadat nguồn đối chứng không phủ đều mọi tổ hợp. FedRecovery có thời gian nhưng không có độ chính xác trong Bảng 1. Phần chính chưa cung cấp đủ cấu hình đối chứng để đánh giá mức công bằng trong tinh chỉnh \cite[tr. 6--7]{baibao}.
 
+\goiy công bố cấu hình và lý do thiếu kết quả của từng đối chứng. Bổ sung cặp thời gian và độ chính xác cho cùng một lượt thử.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -191,9 +214,10 @@
 %   phổ biến thành ứng dụng thực tế được không?
 % Chi phí tính toán; giả định nào cản trở triển khai thực tế; đã thử trong điều kiện thật
 % chưa.
-\begin{tieuchi}{I.6.5}{}[]
-\dat
+\begin{tieuchi}{I.6.5}{3}[Khả thi ở mức mô phỏng]
+\dat thuật toán có quy trình huấn luyện và xử lý yêu cầu cụ thể, đã được thử trên nhiều cấp quên. Nhận xét 2 cho biết tác giả có thể chuẩn bị mô-đun phụ chỉ vài epoch trước yêu cầu \cite[tr. 4--7]{baibao}.
 
-\chuadat
+\chuadat đó vẫn là thiết lập cần xác định dữ liệu cần quên đủ sớm. Kết quả mô phỏng chưa xác lập độ trễ đầu cuối hoặc độ tin cậy trên hệ thống học liên kết đang vận hành \cite[tr. 4--6]{baibao}.
 
+\goiy đo thời gian chờ, chi phí liên lạc và hiệu năng khi yêu cầu phát sinh sau khi huấn luyện.
 \end{tieuchi}

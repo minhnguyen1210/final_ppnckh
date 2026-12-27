@@ -32,25 +32,25 @@
 % --------------------------------------------------------------------------
 % NHẬN XÉT CHUNG BƯỚC 3: 1-2 câu, in dưới tên bước trong bảng đánh giá.
 \begin{nhanxet}{3}
-
+Mục tiêu so sánh các nhóm mô hình trên hai bộ dữ liệu PPG giúp suy ra một số dự đoán có thể kiểm tra. Luận văn chưa phát biểu các dự đoán đó thành giả thiết nghiên cứu và chưa nêu trước điều kiện để xác nhận từng giả thiết \cite[tr. 14--15, 26]{luanvan}.
 \end{nhanxet}
 
 % --------------------------------------------------------------------------
 % NỘI DUNG CẦN CHỈNH SỬA CỦA BƯỚC 3: 1-2 câu, in ở bảng tổng hợp điểm.
 \begin{viecsua}{3}
-
+Phát biểu từng giả thiết cùng yếu tố thay đổi, biến kết quả và chiều kỳ vọng. Quy định trước độ đo chính theo nhiệm vụ và kiểm tra liệu kết quả còn giữ được khi điều kiện ghi thay đổi \cite[tr. 46--49, 63--64]{luanvan}.
 \end{viecsua}
 
 % --------------------------------------------------------------------------
 % 3.1  Có giả thiết dựa trên vấn đề và lý thuyết, xác định tiêu điểm, kiểm định được
 % Đọc trong luận văn: (không có)
 % Căn cứ: Bài 2 – Bước 3 (slide tr. 48–59)
-\begin{tieuchi}{3.1}{}[]
-\dat
+\begin{tieuchi}{3.1}{2}[Có mục tiêu, thiếu giả thiết]
+\dat mục 1.2 nêu mục tiêu so sánh các nhóm mô hình trên PPG-DaLiA và ScientISST MOVE. Mục 2.5 giải thích vì sao tác giả khảo sát khả năng dùng sai số tái tạo làm đặc trưng định danh \cite[tr. 14--15, 26]{luanvan}.
 
-\chuadat
+\chuadat hai mục này trình bày mục tiêu và khoảng trống, nhưng chưa nêu dự đoán có hướng hoặc điều kiện quan sát để bác bỏ dự đoán. Do đó khó phân biệt điều được kỳ vọng trước thực nghiệm với phần diễn giải sau khi đã có kết quả.
 
-\goiy
+\goiy phát biểu trước dự đoán cho từng nhiệm vụ. Ví dụ, với cùng quy trình đánh giá trên mỗi bộ dữ liệu, mô hình tái tạo có điều kiện danh tính được kỳ vọng cho ROC-AUC xác thực cao hơn cấu hình đối chứng tương ứng.
 
 \end{tieuchi}
 
@@ -59,12 +59,14 @@
 % biến phụ thuộc (DV)
 % Đọc trong luận văn: Suy ra từ 1.2 (tr. 14–15), 2.5 (tr. 26)
 % Căn cứ: Bài 2 – Bước 3 (slide tr. 48–59)
-\begin{tieuchi}{3.2}{}[]
-\dat
+\begin{tieuchi}{3.2}{3}[Suy ra được loại và biến]
+\dat từ mục tiêu và khoảng trống có thể đề xuất ba giả thiết giải thích về ảnh hưởng của lựa chọn mô hình hoặc điều kiện danh tính lên kết quả \cite[tr. 14--15, 26]{luanvan}.
 
-\chuadat
+\nhan{Biến theo giả thiết} H1 thay đổi nhóm mô hình và đo hiệu năng theo từng nhiệm vụ. H2 thay đổi danh tính khai báo từ khớp sang khác trên cùng tín hiệu và đo sai số tái tạo. H3 đối chiếu nhóm học độ đo với nhóm mô hình sinh theo từng nhiệm vụ, ưu tiên Accuracy cho nhận dạng, ROC-AUC và EER cho xác thực \cite[tr. 42--51, 57--58]{luanvan}.
 
-\goiy
+\chuadat luận văn chưa phát biểu loại giả thiết, gắn từng yếu tố với biến kết quả chính hay quy định chiều kỳ vọng. Trên PPG-DaLiA, SNN-T cao hơn Diffusion về Accuracy, còn Diffusion cao hơn về F1, nên kết luận H3 phụ thuộc độ đo được chọn \cite[tr. 14--15, 26, Bảng 4.1]{luanvan}.
+
+\goiy ghi rõ biến độc lập và phụ thuộc của từng giả thiết, quy định độ đo chính trước thực nghiệm và giữ chung bộ dữ liệu cùng cách chia tập khi so sánh.
 
 \end{tieuchi}
 
@@ -72,11 +74,11 @@
 % 3.3  Giả thiết mạnh: phù hợp mục tiêu, kiểm định được, tốt hơn giả thiết cạnh tranh
 % Đọc trong luận văn: Suy ra từ 1.2 (tr. 14–15), 2.5 (tr. 26)
 % Căn cứ: Bài 2 – Bước 3 (slide tr. 48–59)
-\begin{tieuchi}{3.3}{}[]
-\dat
+\begin{tieuchi}{3.3}{2}[Chưa loại trừ lý giải cạnh tranh]
+\dat việc đặt nhiều nhóm mô hình trên cùng một khung đánh giá tạo cơ sở để đối chiếu theo hai nhiệm vụ \cite[tr. 26, 50--51]{luanvan}.
 
-\chuadat
+\chuadat các kết quả cũng có thể chịu ảnh hưởng của cách lấy mẫu. Mục 5.2 thừa nhận các đoạn huấn luyện và kiểm tra đến từ cùng chuỗi ghi, nên chưa rõ lợi thế quan sát được có giữ khi đánh giá ở phiên ghi độc lập \cite[tr. 63--64]{luanvan}.
 
-\goiy
+\goiy nêu trước lý giải cạnh tranh và đối chiếu thứ hạng mô hình trên tập kiểm tra tách theo phiên với thứ hạng trong thiết lập hiện tại. Nếu dữ liệu thiếu phiên độc lập, giới hạn kết luận ở thiết lập đã kiểm tra.
 
 \end{tieuchi}

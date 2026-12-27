@@ -32,4 +32,9 @@ Ghi mọi lỗi tìm thấy trong luận văn vào đây để không ai viết 
 | --- | --- | --- | --- | --- | --- | --- |
 | VD-02 | 5.5 | tr. 36, công thức 3.1–3.4 | Z-score theo từng đoạn mâu thuẫn với câu "ước lượng từ tập huấn luyện" | Phương pháp | Trung bình | |
 | VD-03 | 5.5 | tr. 27, Hình 3.1; tr. 37 | Hình vẽ phân đoạn trước khi chia tập, phần chữ nói phân đoạn riêng từng tập | Phương pháp | Trung bình | |
-| D-01 | | | | | | |
+| D-01 | 5.3 | tr. 29–30 và 63–64, mục 3.1.1 và 5.2 | Có lý do loại mẫu và mô tả chia theo thời gian, nhưng thiếu tỷ lệ hoặc số cửa sổ theo tập và cách lập tập xác thực để chỉnh ngưỡng | Phương pháp | Trung bình | C (7.1), A (7.5) |
+| D-02 | 4.4 | tr. 14–15, 27, 41–42 và 51, mục 1.2, Hình 3.1, mục 3.1.5–3.1.6, Bảng 4.1–4.2 | Đã thực hiện quy trình lõi và báo kết quả trên hai bộ PPG. Người đọc phải dò thêm hình và phần phương pháp để xác định hai mô-đun tùy chọn nằm ngoài cấu hình đã chạy | Phương pháp | Nhỏ | C (Bước 4) |
+| D-03 | 5.2 | tr. 42–46 và 63–64, Bảng 3.1, mục 5.2 | Nêu kiểu mô hình và thư viện nhưng thiếu cấu hình huấn luyện đủ chi tiết và chưa đánh giá qua nhiều lần khởi tạo | Phương pháp | Trung bình | C (Bước 6), A (7.5) |
+| D-04 | 3.1–3.2 | tr. 14–15, 26 và 46–49, mục 1.2, 2.5 và 3.1.8 | Có mục tiêu và độ đo, nhưng chưa phát biểu giả thiết có thể kiểm định, chưa xác định biến độc lập và biến kết quả cho từng giả thiết | Phương pháp | Trung bình | C (7.1) |
+| D-05 | 5.4 | tr. 33–35, mục 3.1.2 | Có tần số cắt và lý do chọn dải thông, nhưng thiếu bậc lọc Butterworth và cách xử lý pha khi lọc | Phương pháp | Trung bình | A (7.5) |
+| D-06 | 5.6 | tr. 28–31, 66, mục 3.1.1 và 5.3 | Có nhắc bước ẩn danh và hướng bảo vệ mẫu sinh trắc. Cần dẫn điều khoản cấp phép của PPG-DaLiA và ScientISST MOVE, cùng cách bảo quản mẫu trong thực nghiệm | Nội dung | Trung bình | A (7.5) |
