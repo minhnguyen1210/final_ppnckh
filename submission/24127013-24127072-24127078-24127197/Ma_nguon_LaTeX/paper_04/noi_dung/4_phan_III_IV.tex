@@ -1,71 +1,71 @@
 % !TEX root = ../BaoCao_Paper04.tex
 
-\begin{tieuchi}{III.1}{}[]
-\dat
+\begin{tieuchi}{III.1}{4}[Tựa nêu rõ cơ chế và lĩnh vực]
+\dat cụm \emph{Unlearning during Learning} diễn đạt ý chuẩn bị khả năng quên khi đang học. Phụ đề thu hẹp phạm vi xuống quên máy liên kết. Tên bài và danh sách tác giả nhất quán giữa tệp và kỷ yếu \cite[tr. 1]{baibao}\cite{ijcai-proceedings}.
 
-\chuadat
-
+\chuadat cụm \emph{efficient} chưa chỉ rõ hiệu quả nằm ở độ trễ của bước quên. Bản arXiv đăng trước là preprint của cùng công trình \cite{fedau-arxiv}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.2}{}[]
-\dat
+\begin{tieuchi}{III.2}{4}[Tóm tắt rõ, thiếu số định lượng]
+\dat tóm tắt nêu động cơ, mô-đun phụ, phép cập nhật và các mức quên. Bảng 1--2 và Hình 3 cung cấp bằng chứng cho nhiều phần của tuyên bố về hiệu quả \cite[tr. 1, 6--7]{baibao}.
 
-\chuadat
-
+\chuadat tóm tắt chưa có số đo đại diện cho đánh đổi thời gian và độ chính xác, đồng thời nêu CIFAR100 dù hai bảng chính không cho người đọc đối chiếu kết quả trên bộ này \cite[tr. 1, 6--7]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.3}{}[]
-\dat
-
-\chuadat
-
+\begin{tieuchi}{III.3}{5}[Động cơ và mục tiêu mạch lạc]
+\dat phần giới thiệu đi từ thiết lập học liên kết đến nhu cầu xử lý yêu cầu quên. Sau khi nêu nhược điểm của huấn luyện lại, cập nhật và cắt tỉa, tác giả quy về hai mục tiêu rõ là giảm thời gian chờ và hỗ trợ các mức yêu cầu khác nhau \cite[tr. 1--2]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.3.1}{}[]
-\dat
+\begin{tieuchi}{III.3.1}{4}[Tài liệu hỗ trợ đúng trọng tâm]
+\dat phần giới thiệu dùng Liu và cộng sự cho hướng huấn luyện lại hoặc loại dữ liệu client, Graves và cộng sự cho một đối chứng cập nhật mô hình, và Wang và cộng sự cho hướng cắt tỉa. Các trích dẫn này gắn trực tiếp với động cơ đề xuất FedAU \cite[tr. 1, 8--9]{baibao}.
 
-\chuadat
-
+\chuadat phần động cơ đánh giá khá rộng về tính thực tiễn. Đối chiếu định lượng giữa các công trình ở phần này sẽ giúp người đọc xác định chính xác giới hạn mà FedAU nhắm tới \cite[tr. 1--2]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.3.2}{}[]
-\dat
+\begin{tieuchi}{III.3.2}{4}[Khác biệt thể hiện rõ]
+\dat các phương pháp được giới thiệu thường dành thêm một bước xử lý khi có yêu cầu. FedAU học mô-đun phụ sớm và dùng phép tuyến tính sau yêu cầu. Hình 1 làm rõ khác biệt ở thời điểm và vị trí của phép cập nhật \cite[tr. 1--3]{baibao}.
 
-\chuadat
-
+\chuadat so sánh khái niệm chưa lượng hóa phần chi phí được chuyển sang huấn luyện hoặc lưu mô-đun cho nhiều yêu cầu \cite[tr. 4--5, 7]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.3.3}{}[]
-\dat
+\begin{tieuchi}{III.3.3}{3}[Có chỉ dẫn, thiếu dàn ý tổng]
+\dat phần giới thiệu tóm tắt lợi thế chính và dẫn tới mục 3.2, 3.3, 3.4 và 4. Đầu mục 3 còn liệt kê trình tự từ thiết lập đến phân tích lý thuyết \cite[tr. 1--2]{baibao}.
 
-\chuadat
+\chuadat bài chưa có đoạn dàn ý toàn văn ở cuối phần giới thiệu và chỉ mô tả hiệu quả theo hướng định tính tại vị trí đó \cite[tr. 2]{baibao}.
 
+\goiy thêm một câu nối từ phương pháp sang các nhóm kết quả, kèm một kết quả đại diện và chỉ dẫn tới phần đánh giá.
 \end{tieuchi}
 
-\begin{tieuchi}{III.4}{}[]
-\dat
+\begin{tieuchi}{III.4}{3}[Rõ thuật toán, thiếu điều kiện chọn hệ số]
+\dat Hình 1, Hình 2 và hai giả mã làm rõ các thành phần chính. Mệnh đề 1 giải thích tính tuyến tính của lớp cuối, còn Định lý 1 phát biểu điều kiện đạt hai yêu cầu đầu ra khi một client xin quên \cite[tr. 3--6]{baibao}.
 
-\chuadat
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.86\linewidth]{noi_dung/hinh_trich/hinh-1-co-che.png}\\[3pt]
+  {\small\itshape Trích phần bên phải Hình 1 \cite[tr. 3]{baibao}. Hai mô-đun dùng chung bộ trích xuất đặc trưng. Phép tuyến tính kết hợp trọng số của hai mô-đun ở lớp cuối.}
+}
+\]
 
+\chuadat định lý phát biểu sự tồn tại hệ số phù hợp. Cách chọn chi tiết và chứng minh nằm ngoài phần nội dung được giao. Số công thức nhảy từ (3) sang (6), và phần mô tả quên lớp có chỗ dẫn sang thuật toán quên mẫu \cite[tr. 3--6]{baibao}.
+
+\goiy chỉnh các dẫn chiếu, đưa quy tắc chọn hệ số cùng điều kiện áp dụng và chi phí bộ nhớ vào phần phương pháp.
 \end{tieuchi}
 
-\begin{tieuchi}{III.5}{}[]
-\dat
+\begin{tieuchi}{III.5}{4}[Bảng hình hỗ trợ, phạm vi còn hẹp]
+\dat Bảng 1 đặt kết quả độ chính xác của dữ liệu cần quên và còn lại cạnh nhau theo từng đối chứng. Bảng 2 báo riêng bậc thời gian, Hình 3--4 giúp theo dõi ảnh hưởng của số client và phân bố dữ liệu \cite[tr. 6--7]{baibao}.
 
-\chuadat
-
+\chuadat cấu hình và các kết quả bổ sung nằm ngoài phần chính. Hình 3 nên tách rõ nhận định về độ chính xác còn lại khỏi nhận định về hiệu quả quên để người đọc kiểm chứng từng vế \cite[tr. 7]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.6}{}[]
-\dat
+\begin{tieuchi}{III.6}{3}[Kết luận thiếu giới hạn rõ]
+\dat mục 5 nhắc lại cơ chế mô-đun phụ, phép cập nhật nhẹ và khả năng hỗ trợ nhiều client, nhiều mức quên. Các nội dung đó tương ứng với phạm vi thử nghiệm đã trình bày \cite[tr. 6--7]{baibao}.
 
-\chuadat
+\chuadat kết luận chưa tổng hợp điều kiện cần chuẩn bị mô-đun trước, chi phí bị chuyển sang giai đoạn học và giới hạn của đánh giá trên đầu ra hoặc trên nhóm client mô phỏng \cite[tr. 4--7]{baibao}.
 
+\goiy kết thúc bằng tuyên bố có phạm vi và nêu hai hướng tiếp theo là đo chi phí đầu cuối và kiểm tra yêu cầu đến bất ngờ.
 \end{tieuchi}
 
-\begin{tieuchi}{IV.1}{}[]
-\dat
-
-\chuadat
-
+\begin{tieuchi}{IV.1}{5}[Công bố chính thức, đọc công khai]
+\dat IJCAI 2024 đã công bố bài ở tr. 4035--4043 \cite[tr. 1, 9]{baibao}. Trang kỷ yếu có DOI và cung cấp bản PDF đọc công khai \cite{ijcai-proceedings}.
 \end{tieuchi}
