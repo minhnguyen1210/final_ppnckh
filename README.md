@@ -61,6 +61,7 @@ final_ppnckh/
 │   ├── luan_van/           Luận văn được đánh giá
 │   ├── huong_dan/          Đề bài, slide, 2 file mẫu
 │   └── goc/                File zip gốc giảng viên gửi
+├── submission/             Gói nộp bài, tự sinh, không sửa tay
 ├── tools/                  Script build, kiểm tra và đóng gói nộp bài
 ├── .github/                Tự động kiểm tra, build PDF và tạo gói nộp
 └── AGENTS.md, CLAUDE.md    Quy tắc cho trợ lý AI làm việc trong repo
@@ -70,4 +71,4 @@ final_ppnckh/
 
 - 4 báo cáo đánh giá bài báo, 1 báo cáo đánh giá luận văn, 1 bảng phân công có tỷ lệ hoàn thành.
 - Mỗi báo cáo có bản `.pdf`, kèm mã nguồn LaTeX.
-- Tất cả đặt trong thư mục tên là 4 MSSV nối bằng dấu gạch ngang, rồi nén thành một file `.zip`. Minh tạo bằng `python tools/dong_goi.py`, hoặc tải bản `submission` mới nhất ở tab Actions; kết quả nằm trong `submission/` trên máy, không đẩy lên GitHub. File `.zip` chỉ được tạo khi cả 5 báo cáo và bảng phân công đã đủ nội dung.
+- Tất cả đặt trong thư mục tên là 4 MSSV nối bằng dấu gạch ngang, rồi nén thành một file `.zip`. Minh tạo bằng `python tools/dong_goi.py`, hoặc tải bản `submission` mới nhất ở tab Actions; kết quả nằm trong [submission](submission/). File `.zip` chỉ được tạo khi cả 5 báo cáo và bảng phân công đã đủ nội dung.

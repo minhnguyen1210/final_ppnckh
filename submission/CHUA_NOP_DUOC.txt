@@ -1,0 +1,54 @@
+﻿BÀI CHƯA ĐỦ ĐỂ NỘP. Các file PDF trong thư mục bên cạnh mới là bản nháp.
+Hoàn thành các việc dưới đây rồi chạy lại: python tools/dong_goi.py
+
+## Kết quả kiểm tra
+
+**Có 18 lỗi phải sửa** (chế độ nộp bài).
+
+| Báo cáo | Đã chấm | Điểm chung | Xếp loại |
+| --- | --- | --- | --- |
+| Bài 1, Shen | 0/39 |  |  |
+| Bài 2, Archana | 0/39 |  |  |
+| Bài 3, OrdCon | 0/39 |  |  |
+| Bài 4, FedAU | 0/39 |  |  |
+| Luận văn | 0/39 |  |  |
+
+### Lỗi
+
+**Bài 1, Shen**
+
+- Chưa chấm tiêu chí nào.
+- Còn 13 chỗ chữ đỏ (`\candien`) phải điền ngoài bảng tiêu chí.
+- Chưa khai báo việc dùng AI (`\khaibaoai`).
+
+**Bài 2, Archana**
+
+- Chưa chấm tiêu chí nào.
+- Còn 13 chỗ chữ đỏ (`\candien`) phải điền ngoài bảng tiêu chí.
+- Chưa khai báo việc dùng AI (`\khaibaoai`).
+
+**Bài 3, OrdCon**
+
+- Chưa chấm tiêu chí nào.
+- Còn 13 chỗ chữ đỏ (`\candien`) phải điền ngoài bảng tiêu chí.
+- Chưa khai báo việc dùng AI (`\khaibaoai`).
+
+**Bài 4, FedAU**
+
+- Chưa chấm tiêu chí nào.
+- Còn 12 chỗ chữ đỏ (`\candien`) phải điền ngoài bảng tiêu chí.
+- Chưa khai báo việc dùng AI (`\khaibaoai`).
+
+**Luận văn**
+
+- Chưa chấm tiêu chí nào.
+- Bước chưa có nhận xét chung: 1, 2, 3, 4, 5, 6, 7.
+- Bước chưa có nội dung cần chỉnh sửa (`viecsua`): 1, 2, 3, 4, 5, 6, 7.
+- Còn 17 chỗ chữ đỏ (`\candien`) phải điền ngoài bảng tiêu chí.
+- Chưa khai báo việc dùng AI (`\khaibaoai`).
+
+**Phần chung**
+
+- Bảng phân công còn 4 người chưa có tỷ lệ hoàn thành.
+
+_Script chỉ kiểm tra hình thức và độ đầy đủ, không đánh giá nhận xét đúng hay sai về chuyên môn._

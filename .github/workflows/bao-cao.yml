@@ -82,6 +82,7 @@ jobs:
           exit $ma
 
       - name: Tạo gói nộp bài (submission)
+        id: goi
         if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: |
           { echo; echo "### Gói nộp bài"; echo; echo '```text'; } >> "$GITHUB_STEP_SUMMARY"
@@ -90,15 +91,17 @@ jobs:
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           [ "$ma" -eq 0 ] || [ "$ma" -eq 2 ]
 
-      - name: Nhắc cập nhật bao_cao/pdf
+      - name: Nhắc cập nhật bao_cao/pdf và submission
         if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
         run: |
-          moc=$(git log -1 --format=%H -- bao_cao/pdf)
-          moi=$(git diff --name-only "$moc" HEAD -- bao_cao ':!bao_cao/pdf' ':!bao_cao/template' ':!*.md')
-          if [ -n "$moi" ]; then
-            echo "::warning::bao_cao/pdf trên main cũ hơn nội dung báo cáo. Minh chạy: python tools/build.py --xuat, rồi mở PR."
-            { echo; echo "⚠️ **\`bao_cao/pdf\` trên main cũ hơn nội dung báo cáo.** Bản mới nhất nằm trong mục Artifacts của trang này. Minh chạy \`python tools/build.py --xuat\` rồi mở PR để cập nhật."; } >> "$GITHUB_STEP_SUMMARY"
-          fi
+          for thu_muc in bao_cao/pdf submission; do
+            moc=$(git log -1 --format=%H -- "$thu_muc")
+            moi=$(git diff --name-only "${moc:-HEAD}" HEAD -- bao_cao ':!bao_cao/pdf' ':!bao_cao/template' ':!*.md')
+            if [ -z "$moc" ] || [ -n "$moi" ]; then
+              echo "::warning::$thu_muc trên main cũ hơn nội dung báo cáo. Minh chạy: python tools/build.py --xuat, rồi mở PR."
+              { echo; echo "⚠️ **\`$thu_muc\` trên main cũ hơn nội dung báo cáo.** Bản mới nhất nằm ở mục Artifacts của trang này. Minh chạy \`python tools/build.py --xuat\` rồi mở PR để cập nhật."; } >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
 
       - name: Đính kèm PDF
         if: ${{ !cancelled() }}
@@ -110,7 +113,7 @@ jobs:
           retention-days: 14
 
       - name: Đính kèm gói nộp bài
-        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.goi.outcome == 'success' }}
         uses: actions/upload-artifact@v7
         with:
           name: submission

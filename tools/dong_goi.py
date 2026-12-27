@@ -3,7 +3,7 @@
 
     python tools/dong_goi.py
 
-Kết quả nằm trong submission/, không đẩy lên GitHub:
+Kết quả nằm trong submission/. Lệnh python tools/build.py --xuat cũng chạy script này.
     submission/MSSV1-MSSV2-MSSV3-MSSV4/        6 file PDF và thư mục Ma_nguon_LaTeX
     submission/MSSV1-MSSV2-MSSV3-MSSV4.zip     file để nộp, chỉ tạo khi bài đã đủ
     submission/CHUA_NOP_DUOC.txt               danh sách việc còn thiếu, nếu có
@@ -63,7 +63,7 @@ def chep_ma_nguon(dich):
                 (dich / rel).write_text(nd, encoding="utf-8", newline="\n")
             else:
                 shutil.copyfile(f, dich / rel)
-    (dich / "DOC_TRUOC.txt").write_text(DOC_TRUOC, encoding="utf-8-sig", newline="\r\n")
+    (dich / "DOC_TRUOC.txt").write_text(DOC_TRUOC, encoding="utf-8-sig", newline="\n")
 
 
 def main():
@@ -73,14 +73,18 @@ def main():
     tv = json.loads((REPO / "tools/thanh_vien.json").read_text(encoding="utf-8"))
     ten = "-".join(sorted(tv[g]["mssv"] for g in "ABCD"))
 
+    build.co_dinh_gio()
     kt = subprocess.run([sys.executable, str(REPO / "tools/kiem_tra.py"), "--nop-bai"], capture_output=True)
-    thieu = kt.stdout.decode("utf-8", "replace") if kt.returncode else ""
+    thieu = kt.stdout.decode("utf-8", "replace").replace("\r\n", "\n") if kt.returncode else ""
 
-    with tempfile.TemporaryDirectory() as tam:
-        goi = Path(tam) / ten
+    # Đường dẫn cố định: đổi thư mục tạm thì mã định danh trong PDF cũng đổi dù nội dung giữ nguyên
+    tam = Path(tempfile.gettempdir()) / "ppnckh_dong_goi"
+    shutil.rmtree(tam, ignore_errors=True)
+    try:
+        goi = tam / ten
         nguon = goi / "Ma_nguon_LaTeX"
         chep_ma_nguon(nguon)
-        thu = Path(tam) / "bien_dich"
+        thu = tam / "bien_dich"
         shutil.copytree(nguon, thu)
         build.GOC = thu
         hong = False
@@ -101,6 +105,8 @@ def main():
         (RA / f"{ten}.zip").unlink(missing_ok=True)
         (RA / "CHUA_NOP_DUOC.txt").unlink(missing_ok=True)
         shutil.copytree(goi, RA / ten, dirs_exist_ok=True)
+    finally:
+        shutil.rmtree(tam, ignore_errors=True)
 
     print(f"\nĐã tạo submission/{ten}/")
     if co_san:
@@ -109,7 +115,7 @@ def main():
         (RA / "CHUA_NOP_DUOC.txt").write_text(
             "BÀI CHƯA ĐỦ ĐỂ NỘP. Các file PDF trong thư mục bên cạnh mới là bản nháp.\n"
             "Hoàn thành các việc dưới đây rồi chạy lại: python tools/dong_goi.py\n\n" + thieu,
-            encoding="utf-8-sig")
+            encoding="utf-8-sig", newline="\n")
         print("CHƯA NỘP ĐƯỢC: xem submission/CHUA_NOP_DUOC.txt. File .zip chỉ tạo khi bài đã đủ.")
         sys.exit(2)
     shutil.make_archive(str(RA / ten), "zip", RA, ten)
