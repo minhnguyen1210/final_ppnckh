@@ -496,7 +496,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 - III.4, II.5: sai công thức ở Mục 2: IoU bị đảo tử và mẫu, Dice dùng phép hợp ở tử số trong khi phần chữ lúc nói "false positives and false negatives", lúc nói "true positives and false positives" (tr. 5); SSIM đặt ngoặc sai; chỉ số ở MSSIM không thống nhất; IoU chỉ được mô tả cho bounding box.
 - I.2: xếp nhóm lẫn lộn: Shankar (GLCM, GLRM, LBP + ANN) không phải học sâu; Zhou (chẩn đoán lỗi ổ trục, tr. 8) không phải xử lý ảnh.
 - III.5: bảng và phần chữ không khớp: MPR-CNN (Jiang 2021) được nêu ở tóm tắt (tr. 1), trong bảng (tr. 10) và phần thảo luận (tr. 27), nhưng không được mô tả trong phần chữ của mục khử nhiễu. Mô hình của Sori và cộng sự (2021) thì có được mô tả, nhưng mang ba tên khác nhau: "DR-Net" (tr. 8), "DFT-Net" (tr. 1, 10, 27) và "DFD-Net" trong danh mục tài liệu (tr. 33). Phần thảo luận chủ yếu lặp lại bảng.
-- I.5.6, I.6.2: lấy nguyên các kết quả 99–100% mà không bình luận về overfitting hay chất lượng bộ dữ liệu; không so sánh trên benchmark chung.
+- I.5.6, I.6.2: phần chữ khen các kết quả 99–100% mà không bình luận về overfitting (Table 5, tr. 17 có cảnh báo cho kết quả 100%); không so sánh trên benchmark chung.
 - I.3, I.1: bài đăng năm 2024 nhưng không bàn về ViT, Transformer hay mô hình diffusion; TLTK chủ yếu từ 2020–2022.
 - II.5: lỗi trích dẫn "Chunwei Tiana", "Peng et al. March 2020" (tr. 8), "et al. et al." (tr. 26); văn phong nhiều từ sáo rỗng.
 - II.1: tạp chí uy tín nhưng chất lượng bài thấp. Đây là điểm đáng bàn trong kết luận; điểm II.1 cao không kéo theo các tiêu chí khác cao.

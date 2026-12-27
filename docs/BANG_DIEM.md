@@ -14,7 +14,7 @@
 | Bài | Người chấm | Đã chấm | Phần I | Phần II | Phần III | Phần IV | **Chung** | Thang 10 | Xếp loại | Khuyến nghị |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bài 1, Shen | Linh | 0/39 |  |  |  |  |  |  |  |  |
-| Bài 2, Archana | Minh | 0/39 |  |  |  |  |  |  |  |  |
+| Bài 2, Archana | Minh | 39/39 | 2,47 | 2,71 | 2,22 | 5,00 | **2,56** | 5,12 | Trung bình | Sửa lớn |
 | Bài 3, OrdCon | Đức Anh | 0/39 |  |  |  |  |  |  |  |  |
 | Bài 4, FedAU | Loan | 0/39 |  |  |  |  |  |  |  |  |
 
@@ -22,14 +22,14 @@
 
 | Bước | Có điểm | Tổng điểm | Điểm TB | Xếp loại |
 | --- | --- | --- | --- | --- |
-| 1. Xác định vấn đề nghiên cứu | 0/6 |  |  |  |
-| 2. Tìm hiểu các khái niệm, lý thuyết và nghiên cứu liên quan | 0/5 |  |  |  |
+| 1. Xác định vấn đề nghiên cứu | 6/6 | 18 | 3,00 | Trung bình |
+| 2. Tìm hiểu các khái niệm, lý thuyết và nghiên cứu liên quan | 5/5 | 14 | 2,80 | Trung bình |
 | 3. Xây dựng giả thiết nghiên cứu | 0/3 |  |  |  |
 | 4. Xây dựng đề cương – thiết kế nghiên cứu | 0/4 |  |  |  |
 | 5. Thu thập dữ liệu | 0/6 |  |  |  |
 | 6. Phân tích dữ liệu | 0/5 |  |  |  |
 | 7. Giải thích kết quả và viết báo cáo cuối cùng | 0/10 |  |  |  |
-| **Chung** | **0/39** |  |  |  |
+| **Chung** | **11/39** | 32 | 2,91 | Trung bình |
 
 <!-- KET_THUC_TU_SINH -->
 

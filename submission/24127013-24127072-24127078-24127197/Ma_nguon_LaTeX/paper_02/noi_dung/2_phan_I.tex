@@ -1,106 +1,143 @@
 % !TEX root = ../BaoCao_Paper02.tex
 
-\begin{tieuchi}{I.1}{}[]
-\dat
+\begin{tieuchi}{I.1}{3}[Chủ đề thời sự, chưa rõ khoảng trống]
+\nhan{Vấn đề thách thức bài nêu ra} phương pháp xử lý ảnh truyền thống \trich{often rely on handcrafted algorithms and heuristics} \cite[tr. 1]{baibao}; học sâu tự học được đặc trưng nhưng cần nhiều dữ liệu, tài nguyên và khó diễn giải \cite[tr. 1--2]{baibao}.
 
-\chuadat
+\nhan{Chủ đề được chọn} tổng hợp học sâu cho năm tác vụ gồm khôi phục, tăng cường, phân đoạn, trích xuất đặc trưng và phân loại ảnh, ứng dụng trong ảnh y tế, vệ tinh, hoa quả \cite[tr. 2--3]{baibao}. Chủ đề thời sự, có nhu cầu thật.
 
+\nhan{Chưa phải hướng ít người làm} trước đó đã có tổng quan riêng về khử nhiễu \cite{tian}, phân đoạn \cite{minaee} và tăng cường ảnh thiếu sáng \cite{li}. Bài không nêu các tổng quan này còn thiếu gì.
 \end{tieuchi}
 
-\begin{tieuchi}{I.2}{}[]
-\dat
+\begin{tieuchi}{I.2}{2}[Khảo sát mỏng, chỉ tóm tắt]
+\nhan{Những khảo sát và nền tảng đã điểm qua}
 
-\chuadat
+\y tổng quan khử nhiễu ảnh của Tian và cộng sự: loại nhiễu, cách so sánh các mạng và thách thức còn lại \cite[tr. 8]{baibao};
 
+\y phương pháp truyền thống ở đầu mỗi mục: lọc Wiener, Total Variation, Non-Local Means cho khôi phục; phân ngưỡng, dò biên cho phân đoạn; PCA, ICA, LLE cho trích xuất đặc trưng \cite[tr. 7--8, 20, 23]{baibao}.
+
+\nhan{Chưa có phần nghiên cứu liên quan} ngoài khử nhiễu, bốn tác vụ còn lại không có tổng quan nào được nhắc đến. Tổng quan của Cheng (2020) và Tang (2023) có trong danh mục nhưng không được trích \cite[tr. 30, 33]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.3}{}[]
-\dat
+\begin{tieuchi}{I.3}{2}[Tài liệu mới, chưa chọn lọc kỹ]
+\nhan{Số lượng và độ mới} bài có 79 tài liệu, trong đó 69 tài liệu (87\%) thuộc giai đoạn 2020--2022, không có tự trích dẫn \cite[tr. 30--33]{baibao}.
 
-\chuadat
+\nhan{Cách khai thác tài liệu} mỗi nghiên cứu được tóm tắt theo phương pháp và kết quả. Ví dụ, Self2Self của Quan (CVPR 2020) là phương pháp khử nhiễu tự giám sát, tốt hơn các bộ khử nhiễu không dùng học máy \cite[tr. 8]{baibao}.
 
+\nhan{Chưa chọn lọc kỹ} 16/79 tài liệu (20\%) không được dùng ở phần thân; có tài liệu lạc chủ đề như phát hiện xâm nhập mạng của Kasongo \cite[tr. 31]{baibao}. Không có tài liệu nào trước năm 2019, nên thiếu bài gốc của U-Net, Mask R-CNN và ResNet.
 \end{tieuchi}
 
-\begin{tieuchi}{I.4}{}[]
-\dat
+\begin{tieuchi}{I.4}{2}[Thiếu phương pháp chọn tài liệu]
+\nhan{Bài toán} tổng hợp các mô hình học sâu cho năm tác vụ xử lý ảnh, nêu điểm mạnh và hạn chế của từng mô hình \cite[tr. 1--3]{baibao}.
 
-\chuadat
+\nhan{Cơ sở dữ liệu} bài không tự thực nghiệm mà ghi lại bộ dữ liệu của từng nghiên cứu, trong đó có nhiều bộ chuẩn: BSD68, SIDD (khử nhiễu), GoPro (khử mờ), ADE20K, ISIC (phân đoạn), Caltech256 (phân loại) \cite[tr. 10--13, 17]{baibao}.
 
+\nhan{Thiết lập đánh giá} mục 2 giới thiệu độ đo theo nhóm: PSNR, SSIM cho tiền xử lý; IoU, Dice cho phân đoạn; Accuracy, F1 cho phân loại \cite[tr. 3--7]{baibao}.
+
+\nhan{Thiếu phương pháp chọn tài liệu} bài không nêu nguồn tìm kiếm, từ khóa và tiêu chí chọn như hướng dẫn PRISMA yêu cầu \cite{prisma}. Vì vậy, khi 17/20 mục có số liệu ở Table 4 và Table 5 đạt từ 90\% trở lên \cite[tr. 15--18]{baibao}, không biết có phải do chỉ chọn kết quả tốt hay không.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.1}{}[]
-\dat
+\begin{tieuchi}{I.5.1}{3}[Bao quát rộng, bỏ sót hướng quan trọng]
+\nhan{Các trường hợp đã khảo sát} năm bảng gồm 51 mục \cite[Table 1--5]{baibao}:
 
-\chuadat
+\y khôi phục ảnh (9 mục): Self2Self, DFT-Net, MPR-CNN, R2R, HLF-DIP;
 
+\y tăng cường ảnh (8 mục): F-CNN, CV-CNN, LE-net, RetinexDIP, MSSNet;
+
+\y phân đoạn (12 mục): FCN, U-Net, DeepLabV3, SegNet, PSPNet, Mask R-CNN;
+
+\y trích xuất đặc trưng (10 mục): CNN, GoogLeNet, AlexNet-GRU;
+
+\y phân loại (12 mục): ResNet, VGG16, AlexNet, CNN-LSTM.
+
+\nhan{Thiếu những hướng quan trọng} Transformer không được nhắc ở phần thân, dù đã có tổng quan riêng trước khi bài được nhận đăng \cite{han}; GAN và mô hình khuếch tán không được giới thiệu. Vì vậy, tuyên bố mang lại \trich{a panoramic view} \cite[tr. 29]{baibao} chưa có đủ cơ sở.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.2}{}[]
-\dat
+\begin{tieuchi}{I.5.2}{2}[Có ghi lựa chọn, không nêu lý do]
+\nhan{a) Các lựa chọn được xem xét} với mỗi nghiên cứu, bài ghi phương pháp, bộ dữ liệu, độ đo, kết quả, ưu điểm và hạn chế. Ví dụ, Li dùng LE-net trên bộ BDD100K, đo bằng MSE, PSNR và SSIM \cite[tr. 11]{baibao}.
 
-\chuadat
+\nhan{b) Lý do lựa chọn} bài không giải thích vì sao chọn 51 mục này.
 
+\nhan{Chưa hợp lý ở một số lựa chọn}
+
+\y nghiên cứu chẩn đoán lỗi ổ trục được xếp vào phần khôi phục ảnh \cite[tr. 8]{baibao};
+
+\y Shankar dùng đặc trưng thủ công GLCM, GLRM, LBP nhưng nằm trong bảng mô hình học sâu \cite[tr. 16]{baibao};
+
+\y theo bảng, Lu chỉ dùng ảnh Lena và Boat nhưng được đặt ngang hàng với kết quả trên BDD100K \cite[tr. 11]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.3}{}[]
-\dat
+\begin{tieuchi}{I.5.3}{2}[Con số phần lớn đúng, thông tin kèm sai]
+\nhan{Kết luận của bài} học sâu hiệu quả ở cả năm tác vụ nhưng tốn tài nguyên, phụ thuộc dữ liệu và khó diễn giải \cite[tr. 29]{baibao}. Nhận định này phù hợp với cột kết quả và cột hạn chế trong các bảng.
 
-\chuadat
+\nhan{Kiểm tra số liệu} đối chiếu 24 mục với tóm tắt hoặc toàn văn của bài gốc, 21 mục ghi đúng con số. Ba mục còn lại là Ashraf (đảo thứ tự bộ dữ liệu), Simon và Park (bỏ trống kết quả).
 
+\nhan{Lỗi ở thông tin đi kèm con số} con số đúng nhưng gắn sai độ đo hoặc sai dữ liệu vẫn dẫn đến kết luận sai. Cụ thể:
+
+\y Abdar: bảng ghi độ đo là AUC \cite[tr. 17]{baibao}, bài gốc là độ chính xác \cite{abdar};
+
+\y Ashraf: 80,73\% và 90,02\% không ghi độ đo, thứ tự hai bộ dữ liệu ngược với bài gốc \cite[tr. 13]{baibao}, \cite{ashraf};
+
+\y Shankar: mục 7 gọi 95,1\% và 95,7\% là độ chính xác \cite[tr. 28]{baibao}, bài gốc cho biết 95,10\% là độ nhạy trung bình \cite{shankar};
+
+\y Simon: bảng ghi "Review Paper" và bỏ trống kết quả, trong khi phần chữ mô tả một thực nghiệm đạt 85--95\% \cite[tr. 15, 24]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.4}{}[]
-\dat
+\begin{tieuchi}{I.5.4}{2}[Có nhắc thông số, không phân tích]
+\nhan{Thông số được nhắc đến} bài không có bảng hay hình về ảnh hưởng của thông số. Phần chữ chỉ nhắc rải rác, ví dụ kích thước dữ liệu và dropout trong nghiên cứu của Sharma, hay mức tăng 6,4 điểm phần trăm nhờ tinh chỉnh mô hình của Park \cite[tr. 22, 24]{baibao}.
 
-\chuadat
+\nhan{So sánh rõ nhất trong bài} Ahmed thử ba kiến trúc FCN, U-Net, DeepLabV3 trên cùng dữ liệu, được IoU 83\%, 84\%, 86\% và mIoU 80\%, 82\%, 84\% \cite[tr. 12]{baibao}.
 
+\nhan{Chưa phân tích nguyên nhân} bài chỉ nêu lại thứ hạng của ba kiến trúc \cite[tr. 21]{baibao}, không bàn vì sao chênh lệch nhỏ hay yếu tố nào quyết định kết quả.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.5}{}[]
-\dat
+\begin{tieuchi}{I.5.5}{3}[Đủ phạm vi, chưa đạt phần so sánh]
+\nhan{Mục tiêu của bài} trình bày và so sánh các phương pháp, từ đó giúp người nghiên cứu \trich{make informed decisions regarding technique selection for specific applications} \cite[tr. 29]{baibao}.
 
-\chuadat
+\nhan{Phần đã đạt} từ mục 3 đến mục 6, tác vụ nào cũng có phần nền tảng, phần khảo sát từng nghiên cứu và bảng tổng hợp \cite[tr. 7--27]{baibao}.
 
+\nhan{Chưa đạt phần so sánh} Kết luận khẳng định đã \trich{meticulously analyzing and comparing these methodologies} \cite[tr. 29]{baibao}, nhưng mục 7 chủ yếu nhắc lại bảng \cite[tr. 27--29]{baibao}, chưa hướng dẫn chọn mô hình theo loại dữ liệu hay tài nguyên.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.6}{}[]
-\dat
+\begin{tieuchi}{I.5.6}{2}[Nhiều số liệu bất thường]
+\nhan{Lỗi số liệu trong bảng} SSIM của Quan ghi là 7990 trong khi SSIM không vượt quá 1; cột Accuracy của Gill ghi "Impressive" thay cho con số.
 
-\chuadat
+\anhgoc{o-so-lieu-loi.png}{Trích Table 2 (tr. 11) và Table 5 (tr. 17) của bài báo}
 
+\nhan{Không bình luận kết quả đáng ngờ} Accuracy 0,9894 và Error rate 0,019 của Ahammad có tổng là 1,0084 thay vì 1 \cite[tr. 12]{baibao}. Số liệu này có sẵn trong bài gốc \cite{ahammad} nhưng được chép lại mà không nhận xét. Kết quả 100\% được khen là \trich{remarkable} \cite[tr. 26]{baibao}, dù chính Table 5 cảnh báo \trich{Potential overfitting} \cite[tr. 17]{baibao}.
+
+\nhan{Điều nên tránh} chép số liệu khi chưa kiểm tra khoảng giá trị hợp lệ của độ đo và chưa xem xét khả năng quá khớp.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.1}{}[]
-\dat
+\begin{tieuchi}{I.6.1}{3}[Vấn đề rõ, chưa thành câu hỏi]
+\nhan{Vấn đề chính} các nghiên cứu học sâu cho xử lý ảnh tăng nhanh và nằm rải rác theo từng tác vụ, nên người đọc khó biết có những mô hình nào, mạnh yếu ra sao. Bài giải quyết bằng cách tập hợp chúng theo năm tác vụ, kèm bảng ưu điểm và hạn chế \cite[tr. 1--3]{baibao}.
 
-\chuadat
-
+\nhan{Chưa thành câu hỏi nghiên cứu} bài chỉ nói sẽ trình bày \trich{a diverse range of deep learning methodologies} \cite[tr. 2]{baibao}, không giới hạn loại ảnh, giai đoạn hay tiêu chí so sánh.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.2}{}[]
-\dat
+\begin{tieuchi}{I.6.2}{3}[Tiện tra cứu, chưa đo được hiệu quả]
+\nhan{Hiệu quả của việc tổng hợp} 51 mục được gom vào năm bảng gần cùng cấu trúc, giúp tra cứu nhanh. Theo bảng, nhiều mô hình đạt kết quả cao: Ismael 99\% trên ảnh MRI u não, Hussain 97,75\% trên OASIS, Jalali có Dice 97,31\% trên LIDC-IDRI \cite[tr. 12, 17, 18]{baibao}.
 
-\chuadat
-
+\nhan{Chưa chứng minh được mức cải thiện} bài không có thống kê theo nhóm hay biểu đồ xu hướng, nên không cho biết nhóm phương pháp nào hơn và hơn bao nhiêu. Trong các bảng, chỉ nghiên cứu của Jin có ghi độ lệch chuẩn \cite[tr. 11]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.3}{}[]
-\dat
+\begin{tieuchi}{I.6.3}{3}[Nhiều nguồn tốt, trích dẫn có lỗi]
+\nhan{Nơi đăng} nhiều tài liệu thuộc tạp chí và hội nghị có uy tín, ví dụ R2R của Pang (CVPR 2021), nghiên cứu của Ahammad (IEEE Sensors Journal, 2020) và của Abdar (Computers in Biology and Medicine, 2021) \cite[tr. 30, 32]{baibao}.
 
-\chuadat
+\nhan{Lỗi trích dẫn} kết quả 93,4\% của Kong được phần chữ ghi cho \trich{Ma et al. (2022)} \cite[tr. 17, 26]{baibao}; bài dự báo tốc độ gió của Peng được dẫn cho khử nhiễu ảnh \cite[tr. 8, 32]{baibao}; bài của Meng mang trùng DOI với bài của Mehranian \cite[tr. 31--32]{baibao}.
 
+\nhan{Tài liệu đã bị rút} nghiên cứu của Xu trong Table 5 bị nhà xuất bản rút ngày 13/5/2024 \cite{rutbai}, sau khi bài này được đăng, nên không trừ điểm nhưng người đọc không nên dùng.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.4}{}[]
-\dat
+\begin{tieuchi}{I.6.4}{2}[Kết quả không so sánh được với nhau]
+\nhan{So với phương pháp truyền thống} trước khi khảo sát, bài nêu hạn chế của phương pháp truyền thống rồi giải thích lợi thế của học sâu, như \trich{eliminating the need for manual feature engineering} \cite[tr. 23]{baibao}. So sánh này chỉ là định tính, không có số liệu trên cùng bộ dữ liệu.
 
-\chuadat
-
+\nhan{Không so sánh được giữa các nghiên cứu} các kết quả đặt cạnh nhau nhưng khác dữ liệu, độ đo và điều kiện. Ví dụ, Quan (Set9 và BSD68) có PSNR 37,52, Meng (BSD68) có 26,44, nhưng bảng không ghi mức nhiễu và kết quả của Quan thuộc bộ nào \cite[tr. 10]{baibao}. Chênh lệch này vì thế không cho biết phương pháp nào tốt hơn.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.5}{}[]
-\dat
+\begin{tieuchi}{I.6.5}{3}[Nhiều ứng dụng, thiếu thông tin triển khai]
+\nhan{Việc kiểm tra} bài không xây dựng hệ thống; các mô hình được tác giả gốc kiểm tra trên dữ liệu của từng nghiên cứu.
 
-\chuadat
+\nhan{Khả năng ứng dụng} bài nêu nhiều ứng dụng cụ thể: phân loại rác bằng cánh tay robot, hái quả tự động, phát hiện lỗi vải với độ chính xác 96,52\%, hỗ trợ chẩn đoán bệnh từ ảnh y tế \cite[tr. 22, 25--27]{baibao}.
 
+\nhan{Thiếu thông tin triển khai} các bảng gần như không có thời gian suy luận, bộ nhớ hay phần cứng. Giá trị thời gian duy nhất là 0,525 của Mahajan, không ghi đơn vị \cite[tr. 12]{baibao}.
 \end{tieuchi}

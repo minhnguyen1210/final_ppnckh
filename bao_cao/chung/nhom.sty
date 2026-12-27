@@ -266,7 +266,7 @@
 \cs_new_protected:Npn \nhom_innguon:nn #1#2 { \bibitem{#1} #2 }
 \NewDocumentCommand \InTaiLieu {} {
   \seq_if_empty:NTF \g_nhom_nguon_seq { \section*{Tài~liệu~tham~khảo} \candien{Chưa~có~tài~liệu~tham~khảo} }
-  { \begin{thebibliography}{99} \seq_map_inline:Nn \g_nhom_nguon_seq { \nhom_innguon:nn ##1 } \end{thebibliography} }
+  { \begin{thebibliography}{99} \RenewDocumentCommand\trich{m}{\textup{“##1”}} \seq_map_inline:Nn \g_nhom_nguon_seq { \nhom_innguon:nn ##1 } \end{thebibliography} }
 }
 \ExplSyntaxOff
 

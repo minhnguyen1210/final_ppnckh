@@ -26,6 +26,7 @@ Báo cáo có bìa dọc, phần còn lại nằm ngang; bảng 4 cột: STT, ti
 | `\y` | Ý nhỏ bên trong, đặt ở đầu đoạn |
 | `\trich{...}` | Trích nguyên văn, tự có ngoặc kép và in nghiêng |
 | `\cite[tr. 9]{baibao}` | Dẫn vị trí, in ra [1, tr. 9] |
+| `\anhgoc{ten-anh.png}{chú thích}` | Ảnh cắt từ bài báo, để trong thư mục `hinh/` của báo cáo, đặt ở đoạn riêng. Tên file không dấu, không có `_`. Ví dụ: tiêu chí III.4 của Bài 2 |
 
 Mỗi đoạn tự thành một gạch đầu dòng; cách nhau bằng một dòng trống. Dòng tiêu đề nhóm (1.5, 1.6, 2.2, 2.6, 2.8) không phải viết gì, điểm tự tính.
 

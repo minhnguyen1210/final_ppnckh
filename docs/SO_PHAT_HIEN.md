@@ -17,7 +17,13 @@ Ghi mọi lỗi tìm thấy trong luận văn vào đây để không ai viết 
 
 | Mã | Tiêu chí | Vị trí (trang, mục, bảng) | Mô tả | Loại | Mức độ | Liên quan |
 | --- | --- | --- | --- | --- | --- | --- |
-| B-01 | | | | | | |
+| B-01 | 2.4 | tr. 26, mục 2.5; tr. 42 | Khoảng trống về lỗi tái tạo chưa đối chiếu với tài liệu [1] (Ghorbani, 2024), vốn đã dùng lỗi tái tạo PCA để phân biệt người dùng trên PPG-DaLiA | Nội dung | Nghiêm trọng | C (7.2) |
+| B-02 | 2.4 | tr. 29, 34, 37 | Loại đối tượng số 6, dải lọc 0,1–10 Hz và 0,35–20 Hz, cửa sổ 8 giây trùng với [1] nhưng không dẫn nguồn tại chỗ trình bày | Trích dẫn | Trung bình | D (5.4), A (7.9, 7.10) |
+| B-03 | 1.6 | toàn văn | Không có câu hỏi nghiên cứu; báo cáo đề xuất ba câu, cần khớp với H1–H3 | Nội dung | Nghiêm trọng | D (3.1), C (7.1) |
+| B-04 | 2.5 | tr. 20, 21, 25 | Bốn trích dẫn không khớp nội dung bài gốc: [9], [10], [18], [29]; [11] khớp một phần (đo nhịp tim bằng học sâu nhưng từ video) | Trích dẫn | Trung bình | A (7.9) |
+| B-05 | 2.3 | tr. 18 | Dẫn [8] cho tính ổn định theo thời gian nhưng không nêu bài này có độ chính xác giảm từ 98% xuống 87,1% khi đo hai phiên | Nội dung | Trung bình | D (5.3) |
+| B-06 | 1.3 | tr. 7, 8, 14, 15, 18, 27, 50, 61 | Thuật ngữ PPG và metric learning không thống nhất; "nhận dạng" bị đồng nhất với "biometric recognition" | Nội dung | Nhỏ | A (7.8) |
+| B-07 | 2.1 | tr. 22–26, 68–70 | Mục 2.4 không nêu kết quả bằng số; thiếu nền tảng của TCN, Siamese, autoencoder, diffusion | Nội dung | Trung bình | C (4.2) |
 
 ## C – Linh (4.2, 4.3, 6.1–6.5, 7.1–7.3)
 
