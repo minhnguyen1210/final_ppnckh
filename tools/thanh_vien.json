@@ -1,7 +1,7 @@
 {
-  "ghi_chu": "Điền tên tài khoản GitHub của từng người vào 'github' để CI kiểm tra ai sửa file nào.",
-  "A": {"ten": "Đức Anh", "github": "", "thu_muc": ["thanh_vien/A_DucAnh/", "bao_cao/paper_03/noi_dung/", "bao_cao/luan_van/A_DucAnh/"]},
-  "B": {"ten": "Minh", "github": "minhnguyen1210", "nhom_truong": true, "thu_muc": ["thanh_vien/B_Minh/", "bao_cao/paper_02/noi_dung/", "bao_cao/luan_van/B_Minh/"]},
-  "C": {"ten": "Linh", "github": "", "thu_muc": ["thanh_vien/C_Linh/", "bao_cao/paper_01/noi_dung/", "bao_cao/luan_van/C_Linh/"]},
-  "D": {"ten": "Loan", "github": "", "thu_muc": ["thanh_vien/D_Loan/", "bao_cao/paper_04/noi_dung/", "bao_cao/luan_van/D_Loan/"]}
+  "ghi_chu": "CI dùng 'github' để biết ai mở PR và chỉ được sửa file nào. 'mssv' dùng để đặt tên thư mục nộp bài.",
+  "A": {"ten": "Đức Anh", "mssv": "24127013", "github": "ldanh0701-oss", "thu_muc": ["thanh_vien/A_DucAnh/", "bao_cao/paper_03/noi_dung/", "bao_cao/luan_van/A_DucAnh/"]},
+  "B": {"ten": "Minh", "mssv": "24127078", "github": "minhnguyen1210", "nhom_truong": true, "thu_muc": ["thanh_vien/B_Minh/", "bao_cao/paper_02/noi_dung/", "bao_cao/luan_van/B_Minh/"]},
+  "C": {"ten": "Linh", "mssv": "24127197", "github": "nnkhlh376", "thu_muc": ["thanh_vien/C_Linh/", "bao_cao/paper_01/noi_dung/", "bao_cao/luan_van/C_Linh/"]},
+  "D": {"ten": "Loan", "mssv": "24127072", "github": "Bloan0908", "thu_muc": ["thanh_vien/D_Loan/", "bao_cao/paper_04/noi_dung/", "bao_cao/luan_van/D_Loan/"]}
 }

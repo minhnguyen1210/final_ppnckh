@@ -3,86 +3,83 @@
 %  TEMPLATE 1: báo cáo đánh giá bài báo.
 %  File này để XEM CÁCH VIẾT. Khi làm bài, viết vào
 %  bao_cao/paper_0X/noi_dung/, không viết ở đây.
-%  Nội dung bên dưới là ví dụ minh họa, không phải đánh giá thật.
+%  Bài báo và số liệu dưới đây là giả định, chỉ để minh họa.
 % ============================================================
 \documentclass[a4paper]{article}
 \makeatletter\def\input@path{{../chung/}}\makeatother
-\usepackage{nhom}
+\usepackage{bai_bao}
 \input{thong_tin_chung}
 \input{tieu_chi_bai_bao}
-\hypersetup{pdftitle={Template đánh giá bài báo}}
+\hypersetup{pdftitle={Template đánh giá bài báo khoa học}}
 
-% ---- Nhận xét chung của một phần: 1-2 câu ----
-\begin{nhanxet}{I}
-Ví dụ: chủ đề có giá trị, nhưng phần thực nghiệm còn thiếu độ lệch chuẩn.
-\end{nhanxet}
+% ---- Một tiêu chí: mã, điểm, [nhận xét ngắn], rồi lý giải.
+%      Các đoạn cách nhau một dòng trống; mỗi đoạn là một gạch đầu dòng. ----
+\begin{tieuchi}{I.1}{4}[Chủ đề thời sự, có giá trị ứng dụng]
+\nhan{Chủ đề} bài báo nghiên cứu nhận dạng khuôn mặt khi tuổi thay đổi, một bài toán có giá trị trong sinh trắc học và pháp y \cite[tr. 1]{baibao}.
 
-% ---- Một tiêu chí bình thường: mã, điểm, rồi lý giải ----
-\begin{tieuchi}{I.1}{4}
-\dat Ví dụ: bài toán được nêu rõ ở mục 1 (tr. 2), kèm lý do vì sao khó: "dữ liệu huấn luyện ít và lệch nhóm tuổi". Tác giả dẫn các công trình gần đây để cho thấy vấn đề còn mở \cite{baibao}.
+\nhan{Thách thức} ảnh của cùng một người ở nhiều độ tuổi khó thu thập; tác giả mô tả loại dữ liệu này là \trich{hard to obtain} \cite[tr. 2]{baibao}.
 
-\chuadat Ví dụ: chưa nói chủ đề này khác gì so với hướng gần nhất (tr. 3).
+\chuadat tác giả khẳng định đây là công trình đầu tiên theo hướng này nhưng chưa đưa ra khảo sát để chứng minh \cite[tr. 2]{baibao}.
 \end{tieuchi}
 
-% ---- Nhiều ý thì dùng \y ở đầu mỗi đoạn ----
-\begin{tieuchi}{I.2}{3}
-\dat Ví dụ: có mục Related Work riêng, chia thành ba hướng (tr. 3--4).
+% ---- Nhiều ý nhỏ thì dùng \y ở đầu mỗi đoạn ----
+\begin{tieuchi}{I.2}{3}[Tổng quan thiên về liệt kê]
+\dat phần tổng quan được tách thành mục riêng và phân loại theo ba hướng tiếp cận \cite[tr. 3--4]{baibao}.
 
-\chuadat Ví dụ: phần tổng quan còn hai điểm yếu:
+\chuadat phần tổng quan còn hai thiếu sót:
 
-\y Chủ yếu liệt kê, chưa so sánh ưu và nhược điểm giữa các hướng.
+\y chưa so sánh ưu, nhược điểm giữa các hướng tiếp cận;
 
-\y Không nhắc tới nhóm phương pháp công bố trong hai năm gần nhất.
+\y chưa đề cập các phương pháp công bố trong hai năm gần nhất.
+
+\goiy bổ sung bảng so sánh các hướng tiếp cận theo dữ liệu, độ đo và kết quả.
 \end{tieuchi}
 
-% ---- Số liệu tính lại: ghi luôn cách tính. Dấu phần trăm gõ \% ----
-\begin{tieuchi}{I.3}{2}
-\chuadat Ví dụ: tóm tắt nói sai số giảm 20\%, nhưng tính lại từ Table 2 (tr. 7) chỉ được $(5{,}0-4{,}4)/5{,}0 = 12\%$.
+% ---- Không đủ căn cứ để đánh giá: dùng KDG và nêu lý do ----
+\begin{tieuchi}{I.4}{KDG}[Thiếu tài liệu để kiểm chứng]
+Nội dung này được trình bày trong phụ lục, nhưng tệp bài báo được giao không kèm phụ lục.
 \end{tieuchi}
 
-% ---- Không đủ căn cứ để chấm: dùng KDG và nêu lý do ----
-\begin{tieuchi}{I.4}{KDG}
-Ví dụ: phần này nằm trong phụ lục, nhưng file không có phụ lục nên không kiểm chứng được.
+\begin{tieuchi}{I.5.1}{5}[Thực nghiệm bao quát mục tiêu]
+\dat cả ba trường hợp nêu trong mục tiêu đều có thực nghiệm và bảng kết quả riêng \cite[Table 3--5]{baibao}.
 \end{tieuchi}
 
-% ---- Dòng tiêu đề nhóm: chỉ viết nhận xét, điểm tự tính từ mục con ----
-\begin{nhanxet}{I.5}
-Ví dụ: thực nghiệm khá đầy đủ nhưng chưa có ablation.
-\end{nhanxet}
-
-\begin{tieuchi}{I.5.1}{5}
-\dat Ví dụ: đủ cả ba trường hợp nêu ở mục tiêu, mỗi trường hợp có bảng riêng (Table 3--5, tr. 8--9).
+% ---- Số liệu tính lại: nêu cách tính. Dấu phần trăm gõ \% ----
+\begin{tieuchi}{I.5.3}{2}[Số liệu chưa thống nhất]
+\chuadat phần tóm tắt nêu sai số giảm 20\%, trong khi tính lại từ Table 2 chỉ đạt $(5{,}0-4{,}4)/5{,}0 = 12\%$ \cite[tr. 7]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.2}{4}
-\dat Ví dụ: có giải thích lý do chọn bộ dữ liệu (tr. 7).
+\renewcommand\NoiDungThongTin{%
+\begin{thongtinbaibao}
+\dongtt{Tên bài báo}{\trich{Tên bài báo được đánh giá} \cite{baibao}}
+\dongtt{Tác giả}{Họ tên tác giả (đơn vị công tác, quốc gia)}
+\dongtt{Nơi công bố}{Tên tạp chí hoặc hội nghị, tập, trang, năm}
+\dongtt{Xếp hạng}{\candien{Thông tin chưa điền hiển thị màu đỏ}}
+\dongtt{Loại bài báo}{Loại bài; số trang, số hình, số bảng, số tài liệu tham khảo}
+\dongtt{Lượt trích dẫn}{Số lượt và nguồn tra cứu \cite{crossref}}
+\end{thongtinbaibao}}
 
-\chuadat Ví dụ: không giải thích tỷ lệ chia tập.
-\end{tieuchi}
+\newcommand\KhuyenNghi{Sửa lớn}
+\renewcommand\NoiDungKetLuan{%
+\begin{ketluanchung}
+\dongtt{Nhận định chung}{Bài báo đề xuất một phương pháp đơn giản cho bài toán nhận dạng khuôn mặt bất biến theo tuổi và chứng minh được khả năng tổng quát hóa. Tuy nhiên, phần thực nghiệm chưa đủ chặt chẽ để khẳng định tính vượt trội.}
+\dongtt{Ưu điểm}{%
+  \muc Ý tưởng rõ ràng, dễ áp dụng cho các bài toán tương tự \cite[tr. 3]{baibao}.
+  \muc Kết quả tốt hơn các phương pháp so sánh khi đánh giá chéo giữa các bộ dữ liệu \cite[Table 3]{baibao}.}
+\dongtt{Hạn chế}{%
+  \muc Thiếu phân tích ảnh hưởng của từng thành phần và chưa báo cáo độ lệch chuẩn \cite[tr. 8]{baibao}.
+  \muc Chưa công bố mã nguồn nên khó tái lập kết quả.}
+\dongtt{Đề xuất}{%
+  \muc Lặp lại thực nghiệm nhiều lần, báo cáo độ lệch chuẩn và kiểm định thống kê.
+  \muc Công bố mã nguồn cùng các siêu tham số đã sử dụng.}
+\dongtt{Giá trị tham khảo}{Phù hợp với người nghiên cứu nhận dạng khuôn mặt và học tương phản cần một phương pháp cơ sở để so sánh.}
+\dongtt{Khuyến nghị}{\textbf{\KhuyenNghi.} Ý tưởng có giá trị nhưng bằng chứng thực nghiệm chưa đủ chặt chẽ.}
+\end{ketluanchung}}
 
-\nguon{baibao}{A. Nguyen and B. Tran, “Tên bài báo ví dụ,” \emph{Tên tạp chí}, vol. 1, no. 2, pp. 1--10, 2024.}
-\khaibaoai{Ví dụ: tên công cụ, phiên bản}{Gợi ý các điểm cần soi}{Mở bản gốc kiểm lại từng trang và tự tính lại số liệu}
+\nguon{baibao}{A. Nguyen and B. Tran, \trich{Title of the reviewed paper,} \emph{Journal Name}, vol. 1, no. 2, pp. 1--10, 2024.}
+\nguon{crossref}{Crossref, \trich{Metadata record.} [Trực tuyến]. Địa chỉ: \url{https://api.crossref.org}. Truy cập ngày 26/12/2026.}
+\khaibaoai{Tên công cụ, phiên bản}{Gợi ý các nội dung cần xem xét}{Đối chiếu với bài báo gốc và tính lại số liệu}
 
 \begin{document}
-\TrangBia{BÁO CÁO PHÂN TÍCH VÀ\\ ĐÁNH GIÁ BÀI BÁO KHOA HỌC}{Tên bài báo được đánh giá (template)}
-
-\section{Thang điểm và cách tính}
-\input{thang_diem}
-
-\TrangNgang
-\section{Đánh giá chi tiết}
-\BangDanhGia{Đánh giá bài báo theo 39 tiêu chí}{Tiêu chí đánh giá}{Lý giải dựa vào nội dung bài báo}
-\TrangDoc
-
-\section{Tổng hợp điểm}
-\BangTongHop{Tổng hợp điểm theo bốn phần}
-
-\section{Kết luận chung}
-Điểm trong câu văn cũng tự lấy từ bảng: \textbf{\DiemChung/5} (tương đương \DiemMuoi/10), xếp loại \textbf{\XepLoaiChung}. Phần I đạt \DiemPhan{I}, xếp loại \XepLoaiPhan{I}.
-
-\InTaiLieu
-
-\section*{Khai báo sử dụng AI}
-\input{khai_bao_ai}
-\InKhaiBaoAI
+\BaoCaoBaiBao{Tên bài báo được đánh giá}
 \end{document}

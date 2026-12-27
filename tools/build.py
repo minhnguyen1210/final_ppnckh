@@ -5,8 +5,8 @@ Cách dùng (chạy ở thư mục gốc của repo):
     python tools/build.py                 biên dịch tất cả
     python tools/build.py paper_01        chỉ một báo cáo
     python tools/build.py luan_van paper_02
-    python tools/build.py --xuat          (Minh) biên dịch tất cả, chép PDF vào bao_cao/pdf
-                                          và cập nhật docs/BANG_DIEM.md
+    python tools/build.py --xuat          (Minh) biên dịch tất cả, cập nhật bao_cao/pdf,
+                                          docs/BANG_DIEM.md và gói nộp bài submission/
 
 PDF nằm trong thư mục build/ của từng báo cáo và không đẩy lên GitHub.
 """
@@ -82,7 +82,10 @@ def main():
                 shutil.copyfile(pdf, GOC / "pdf" / pdf.name)
     if xuat and not hong:
         subprocess.run([sys.executable, str(GOC.parent / "tools/kiem_tra.py"), "--bang-diem"], stdout=subprocess.DEVNULL)
-        print("Đã cập nhật bao_cao/pdf/ và docs/BANG_DIEM.md")
+        print("Đã cập nhật bao_cao/pdf/ và docs/BANG_DIEM.md", flush=True)
+        # Tạo lại gói nộp để submission/ luôn cùng phiên bản; mã 2 nghĩa là nội dung còn thiếu
+        if subprocess.run([sys.executable, str(GOC.parent / "tools/dong_goi.py")]).returncode == 1:
+            hong = 1
     sys.exit(1 if hong else 0)
 
 

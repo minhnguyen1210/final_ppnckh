@@ -1,79 +1,84 @@
 % !TEX program = xelatex
 % ============================================================
-%  TEMPLATE 2: báo cáo đánh giá luận văn theo 7 bước.
+%  TEMPLATE 2: báo cáo đánh giá luận văn.
 %  File này để XEM CÁCH VIẾT. Khi làm bài, viết vào thư mục của mình
 %  trong bao_cao/luan_van/, không viết ở đây.
-%  Nội dung bên dưới là ví dụ minh họa, không phải đánh giá thật.
+%  Luận văn và số liệu dưới đây là giả định, chỉ để minh họa.
 % ============================================================
 \documentclass[a4paper]{article}
 \makeatletter\def\input@path{{../chung/}}\makeatother
-\usepackage{nhom}
+\usepackage{luan_van}
 \input{thong_tin_chung}
 \input{tieu_chi_luan_van}
 \hypersetup{pdftitle={Template đánh giá luận văn}}
 
-% ---- Nhận xét chung của bước: hiện ở dòng tô màu ----
+% ---- Nhận xét chung của bước: 1-2 câu, in dưới tên bước ----
 \begin{nhanxet}{1}
-Ví dụ: vấn đề được xác định đúng hướng, nhưng chưa phát biểu thành câu hỏi nghiên cứu.
+Vấn đề nghiên cứu được xác định đúng hướng và có ý nghĩa thực tiễn, nhưng chưa được phát biểu thành câu hỏi nghiên cứu.
 \end{nhanxet}
 
-% ---- Việc cần sửa chính: hiện ở bảng tổng hợp 7 bước ----
+% ---- Nội dung cần chỉnh sửa của bước: in ở bảng tổng hợp ----
 \begin{viecsua}{1}
-Ví dụ: thêm 2--3 câu hỏi nghiên cứu vào cuối mục 1.2.
+Bổ sung 2--3 câu hỏi nghiên cứu vào cuối mục 1.2.
 \end{viecsua}
 
-\begin{tieuchi}{1.1}{5}
-\dat Ví dụ: tác giả nêu rõ đây là nghiên cứu mối liên hệ giữa hai biến (tr. 11).
+\begin{tieuchi}{1.1}{5}[Xác định đúng loại vấn đề]
+\dat tác giả nêu rõ đây là nghiên cứu về mối liên hệ giữa loại mô hình và hiệu năng nhận dạng \cite[tr. 11]{luanvan}.
 \end{tieuchi}
 
 % ---- Điểm từ 3 trở xuống phải có \goiy ----
-\begin{tieuchi}{1.2}{3}
-\dat Ví dụ: phạm vi được thu hẹp dần từ lĩnh vực chung đến một loại tín hiệu (tr. 12--13).
+\begin{tieuchi}{1.2}{3}[Tên đề tài rộng hơn nội dung]
+\dat phạm vi được thu hẹp dần từ lĩnh vực chung đến một loại tín hiệu cụ thể \cite[tr. 12--13]{luanvan}.
 
-\chuadat Ví dụ: tên đề tài rộng hơn nội dung thực hiện.
+\chuadat tên đề tài đề cập việc xây dựng mô hình, trong khi nội dung chủ yếu là so sánh các mô hình có sẵn.
 
-\goiy Ví dụ: đổi tên đề tài cho khớp với phần đóng góp ở mục 5.1 của luận văn.
+\goiy điều chỉnh tên đề tài cho phù hợp với đóng góp nêu ở mục 5.1.
 \end{tieuchi}
 
-% ---- Tác giả đã tự nêu hạn chế thì phải ghi nhận ----
-\begin{tieuchi}{6.2}{2}
-\chuadat Ví dụ: chỉ chạy một lần, không có độ lệch chuẩn. Tác giả đã tự nêu hạn chế này ở mục 5.2 của luận văn (tr. 64).
+% ---- Hạn chế tác giả đã tự nêu thì phải ghi nhận ----
+\begin{tieuchi}{6.2}{2}[Thiếu phân tích thống kê]
+\chuadat thực nghiệm chỉ được chạy một lần, không có độ lệch chuẩn. Tác giả đã tự nêu hạn chế này ở mục 5.2 \cite[tr. 64]{luanvan}.
 
-\goiy Ví dụ: chạy lại ít nhất 5 lần với seed khác nhau, báo cáo trung bình và độ lệch chuẩn.
+\goiy lặp lại thực nghiệm ít nhất năm lần và báo cáo giá trị trung bình kèm độ lệch chuẩn.
 \end{tieuchi}
 
-\cauhoi{Ví dụ: vì sao tác giả chọn cửa sổ 8 giây mà không thử các độ dài khác?}
-\nguon{luanvan}{Luận văn được đánh giá (ví dụ), 2026.}
-\khaibaoai{Ví dụ: tên công cụ, phiên bản}{Đối chiếu số liệu giữa bảng và phần chữ}{Mở lại đúng trang và tính lại bằng tay}
+\nguon{luanvan}{\trich{Tên luận văn được đánh giá,} luận văn thạc sĩ, Tên trường, Tên đại học, 2026.}
+\khaibaoai{Tên công cụ, phiên bản}{Đối chiếu số liệu giữa bảng và phần chữ}{Kiểm tra lại trên luận văn gốc và tính lại số liệu}
+
+\renewcommand\NoiDungThongTin{%
+\begin{thongtinluanvan}
+\dongtt{Tên đề tài}{\trich{Tên luận văn được đánh giá} \cite{luanvan}}
+\dongtt{Loại công trình}{Luận văn thạc sĩ}
+\dongtt{Cơ sở đào tạo}{Tên trường, tên đại học (ví dụ Đại học Quốc gia Thành phố Hồ Chí Minh)}
+\dongtt{Thời gian hoàn thành}{Tháng, năm}
+\dongtt{Quy mô}{Số chương, số trang, số tài liệu tham khảo}
+\dongtt{Công bố liên quan}{\candien{Thông tin chưa điền hiển thị màu đỏ}}
+\end{thongtinluanvan}
+\begin{tomtatluanvan}
+\dongtt{Bài toán}{Luận văn giải quyết bài toán nhận dạng người dùng bằng tín hiệu nhịp tim quang học đo ở cổ tay.}
+\dongtt{Mục tiêu}{So sánh các nhóm mô hình và đánh giá khả năng dùng lỗi tái tạo để xác thực danh tính.}
+\dongtt{Dữ liệu}{Hai bộ dữ liệu công khai, thu trong điều kiện sinh hoạt hằng ngày \cite[tr. 28]{luanvan}.}
+\dongtt{Phương pháp}{Tín hiệu được lọc nhiễu, chuẩn hóa, chia đoạn rồi đưa vào các mô hình học máy và học sâu.}
+\dongtt{Kết quả}{Mô hình học sâu cho kết quả tốt hơn học máy truyền thống trên cả hai bộ dữ liệu \cite[Bảng 4.1]{luanvan}.}
+\dongtt{Đóng góp}{Khung so sánh thống nhất giữa nhiều nhóm mô hình trên cùng điều kiện thực nghiệm.}
+\end{tomtatluanvan}}
+
+\renewcommand\NoiDungKetLuan{%
+\begin{ketluanchung}
+\dongtt{Nhận định chung}{Luận văn có quy trình thực nghiệm rõ ràng và trình bày trung thực các hạn chế. Tuy nhiên, kết luận chưa được hỗ trợ bằng phân tích thống kê.}
+\dongtt{Ưu điểm}{%
+  \muc So sánh nhiều nhóm mô hình trên cùng bộ dữ liệu \cite[tr. 50--55]{luanvan}.
+  \muc Nêu cụ thể các hạn chế và hướng phát triển \cite[tr. 63--66]{luanvan}.}
+\dongtt{Hạn chế}{%
+  \muc Không phát biểu câu hỏi nghiên cứu và giả thiết nghiên cứu.
+  \muc Thực nghiệm chỉ chạy một lần, chưa có độ lệch chuẩn.}
+\dongtt{Đề xuất}{%
+  \muc Bổ sung câu hỏi và giả thiết nghiên cứu, gắn với từng thực nghiệm.
+  \muc Lặp lại thực nghiệm và kiểm định sự khác biệt giữa các mô hình.}
+\dongtt{Tính lặp của quy trình}{Hạn chế phát hiện ở bước phân tích chưa được dùng để điều chỉnh thiết kế nghiên cứu.}
+\dongtt{Giá trị tham khảo}{Phù hợp với người bắt đầu nghiên cứu sinh trắc học dựa trên tín hiệu sinh lý.}
+\end{ketluanchung}}
 
 \begin{document}
-\TrangBia{BÁO CÁO PHÂN TÍCH VÀ\\ ĐÁNH GIÁ LUẬN VĂN}{Tên luận văn được đánh giá (template)}
-
-\renewcommand\thesection{\Roman{section}}
-\section{Thông tin chung và tóm tắt luận văn}
-Viết trong \texttt{D\_Loan/phan\_I.tex}.
-
-\section{Tiêu chí, thang điểm và cách hiểu}
-\input{thang_diem}
-
-\TrangNgang
-\section{Đánh giá chi tiết theo 7 bước}
-\BangDanhGia{Đánh giá luận văn theo 39 tiêu chí}{Tiêu chí}{Đối chiếu với nội dung luận văn}
-
-\clearpage
-\section{Tổng hợp theo 7 bước}
-\BangTongHop{Tổng hợp điểm và việc cần sửa chính}
-\TrangDoc
-
-\section{Kết luận}
-Điểm trung bình chung: \textbf{\DiemChung/5} (tương đương \DiemMuoi/10), xếp loại \textbf{\XepLoaiChung}.
-
-\section{Câu hỏi phản biện cho tác giả}
-\InCauHoi
-
-\InTaiLieu
-
-\section*{Khai báo sử dụng AI}
-\input{khai_bao_ai}
-\InKhaiBaoAI
+\BaoCaoLuanVan{Tên luận văn được đánh giá}
 \end{document}

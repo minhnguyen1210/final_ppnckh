@@ -1,10 +1,10 @@
 # Ghi chú của Loan (gói D)
 
-Những phần không nằm trong báo cáo LaTeX. Câu hỏi phản biện cho tác giả luận văn viết ở [cau_hoi.tex](../../bao_cao/luan_van/D_Loan/cau_hoi.tex).
+Những phần không nằm trong báo cáo LaTeX.
 
 ## Giả thiết ngầm H1–H3 gửi Linh
 
-Bản nháp có sẵn ở [PHAN_CONG.md, gói D](../../docs/PHAN_CONG.md#d-loan--bài-4-fedau--luận-văn-bước-3-41-44-bước-5--phần-i-và-v-của-báo-cáo-luận-văn). Kiểm lại, viết theo cách của bạn rồi nhắn Linh.
+Bản nháp có sẵn ở [PHAN_CONG.md, gói D](../../docs/PHAN_CONG.md#d-loan--bài-4-fedau--luận-văn-bước-3-41-44-bước-5--phần-tóm-tắt-và-kết-luận-của-báo-cáo-luận-văn). Kiểm lại, viết theo cách của bạn rồi nhắn Linh.
 
 - **H1:**
 - **H2:**

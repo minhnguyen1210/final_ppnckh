@@ -29,6 +29,7 @@ LV_GOI = {"1": "B", "2": "B", "3": "D", "5": "D", "6": "C", "4.1": "D", "4.2": "
           "7.1": "C", "7.2": "C", "7.3": "C", "7": "A"}
 MUC = {"5": "Tốt", "4": "Khá", "3": "Trung bình", "2": "Yếu", "1": "Kém"}
 NHAN = re.compile(r"\\(?:dat|chuadat|goiy|y)(?![a-zA-Z])")
+HAN_CHE = re.compile(r"\\nhan\{(?:Hạn chế|Thiếu|Còn thiếu|Chưa|Không|Rủi ro|Nhược|Lỗi|Điểm yếu)")
 VI_TRI = re.compile(r"\btr\.|\btrang\b|Table|Bảng|Fig|Hình|\bEq|Section|\bmục\b|[Cc]ông thức|Theorem|Định lý|toàn văn", re.I)
 
 
@@ -112,7 +113,7 @@ def kiem_bao_cao(ten):
     tc, phan, nhom = cau_truc("tieu_chi_luan_van.tex" if la_lv else "tieu_chi_bai_bao.tex")
     goc = BC / ten
     files = sorted(p for p in goc.rglob("*.tex") if "build" not in p.parts and not p.name.startswith("BaoCao_"))
-    diem, than_tc, nx, noi = {}, {}, {}, {}
+    diem, than_tc, nx, noi, ngan = {}, {}, {}, {}, {}
     tat_ca = ""
     for p in files:
         rel = p.relative_to(GOC).as_posix()
@@ -126,7 +127,7 @@ def kiem_bao_cao(ten):
         for mt in ("tieuchi", "nhanxet", "viecsua"):
             if len(re.findall(r"\\begin\{%s\}" % mt, t)) != len(re.findall(r"\\end\{%s\}" % mt, t)):
                 kq.loi.append(f"`{rel}`: số `\\begin{{{mt}}}` và `\\end{{{mt}}}` không bằng nhau.")
-        for ma, d, than in re.findall(r"\\begin\{tieuchi\}\{([^{}]*)\}\{([^{}]*)\}(.*?)\\end\{tieuchi\}", t, re.S):
+        for ma, d, ngan_tc, than in re.findall(r"\\begin\{tieuchi\}\{([^{}]*)\}\{([^{}]*)\}(?:\[([^\]]*)\])?(.*?)\\end\{tieuchi\}", t, re.S):
             if ma not in tc:
                 kq.loi.append(f"`{rel}`: không có tiêu chí mang mã {ma}.")
                 continue
@@ -134,7 +135,7 @@ def kiem_bao_cao(ten):
                 kq.loi.append(f"`{rel}`: tiêu chí {ma} được điền hai lần (đã có ở `{noi[ma]}`).")
                 continue
             d = d.strip().replace("KĐG", "KDG")
-            than_tc[ma], noi[ma] = than, rel
+            than_tc[ma], noi[ma], ngan[ma] = than, rel, ngan_tc.strip()
             if d and d not in ("1", "2", "3", "4", "5", "KDG"):
                 kq.loi.append(f"`{rel}`: điểm '{d}' của tiêu chí {ma} không hợp lệ, chỉ dùng 1 đến 5 hoặc KDG.")
                 continue
@@ -145,7 +146,9 @@ def kiem_bao_cao(ten):
             if d:
                 diem[ma] = d
         for loai_mt, ma, than in re.findall(r"\\begin\{(nhanxet|viecsua)\}\{([^{}]*)\}(.*?)\\end\{\1\}", t, re.S):
-            if ma not in [x[0] for x in phan] + nhom:
+            if not la_lv:
+                kq.loi.append(f"`{rel}`: báo cáo bài báo không dùng `{loai_mt}`; điểm của phần và nhóm tự tính.")
+            elif ma not in [x[0] for x in phan]:
                 kq.loi.append(f"`{rel}`: `{loai_mt}` có mã {ma} không tồn tại.")
             if (loai_mt, ma) in nx:
                 kq.loi.append(f"`{rel}`: `{loai_mt}` của {ma} được viết hai lần.")
@@ -165,26 +168,29 @@ def kiem_bao_cao(ten):
         ("Có điểm nhưng chưa có lý giải", [m for m in co if rong(than_tc[m])]),
         ("Lý giải quá ngắn (dưới 80 ký tự)", [m for m in co if not rong(than_tc[m]) and len(NHAN.sub("", than_tc[m]).strip()) < 80 and diem[m] != "KDG"]),
         ("Chưa có dẫn chứng vị trí (trang, mục, bảng, công thức)", [m for m in co if not rong(than_tc[m]) and diem[m] != "KDG" and not VI_TRI.search(than_tc[m])]),
-        ("Điểm từ 3 trở xuống nhưng chưa nêu điểm chưa đạt", [m for m in co if diem[m] in "123" and not sau_nhan(than_tc[m], "chuadat")]),
-        ("Điểm 5 nhưng lại có phần chưa đạt, xem lại cho khớp", [m for m in co if diem[m] == "5" and sau_nhan(than_tc[m], "chuadat")]),
+        ("Điểm từ 3 trở xuống nhưng chưa nêu hạn chế (`\\chuadat`)", [m for m in co if diem[m] in "123" and not sau_nhan(than_tc[m], "chuadat") and not HAN_CHE.search(than_tc[m])]),
+        ("Điểm 5 nhưng lại nêu hạn chế, xem lại cho khớp", [m for m in co if diem[m] == "5" and sau_nhan(than_tc[m], "chuadat")]),
         ("Có đoạn quá dài (trên 1500 ký tự), nên tách bằng dòng trống", [m for m in co if any(len(x) > 1500 for x in re.split(r"\n\s*\n", than_tc[m]))]),
     ]
     nhac = ("quá ngắn", "Điểm 5 nhưng", "quá dài")
     if la_lv:
-        kieu.append(("Điểm từ 3 trở xuống nhưng chưa có gợi ý sửa (`\\goiy`)", [m for m in co if diem[m] in "123" and not sau_nhan(than_tc[m], "goiy")]))
+        kieu.append(("Điểm từ 3 trở xuống nhưng chưa có đề xuất (`\\goiy`)", [m for m in co if diem[m] in "123" and not sau_nhan(than_tc[m], "goiy")]))
     for ten_loi, ma in kieu:
         if ma:
             (kq.goi_y if any(x in ten_loi for x in nhac) else w).append(f"{ten_loi}: {ds(ma)}.")
-    cn = [m for m in [x[0] for x in phan] + nhom if rong(nx.get(("nhanxet", m), ""))]
+    kieu_ngan = [m for m in co if not ngan[m]]
+    if kieu_ngan:
+        w.append(f"Chưa có nhận xét ngắn trong ngoặc vuông: {ds(kieu_ngan)}.")
+    dai = [m for m in co if len(ngan[m].split()) > 12]
+    if dai:
+        kq.goi_y.append(f"Nhận xét ngắn quá dài (trên 12 từ): {ds(dai)}.")
+    cn = [m for m in [x[0] for x in phan] if la_lv and rong(nx.get(("nhanxet", m), ""))]
     if cn:
-        w.append(("Bước chưa có nhận xét chung: " if la_lv else "Phần, nhóm chưa có nhận xét chung: ") + ds(cn) + ".")
+        w.append(f"Bước chưa có nhận xét chung: {ds(cn)}.")
     if la_lv:
         cs = [x[0] for x in phan if rong(nx.get(("viecsua", x[0]), ""))]
         if cs:
-            w.append(f"Bước chưa có việc cần sửa chính: {ds(cs)}.")
-        n = len([x for x in re.findall(r"\\cauhoi\{([^{}]*)", tat_ca) if x.strip()])
-        if n < 4:
-            w.append(f"Mới có {n} câu hỏi phản biện.")
+            w.append(f"Bước chưa có nội dung cần chỉnh sửa (`viecsua`): {ds(cs)}.")
     so_nguyen = [int(d) for d in diem.values() if d != "KDG"]
     if len(so_nguyen) >= 20 and max(map(so_nguyen.count, set(so_nguyen))) / len(so_nguyen) > 0.8:
         kq.goi_y.append("Trên 80% tiêu chí có cùng một điểm; xem lại mức phân hóa.")

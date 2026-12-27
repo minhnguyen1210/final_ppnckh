@@ -2,11 +2,11 @@
 
 > **Đây là nguồn chuẩn của nhóm.** File nào trong repo nói khác file này thì theo file này. Riêng **tình trạng công việc** xem ở [TIEN_DO.md](TIEN_DO.md) và **điểm** ở [BANG_DIEM.md](BANG_DIEM.md).
 >
-> **Cập nhật ngày 26 tháng 12, 2026:** điền họ tên và MSSV cả nhóm (Mục 2); giảng viên đã đồng ý cho nộp LaTeX (`.pdf` và mã nguồn `.zip`, không cần `.docx`); cập nhật đường dẫn file theo repo; sửa gợi ý về DFT-Net ở Bài 2 (Mục 7, gói B); bỏ các mốc ngày trung gian, cả nhóm chỉ còn một hạn chung là 28/12.
+> **Cập nhật ngày 27 tháng 12, 2026:** hai template có bố cục mới (Mục 8), bỏ câu hỏi phản biện, tên các tiêu chí luận văn viết lại cho rõ (mã và ý nghĩa giữ nguyên), thêm lệnh đóng gói nộp bài. **Ngày 26 tháng 12:** điền họ tên và MSSV cả nhóm (Mục 2); giảng viên đã đồng ý cho nộp LaTeX (`.pdf` và mã nguồn, không cần `.docx`); cập nhật đường dẫn file theo repo; sửa gợi ý về DFT-Net ở Bài 2 (Mục 7, gói B); bỏ các mốc ngày trung gian, cả nhóm chỉ còn một hạn chung là 28/12.
 
 > **Đề bài:** đọc hiểu, phân tích và đánh giá 04 bài báo khoa học và 01 luận văn theo bộ tiêu chí giảng viên đã hướng dẫn.\
-> **Sản phẩm:** 4 báo cáo đánh giá bài báo, 1 báo cáo đánh giá luận văn và 1 bảng phân công (ghi rõ nhiệm vụ, tỷ lệ hoàn thành của từng người). Báo cáo viết bằng **LaTeX**; nộp **file `.pdf`** và **mã nguồn LaTeX nén `.zip`** (không cần `.docx`).\
-> **Cách nộp:** thư mục tên `MSSV1-MSSV2-MSSV3-MSSV4`, nén thành `.zip`.\
+> **Sản phẩm:** 4 báo cáo đánh giá bài báo, 1 báo cáo đánh giá luận văn và 1 bảng phân công (ghi rõ nhiệm vụ, tỷ lệ hoàn thành của từng người). Báo cáo viết bằng **LaTeX**; nộp **file `.pdf`** và **mã nguồn LaTeX** (không cần `.docx`).\
+> **Cách nộp:** thư mục tên `24127013-24127072-24127078-24127197`, nén thành `.zip`; tạo bằng `python tools/dong_goi.py`.\
 > **Hạn nộp:** 28 tháng 12, 2026. Đây là hạn duy nhất, không có mốc trung gian.\
 > **Đóng góp:** 25% mỗi người.\
 > **Hai bộ tiêu chí khác nhau:** bài báo dùng **mẫu đánh giá bài báo** (phần I–IV); luận văn dùng **quy trình nghiên cứu khoa học 7 bước** trong slide bài giảng.\
@@ -29,7 +29,7 @@
     1. **1 bài báo**: tự viết trọn báo cáo, chấm đủ 39 tiêu chí của mẫu đánh giá (Mục 4.1) và tính điểm trung bình.
     2. **1 phần của bảng đánh giá luận văn**: bộ tiêu chí luận văn có 39 tiêu chí theo 7 bước (Mục 4.4); mỗi người viết lý giải và chấm điểm các tiêu chí của mình, cùng nhận xét chung cho các bước được giao.
 - Vì 4 báo cáo bài báo dùng cùng một bảng tiêu chí nên độ dài tương đương; chỗ khác nhau là độ khó của bài. **Bài khó đi kèm phần luận văn nhẹ, bài dễ đi kèm phần luận văn nặng.** Khối lượng nội dung của 4 gói nằm trong khoảng 24,7–25,3% (Mục 5).
-- **Đã chốt người nhận:** A là Đức Anh, B là Minh, C là Linh, D là Loan. Việc và hạn của từng người ở Mục 2.
+- **Đã chốt người nhận:** A là Đức Anh, B là Minh, C là Linh, D là Loan. Việc của từng người ở Mục 2.
 - **Ngoài 4 gói, không tính vào 25%:** Minh dựng hai template và làm toàn bộ việc chung (Mục 5.3).
 
 | Gói | Người nhận | Bài báo | Phần luận văn | Số tiêu chí luận văn | Viết thêm trong báo cáo luận văn | Tỷ trọng nội dung |
@@ -37,11 +37,11 @@
 | **A** | **Đức Anh** | Bài 3 – OrdCon (ước lượng tuổi, nhận dạng khuôn mặt) | Bước 7 (7.4–7.10): đóng góp, hạn chế, cấu trúc, hình thức, TLTK, trung thực khoa học | 7 | Nhận xét chung Bước 7 | **25,0%** |
 | **B** | **Minh** | Bài 2 – Tổng quan xử lý ảnh số | Bước 1, 2: vấn đề nghiên cứu, tổng quan tài liệu | 11 | Nhận xét chung Bước 1, 2 | **25,3%** |
 | **C** | **Linh** | Bài 1 – Tổng quan ảnh y tế | Bước 4 (4.2, 4.3), Bước 6, Bước 7 (7.1–7.3): mô hình, phân tích số liệu, giải thích kết quả | 10 | Nhận xét chung Bước 4, 6 | **24,7%** |
-| **D** | **Loan** | Bài 4 – FedAU (federated unlearning) | Bước 3, Bước 4 (4.1, 4.4), Bước 5: giả thiết, khung phân tích, dữ liệu, tiền xử lý | 11 | Nhận xét chung Bước 3, 5; phần I (tóm tắt luận văn) và phần V (kết luận) | **25,0%** |
+| **D** | **Loan** | Bài 4 – FedAU (federated unlearning) | Bước 3, Bước 4 (4.1, 4.4), Bước 5: giả thiết, khung phân tích, dữ liệu, tiền xử lý | 11 | Nhận xét chung Bước 3, 5; tóm tắt luận văn và kết luận chung | **25,0%** |
 
 ## 2. Thành viên và phần việc đã chốt
 
-> Đã đủ họ tên và MSSV của cả nhóm. Dùng đúng cách viết trong bảng dưới cho trang bìa của cả 5 báo cáo.
+> Đã đủ họ tên và MSSV của cả nhóm. Dùng đúng cách viết trong bảng dưới cho bảng phân công nộp giảng viên. Trang bìa chỉ ghi nhóm 02 và lớp 24KHMT.
 
 | Gói | Họ tên | MSSV | Bài báo | Tiêu chí luận văn |
 | --- | --- | --- | --- | --- |
@@ -59,9 +59,9 @@ Việc chung: Minh phụ trách toàn bộ, ngoài gói nội dung của mình (
 | 1 | Báo cáo Bài 3, đủ 39 điểm | Báo cáo Bài 2, đủ 39 điểm | Báo cáo Bài 1, đủ 39 điểm | Báo cáo Bài 4, đủ 39 điểm; gửi Linh các giả thiết H1–H3 |
 | 2 | 7 tiêu chí luận văn; nhận xét chung Bước 7 | 11 tiêu chí luận văn; nhận xét chung Bước 1, 2 | 10 tiêu chí luận văn; nhận xét chung Bước 4, 6 | 11 tiêu chí luận văn; nhận xét chung Bước 3, 5 |
 | 3 | Đọc chéo Bài 2 của Minh | Đọc chéo Bài 1 của Linh | Đọc chéo Bài 4 của Loan | Đọc chéo Bài 3 của Đức Anh |
-| 4 | Sửa báo cáo Bài 3 theo góp ý | Sửa báo cáo Bài 2 theo góp ý | Sửa báo cáo Bài 1 theo góp ý | Sửa báo cáo Bài 4 theo góp ý; phần I và V của báo cáo luận văn |
+| 4 | Sửa báo cáo Bài 3 theo góp ý | Sửa báo cáo Bài 2 theo góp ý | Sửa báo cáo Bài 1 theo góp ý | Sửa báo cáo Bài 4 theo góp ý; phần tóm tắt và kết luận của báo cáo luận văn |
 
-Trước khi ghép, cả 4 người họp chốt luận văn; mỗi người gửi 2–3 câu hỏi phản biện cho tác giả luận văn và 5 câu hỏi vấn đáp kèm đáp án cho Minh.
+Trước khi ghép, cả 4 người họp chốt luận văn; mỗi người gửi 5 câu hỏi vấn đáp kèm đáp án cho Minh.
 
 ## 3. Giới thiệu nhanh 5 công trình
 
@@ -109,7 +109,7 @@ Trước khi ghép, cả 4 người họp chốt luận văn; mỗi người g�
 
 ### Luận văn – Nhận dạng sinh trắc học dựa trên tín hiệu nhịp tim quang học (cả nhóm)
 
-- **Thông tin:** luận văn thạc sĩ, Trường ĐH Công nghệ Thông tin, tháng 08/2026. Tiếng Việt, 70 trang, 5 chương, 35 tài liệu tham khảo. Tác giả có 1 bài hội nghị FDSE 2025 liên quan.
+- **Thông tin:** luận văn thạc sĩ, Trường ĐH Công nghệ Thông tin (ĐHQG-HCM), tháng 08/2026. Tiếng Việt, 70 trang, 5 chương, 35 tài liệu tham khảo. Tác giả có 1 bài hội nghị FDSE 2025 liên quan.
 - **Chủ đề:** dùng tín hiệu PPG (cảm biến nhịp tim quang học trên đồng hồ hoặc vòng đeo tay) để **nhận dạng** người dùng (1:N) và **xác thực** người dùng (1:1).
 - **Cách làm:** quy trình gồm lọc Butterworth, chuẩn hóa Z-score, cắt cửa sổ 8 giây. So sánh 13 mô hình: học máy truyền thống (KNN, Logistic Regression, SVM đa lớp, SVM một lớp, Isolation Forest, GMM, PCA), học sâu (TCN), học độ đo (mạng Siamese với triplet loss và contrastive loss) và mô hình sinh có điều kiện (Autoencoder, GAN, Diffusion). Ý tưởng chính: dùng **lỗi tái tạo** của mô hình sinh làm điểm xác thực danh tính.
 - **Dữ liệu:** PPG-DaLiA (14 người) và ScientISST MOVE (16 người), PPG đo ở cổ tay.
@@ -121,12 +121,12 @@ Trước khi ghép, cả 4 người họp chốt luận văn; mỗi người g�
 | --- | --- | --- |
 | **Bộ tiêu chí** | Mẫu đánh giá bài báo: phần I–IV | Quy trình NCKH 7 bước trong slide bài giảng |
 | **Số tiêu chí chấm điểm** | 39 (I: 15, II: 14, III: 9, IV: 1) | 39 (Bước 1: 6, 2: 5, 3: 3, 4: 4, 5: 6, 6: 5, 7: 10) |
-| **Các cột trong bảng** | STT · Tiêu chí · Lý giải · Đánh giá · **Điểm** | Mã · Tiêu chí · Đối chiếu với nội dung luận văn · Đánh giá · **Điểm** |
+| **Các cột trong bảng** | STT · Tiêu chí · Lý giải · Đánh giá (gồm **điểm**, mức, nhận xét ngắn) | Mã · Tiêu chí · Đối chiếu với nội dung luận văn · Đánh giá (gồm **điểm**, mức, nhận xét ngắn) |
 | **Điểm trung bình** | Từng phần I–IV và chung | Từng bước 1–7 và chung |
 
 ### 4.1 Tiêu chí đánh giá bài báo (39 tiêu chí)
 
-Giữ đúng số thứ tự và tên tiêu chí của mẫu. Cột "Lý giải" viết theo gợi ý dưới đây, tức là làm tốt hơn mẫu (xem Mục 4.3). Dòng màu xám là tiêu đề nhóm: không chấm tay, điểm lấy trung bình các mục con.
+Giữ đúng số thứ tự và tên tiêu chí của mẫu. Cột "Lý giải" viết theo gợi ý dưới đây, tức là làm tốt hơn mẫu (xem Mục 4.3). Các dòng tiêu đề nhóm (I.5, I.6, II.2, II.6, II.8) không chấm tay, điểm lấy trung bình các mục con. Trong PDF, phần La Mã đổi thành số: I.5.1 in là 1.5.1.
 
 | STT | Tiêu chí | Cần làm gì để đánh giá tốt |
 | --- | --- | --- |
@@ -135,14 +135,14 @@ Giữ đúng số thứ tự và tên tiêu chí của mẫu. Cột "Lý giải"
 | 2 | Đọc những khảo sát liên quan | Phần Related Work có đủ các hướng chính, có phân tích ưu và nhược điểm, hay chỉ liệt kê? |
 | 3 | Tốn nhiều thời gian cho tham khảo | Số lượng, độ cập nhật và chất lượng tài liệu tham khảo; có bỏ sót hướng quan trọng nào không; tỷ lệ tự trích dẫn. |
 | 4 | Phát biểu bài toán, thiết lập cơ sở dữ liệu chuẩn và tiến hành thực nghiệm | Bài toán có phát biểu rõ (đầu vào, đầu ra, giả định) không; bộ dữ liệu có phải chuẩn, có phù hợp không; cài đặt có đủ chi tiết để làm lại không. |
-| 5 | Phân tích sâu kết quả thực nghiệm | Tiêu đề nhóm: điểm = trung bình 5.1–5.6; viết 1–2 câu nhận xét chung. |
+| 5 | Phân tích sâu kết quả thực nghiệm | Tiêu đề nhóm: điểm = trung bình 5.1–5.6; điểm tự tính, không phải viết gì. |
 | 5.1 | Bài báo có phân tích đủ chi tiết các trường hợp thực nghiệm chưa? | Liệt kê các trường hợp đã thử và chỉ ra trường hợp còn thiếu. |
 | 5.2 | Những lựa chọn nào được xem xét ở các điểm khác nhau của thí nghiệm? Vì sao chọn thí nghiệm này? | Nêu lựa chọn về dữ liệu, cách chia, baseline, độ đo; tác giả có giải thích lý do không; lựa chọn đó có hợp lý không. |
 | 5.3 | Kết quả thực nghiệm có nhất quán với kết luận không? | **Tự tính lại** các con số tác giả nêu ở tóm tắt và kết luận, đối chiếu với bảng. |
 | 5.4 | Có thể tinh chỉnh thông số chính để kết quả tốt hơn hoặc tệ hơn không? | Có ablation, phân tích độ nhạy siêu tham số không; dẫn bảng hoặc hình cụ thể. |
 | 5.5 | Kết quả thực nghiệm có tương ứng với mục tiêu bài báo không? | Đối chiếu từng đóng góp tác giả tuyên bố với bằng chứng thực nghiệm tương ứng. |
 | 5.6 | Điều gì bất thường nên tránh trong thực nghiệm? | Chỉ ra điểm bất thường **có thật trong bài** (baseline yếu, thiếu độ lệch chuẩn, nghi rò rỉ dữ liệu, số liệu lệch nhau), không viết chung chung như mẫu. Càng ít bất thường, điểm càng cao. |
-| 6 | Tìm ra trường hợp thuyết phục | Tiêu đề nhóm: điểm = trung bình 6.1–6.5; viết 1–2 câu nhận xét chung. |
+| 6 | Tìm ra trường hợp thuyết phục | Tiêu đề nhóm: điểm = trung bình 6.1–6.5; điểm tự tính, không phải viết gì. |
 | 6.1 | Vấn đề cần giải quyết chính xác là gì? | Phát biểu lại bằng lời mình, trong 2–3 câu; chấm theo mức độ rõ ràng mà bài báo nêu vấn đề. |
 | 6.2 | Ý tưởng đang xem xét có hiệu quả đáng kể không? | Mức cải thiện cụ thể; có độ lệch chuẩn, kiểm định thống kê hay chạy lặp nhiều lần không (trung bình, độ lệch chuẩn, t-test, mức độ ảnh hưởng). |
 | 6.3 | Chất lượng của những bài báo tham chiếu thế nào? | Nơi đăng của các tài liệu chính, độ cập nhật; có dựa nhiều vào preprint hay tự trích dẫn không. |
@@ -150,17 +150,17 @@ Giữ đúng số thứ tự và tên tiêu chí của mẫu. Cột "Lý giải"
 | 6.5 | Hệ thống đã được kiểm tra chưa, có thể thành ứng dụng thực tế không? | Chi phí tính toán; giả định nào cản trở triển khai thực tế; đã thử trong điều kiện thật chưa. |
 | **II** | **Đánh giá chất lượng đóng góp bài báo** | **14 tiêu chí chấm điểm** |
 | 1 | Xác định tạp chí, hội nghị quốc tế uy tín để đăng bài | Tên nơi đăng, nhà xuất bản, xếp hạng (Q, IF hoặc CORE), có phản biện hay không. Nếu là preprint thì nói rõ và đánh giá hệ quả. |
-| 2 | Luôn nghĩ về người đọc | Tiêu đề nhóm: điểm = trung bình 2.1–2.2; viết 1–2 câu nhận xét chung. |
+| 2 | Luôn nghĩ về người đọc | Tiêu đề nhóm: điểm = trung bình 2.1–2.2; điểm tự tính, không phải viết gì. |
 | 2.1 | Đề tài viết cho ai? Tại sao họ phải đọc? | Nêu nhóm người đọc cụ thể và lợi ích cụ thể với họ. |
 | 2.2 | Người đọc rút ra được gì? | Những kiến thức, phương pháp, bộ dữ liệu, bài học cụ thể. |
 | 3 | Tìm hiểu về người phản biện | Quy trình phản biện của nơi đăng (single-blind hay double-blind…), lĩnh vực của ban biên tập hoặc hội đồng chương trình. Ghi nguồn tra cứu. |
 | 4 | Kiểm tra việc tuân thủ quy định theo mẫu bài | **Tự kiểm tra** template, cấu trúc, độ dài, cách trình bày bảng và hình; không suy ra từ việc bài đã được đăng. |
 | 5 | Đánh giá kỹ năng ngôn ngữ viết | Nêu ví dụ cụ thể về câu rõ hoặc khó hiểu, lỗi chữ, dùng thuật ngữ sai. |
-| 6 | Hai thành phần chính trong bài báo | Tiêu đề nhóm: điểm = trung bình 6.1–6.2; viết 1–2 câu nhận xét chung. |
+| 6 | Hai thành phần chính trong bài báo | Tiêu đề nhóm: điểm = trung bình 6.1–6.2; điểm tự tính, không phải viết gì. |
 | 6.1 | Định nghĩa rõ ràng đóng góp của vấn đề nghiên cứu | Liệt kê các đóng góp tác giả tuyên bố; đóng góp nào thật sự mới. |
 | 6.2 | Minh chứng hỗ trợ nghiên cứu đầy đủ | Bằng chứng thực nghiệm hoặc lý thuyết cho từng đóng góp (không dùng "đã đăng ở tạp chí X" làm minh chứng như mẫu). |
 | 7 | Bài báo không chỉ thiết kế hệ thống mà thiếu đánh giá thuyết phục | Phần đánh giá có đủ sức thuyết phục không; nếu chưa thì thiếu gì. Đánh giá càng thuyết phục, điểm càng cao. |
-| 8 | Đánh giá chất lượng đóng góp nghiên cứu | Tiêu đề nhóm: điểm = trung bình 8.1, 8.2, 8.2.1, 8.2.2; viết 1–2 câu nhận xét chung. |
+| 8 | Đánh giá chất lượng đóng góp nghiên cứu | Tiêu đề nhóm: điểm = trung bình 8.1, 8.2, 8.2.1, 8.2.2; điểm tự tính, không phải viết gì. |
 | 8.1 | Minh chứng cho việc nâng cao kiến thức | Số trích dẫn (ghi rõ nguồn và ngày tra, ví dụ Google Scholar, ngày tra 27/12/2026), ảnh hưởng tới các nghiên cứu sau. |
 | 8.2 | Ý tưởng dễ truy xuất, dễ sử dụng | Có mở mã nguồn, dữ liệu công khai không; ý tưởng có dễ áp dụng lại không. |
 | 8.2.1 | Kỹ thuật nghiên cứu là đầu tiên | Kiểm tra tuyên bố "đầu tiên": có công trình nào làm trước không. |
@@ -188,7 +188,7 @@ Giữ đúng số thứ tự và tên tiêu chí của mẫu. Cột "Lý giải"
 
 ### 4.2 Thang điểm và cách tính điểm trung bình (dùng chung cho cả 5 báo cáo)
 
-**Thang điểm 1–5.** Mỗi tiêu chí ghi cả mức chữ (cột Đánh giá) và điểm số (cột Điểm). Dùng điểm nguyên.
+**Thang điểm 1–5.** Cột Đánh giá ghi điểm số, mức chữ và một nhận xét ngắn. Dùng điểm nguyên.
 
 | Điểm | Mức | Khi nào chấm mức này |
 | --- | --- | --- |
@@ -237,7 +237,7 @@ Giữ đúng số thứ tự và tên tiêu chí của mẫu. Cột "Lý giải"
 Hai file mẫu chỉ để tham khảo bố cục, chưa phải bài đánh giá tốt nhất và đều **thiếu điểm số**. Không chép câu chữ từ file mẫu. Nhóm thống nhất:
 
 - **Có điểm và điểm trung bình:** theo Mục 4.2.
-- **Phân hóa mức đánh giá:** mẫu bài báo chấm "Tốt" ở mọi tiêu chí. Nhóm dùng hết thang điểm khi có căn cứ; mỗi tiêu chí nêu cả điểm đạt lẫn điểm chưa đạt.
+- **Phân hóa mức đánh giá:** mẫu bài báo chấm "Tốt" ở mọi tiêu chí. Nhóm dùng hết thang điểm khi có căn cứ; mỗi tiêu chí nêu cả ưu điểm lẫn hạn chế.
 - **Trích ngắn, chỉ rõ vị trí:** mẫu bài báo trích nguyên văn nhiều đoạn dài. Nhóm trích tối đa 1–2 câu ngắn, ghi rõ mục, trang, bảng, phương trình, rồi diễn giải bằng lời mình.
 - **Tự kiểm chứng:** mẫu bài báo suy ra "ngôn ngữ tốt" và "đúng mẫu" từ việc tạp chí uy tín. Nhóm phải tự kiểm và nêu ví dụ cụ thể.
 - **Tính lại số liệu:** con số nào tính lại thì ghi cách tính.
@@ -254,7 +254,7 @@ Khung chính là quy trình NCKH 7 bước (slide Bài 2). Số trang slide củ
 > - **Bước 4** chấm bản thiết kế nghiên cứu thể hiện trong luận văn (khung phân tích, phương pháp, thiết kế so sánh, mức độ thực hiện đúng kế hoạch).
 > - **Bước 5–7** chấm trên kết quả thật, không phải kế hoạch. Bước 7 có nhiều tiêu chí nhất vì gồm cả phần viết báo cáo.
 > - **Không chấm** lịch trình dự kiến và giới thiệu người nghiên cứu, vì hai mục này chỉ thuộc về đề cương.
-> - Đặt vấn đề, lý thuyết liên quan và giả thuyết chỉ chấm một lần ở Bước 1–3, không lặp lại ở Bước 4, để điểm trung bình không bị tính hai lần.
+> - Đặt vấn đề, lý thuyết liên quan và giả thiết chỉ chấm một lần ở Bước 1–3, không lặp lại ở Bước 4, để điểm trung bình không bị tính hai lần.
 > - **Dữ liệu thứ cấp** là hai bộ dữ liệu công khai; **dữ liệu sơ cấp** là kết quả thực nghiệm do tác giả tự chạy.
 
 | Mã | Tiêu chí | Căn cứ trong slide | Vị trí trong luận văn | Gói |
@@ -265,26 +265,26 @@ Khung chính là quy trình NCKH 7 bước (slide Bài 2). Số trang slide củ
 | 1.3 | Am hiểu vấn đề và các khái niệm liên quan; dùng thuật ngữ thống nhất | Bài 2 – Bước 1 | Mở đầu, 2.1–2.2 | B |
 | 1.4 | Vấn đề có ý nghĩa thực tiễn và đóng góp; thu thập được dữ liệu; rút ra được kết luận; trình bày rõ ràng, chính xác, ngắn gọn | Bài 2 – Bước 1 (lưu ý) | Mở đầu, 1.1, 1.3 | B |
 | 1.5 | Mục tiêu, đối tượng, phạm vi nghiên cứu rõ, cụ thể, kiểm tra được | Bài 4 – Đặt vấn đề | 1.2, 1.3 | B |
-| 1.6 | Câu hỏi nghiên cứu | Bài 4 – Câu hỏi NC | (không có) | B |
+| 1.6 | Câu hỏi nghiên cứu được phát biểu rõ ràng, gắn với mục tiêu | Bài 4 – Câu hỏi NC | (không có) | B |
 | **Bước 2** | **Tìm hiểu các khái niệm, lý thuyết và nghiên cứu liên quan** (5 tiêu chí) |  | **Chương 2** | **B** |
 | 2.1 | Tóm tắt đủ lý thuyết và nghiên cứu trước: ai làm, phương pháp, mô hình, kết luận | Bài 2 – Bước 2; Bài 4 – Tổng quan | 2.1–2.4 | B |
 | 2.2 | Chỉ dùng lý thuyết thật sự liên quan; sắp xếp từ tổng thể đến chi tiết | Bài 2 – Bước 2; Bài 3 – 3.3 | 2.3 | B |
-| 2.3 | Đánh giá ưu, nhược điểm và rút bài học về phương pháp; không phải "bản danh sách" mô tả | Bài 2 – Bước 2; Bài 3 – 3.3 | 2.3–2.4 | B |
-| 2.4 | Chỉ ra cái đã biết, chưa biết; khoảng trống nghiên cứu dẫn đến mục tiêu | Bài 3 – 3.3, 3.4 | 2.5 | B |
-| 2.5 | Chất lượng nguồn (Mục tiêu, Phạm vi, Tác giả, Người đọc, Định dạng); độ cập nhật; khai thác tài liệu tiếng nước ngoài; trích dẫn đúng ngữ cảnh | Bài 2 – Bước 2; Bài 3 – 3.8 | Chương 2, TLTK | B |
+| 2.3 | Đánh giá ưu, nhược điểm và rút bài học về phương pháp, không chỉ liệt kê | Bài 2 – Bước 2; Bài 3 – 3.3 | 2.3–2.4 | B |
+| 2.4 | Chỉ ra điều đã biết, điều chưa biết; khoảng trống nghiên cứu dẫn đến mục tiêu | Bài 3 – 3.3, 3.4 | 2.5 | B |
+| 2.5 | Chất lượng nguồn (mục tiêu, phạm vi, tác giả, người đọc, định dạng); độ cập nhật; khai thác tài liệu tiếng nước ngoài; trích dẫn đúng ngữ cảnh | Bài 2 – Bước 2; Bài 3 – 3.8 | Chương 2, TLTK | B |
 | **Bước 3** | **Xây dựng giả thiết nghiên cứu** (3 tiêu chí) |  | **Không có mục riêng** | **D** |
 | 3.1 | Có giả thiết dựa trên vấn đề và lý thuyết, xác định tiêu điểm, kiểm định được | Bài 2 – Bước 3 | (không có) | D |
 | 3.2 | Phân loại giả thiết (mô tả, tương quan, giải thích); xác định biến độc lập (IV) và biến phụ thuộc (DV) | Bài 2 – Bước 3 | Suy ra từ 1.2, 2.5 | D |
 | 3.3 | Giả thiết mạnh: phù hợp mục tiêu, kiểm định được, tốt hơn giả thiết cạnh tranh | Bài 2 – Bước 3 | Suy ra từ 1.2, 2.5 | D |
 | **Bước 4** | **Xây dựng đề cương – thiết kế nghiên cứu** (4 tiêu chí) |  | **Chương 3** | **C, D** |
 | 4.1 | Khung phân tích: từ khái niệm, lý thuyết tìm ra các biến thực tế; quy trình (framework) mạch lạc | Bài 2 – Bước 4 | 3.1, Hình 3.1 | D |
-| 4.2 | Phương pháp nghiên cứu: mô hình, thuật toán mô tả đủ chi tiết, có cơ sở, so với cái đã có | Bài 4 – PPNC; Bài 5 – 5.1 | 3.1.7, Bảng 3.1 | C |
-| 4.3 | Thiết kế so sánh công bằng giữa các mô hình (baseline, cùng điều kiện) | Bài 4 – PPNC; Bài 5 – 5.2 | 3.1.7, Chương 4 | C |
-| 4.4 | Thực hiện đúng kế hoạch: các bước nêu trong mục tiêu và framework có được làm thật không | Bài 2 – Bước 4 | 1.2, 3.1.5, 3.1.6 | D |
+| 4.2 | Phương pháp nghiên cứu: mô hình, thuật toán mô tả đủ chi tiết, có cơ sở, so sánh với phương pháp đã có | Bài 4 – PPNC; Bài 5 – 5.1 | 3.1.7, Bảng 3.1 | C |
+| 4.3 | Thiết kế so sánh công bằng giữa các mô hình (mô hình cơ sở, cùng điều kiện) | Bài 4 – PPNC; Bài 5 – 5.2 | 3.1.7, Chương 4 | C |
+| 4.4 | Thực hiện đúng kế hoạch: các bước nêu trong mục tiêu và quy trình đề xuất được thực hiện đầy đủ | Bài 2 – Bước 4 | 1.2, 3.1.5, 3.1.6 | D |
 | **Bước 5** | **Thu thập dữ liệu** (6 tiêu chí) |  | **Chương 3, mục 5.2** | **D** |
 | 5.1 | Dữ liệu thứ cấp: nguồn phù hợp, mô tả đầy đủ bộ dữ liệu | Bài 2 – Bước 5; Bài 4 – PPNC | 3.1.1 | D |
 | 5.2 | Dữ liệu sơ cấp (kết quả thực nghiệm): chuẩn bị cẩn thận, nêu đủ cấu hình để làm lại | Bài 2 – Bước 5 | 3.1.7, 4.3 | D |
-| 5.3 | Cách chọn mẫu, loại dữ liệu, chia tập huấn luyện/xác thực/kiểm tra | Bài 4 – PPNC | 3.1.1, 5.2 | D |
+| 5.3 | Cách chọn mẫu, loại dữ liệu, cách chia tập huấn luyện, xác thực và kiểm tra | Bài 4 – PPNC | 3.1.1, 5.2 | D |
 | 5.4 | Tiền xử lý (lọc, chuẩn hóa, phân đoạn): tham số có căn cứ | Bài 4 – PPNC | 3.1.2–3.1.4 | D |
 | 5.5 | Kiểm soát rò rỉ dữ liệu giữa tập huấn luyện và tập kiểm tra | Bài 5 – 5.2 | Hình 3.1, 3.1.3, 3.1.4, 5.2 | D |
 | 5.6 | Đạo đức dữ liệu: dữ liệu sinh trắc, giấy phép bộ dữ liệu, quyền riêng tư | Bài 1 – đạo đức khoa học | 3.1.1, 5.3 | D |
@@ -295,12 +295,12 @@ Khung chính là quy trình NCKH 7 bước (slide Bài 2). Số trang slide củ
 | 6.4 | Số liệu nhất quán giữa bảng, phần chữ và các chương; tính lại được | Bài 5 – 5.2 | Chương 4, 5.1 | C |
 | 6.5 | Phân tích chi phí tính toán (thời gian, bộ nhớ) và khả năng triển khai | Bài 5 – 5.1 | 4.3, Bảng 4.5 | C |
 | **Bước 7** | **Giải thích kết quả và viết báo cáo cuối cùng** (10 tiêu chí) |  | **Chương 4, 5, toàn văn** | **A, C** |
-| 7.1 | Kết luận về giả thuyết và mục tiêu; ý nghĩa với vấn đề nghiên cứu | Bài 2 – Bước 7 | 4.4, 5.1 | C |
+| 7.1 | Kết luận về giả thiết và mục tiêu; ý nghĩa với vấn đề nghiên cứu | Bài 2 – Bước 7 | 4.4, 5.1 | C |
 | 7.2 | Lý giải phát hiện, so sánh với nghiên cứu trước và với lý thuyết | Bài 5 – 5.3, mục 8 | Chương 4 (phần thảo luận) | C |
-| 7.3 | Phân biệt "kết quả" với "kết luận": không khái quát quá mức | Bài 5 – 5.2 | 4.4, 5.1 | C |
+| 7.3 | Phân biệt kết quả với kết luận, không khái quát quá mức | Bài 5 – 5.2 | 4.4, 5.1 | C |
 | 7.4 | Ý nghĩa học thuật và thực tiễn; đóng góp rõ, có giá trị với người nghiên cứu tiếp và người làm thực tiễn | Bài 2 – Bước 7 | 5.1 | A |
 | 7.5 | Hạn chế trung thực, đầy đủ; đề xuất và hướng phát triển nhất quán với kết quả | Bài 5 – 5.3, mục 9 | 5.2, 5.3 | A |
-| 7.6 | Đủ thành phần báo cáo chuẩn, cấu trúc hợp lý, cân đối giữa các chương | Bài 5 – 5.3 | Toàn văn (Mục 4.5) | A |
+| 7.6 | Đủ thành phần báo cáo chuẩn, cấu trúc hợp lý, cân đối giữa các chương | Bài 5 – 5.3 | Toàn văn; đối chiếu Mục 4.5 của trang này | A |
 | 7.7 | Danh sách viết tắt, mục lục, danh sách bảng và hình: đủ, đúng số thứ tự, đúng loại | Bài 5 – 5.3, mục 3–4 | tr. 5–10, Chương 4 | A |
 | 7.8 | Ngôn ngữ, chính tả, văn phong khoa học | Bài 5 – 5.3 | Toàn văn | A |
 | 7.9 | Tài liệu tham khảo và trích dẫn đúng chuẩn, không trùng, đủ thông tin | Bài 3 – 3.9, 3.10; Bài 5 – 5.3, mục 10 | tr. 68–70 | A |
@@ -308,7 +308,7 @@ Khung chính là quy trình NCKH 7 bước (slide Bài 2). Số trang slide củ
 
 **Tránh nhầm số:** mã tiêu chí (ví dụ 5.2) trùng dạng với số mục trong luận văn. Trên trang này, "LV 5.2" là mục 5.2 của luận văn; số đứng một mình ở đầu dòng gợi ý hoặc trong cột Mã là tiêu chí. Khi viết báo cáo cũng ghi rõ "mục 5.2 của luận văn".
 
-Sau 7 bước là phần **tổng hợp và kết luận chung** do cả nhóm chốt: điểm trung bình từng bước và chung, xếp loại, việc cần sửa chính của mỗi bước, tính lặp của quy trình nghiên cứu, câu hỏi phản biện cho tác giả.
+Sau 7 bước là phần **tổng hợp và kết luận chung** do cả nhóm chốt: điểm trung bình từng bước và chung, xếp loại, nội dung cần chỉnh sửa của mỗi bước, tính lặp của quy trình nghiên cứu.
 
 #### Chỉ dành cho ai đã viết theo mã tiêu chí cũ (I–VIII, trước 22/12): bảng quy đổi sang mã mới
 
@@ -363,7 +363,7 @@ Chỉ tính việc **đọc, phân tích, chấm điểm và viết nội dung**
 
 ### 5.1 Kết quả
 
-| Gói | Người nhận | Bài báo | Tiêu chí luận văn | Viết phần I và V của báo cáo luận văn | **Tổng** | **Tỷ trọng** |
+| Gói | Người nhận | Bài báo | Tiêu chí luận văn | Viết phần tóm tắt và kết luận của báo cáo luận văn | **Tổng** | **Tỷ trọng** |
 | --- | --- | --- | --- | --- | --- | --- |
 | **A** | Đức Anh | Bài 3: 58 | 7 tiêu chí: 15 | — | **73** | **25,0%** |
 | **B** | Minh | Bài 2: 52 | 11 tiêu chí: 22 | — | **74** | **25,3%** |
@@ -403,13 +403,13 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 | --- | --- |
 | Dựng Template 1 (bài báo) | Đầu tiên |
 | Dựng Template 2 (luận văn) và tạo file luận văn dùng chung | Đầu tiên |
-| Soạn đoạn khai báo dùng AI cho cả nhóm | Trong lúc cả nhóm viết |
+| Soạn câu mở đầu phần khai báo AI, rà lại khai báo của cả nhóm | Trong lúc cả nhóm viết |
 | Nhắc tiến độ, chủ trì buổi họp chốt luận văn | Khi đủ 39 tiêu chí luận văn |
 | Nhập và kiểm điểm trung bình cả 5 báo cáo (Mục 4.6) | Sau khi có đủ điểm |
 | Ghép báo cáo luận văn từ phần của 4 người | Sau buổi họp chốt |
 | Tổng hợp bộ câu hỏi vấn đáp | Sau khi mỗi người gửi câu hỏi |
 | Bảng phân công cuối kỳ (nhiệm vụ, tỷ lệ hoàn thành) | Trước khi nộp |
-| Soát hình thức, biên dịch .pdf, nén mã nguồn LaTeX, nộp | Cuối cùng, trong ngày 28/12 |
+| Soát hình thức, chạy `python tools/dong_goi.py` để tạo gói nộp, nộp | Cuối cùng, trong ngày 28/12 |
 
 Ở các việc chung, Minh chỉ ghép và soát hình thức. Nội dung và điểm của phần nào thì người phụ trách phần đó chịu trách nhiệm.
 
@@ -423,7 +423,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 | Định dạng TLTK, tài liệu trùng lặp, thông tin xuất bản | A (7.9) | Kiểm hình thức danh mục TLTK |
 | Cách chia dữ liệu và rủi ro rò rỉ (kể cả phần nằm ở mục 5.2 luận văn) | D (5.3, 5.5) | Khi viết 7.5 về hạn chế, A chỉ dẫn chiếu sang phát hiện của D |
 | Khoảng trống và giả thiết nghiên cứu | B (2.4), D (3.1–3.3), C (7.1) | B đánh giá khoảng trống nghiên cứu ở LV 2.5. D rút ra các giả thiết ngầm từ mục tiêu và khoảng trống; C dùng đúng các giả thiết đó để nhận xét kết quả xác nhận hay bác bỏ điều gì. **D làm phần này trước và gửi C**, vì C cần để viết 7.1 |
-| Nhận xét chung của từng bước | B (Bước 1, 2), D (Bước 3, 5), C (Bước 4, 6), A (Bước 7) | 1–2 câu nhận xét và "việc cần sửa chính" của bước. Với Bước 4 và 7 có hai người chấm, người viết hỏi ý người còn lại |
+| Nhận xét chung của từng bước | B (Bước 1, 2), D (Bước 3, 5), C (Bước 4, 6), A (Bước 7) | 1–2 câu nhận xét và nội dung cần chỉnh sửa của bước. Với Bước 4 và 7 có hai người chấm, người viết hỏi ý người còn lại |
 | Mục tiêu so với kết quả | B (1.5), D (4.4), C (7.1) | B: mục tiêu viết thế nào. D: bước nào nêu ra mà không làm. C: kết quả có đạt mục tiêu không |
 | Thiếu siêu tham số | D (5.2), C (4.2) | D chấm khả năng làm lại thí nghiệm; C chấm phần mô tả kiến trúc mô hình |
 | Dùng từ quá mạnh trong LV 5.1 | C (7.3) | A viết 7.4 về đóng góp thì dẫn chiếu sang C |
@@ -432,22 +432,19 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 
 1. Ghi mọi phát hiện vào **Sổ phát hiện chung** (Mục 9).
 2. Điền **các dòng tiêu chí của mình** trong bảng đánh giá luận văn: lý giải có dẫn chứng trang, mục, bảng hoặc công thức; mức đánh giá; **điểm 1–5**.
-3. Mỗi điểm từ 3 trở xuống kèm **một gợi ý sửa cụ thể**.
-4. Viết 2–3 **câu hỏi phản biện** cho tác giả từ phần mình phụ trách.
-5. Đọc lướt toàn bộ luận văn (Mở đầu, phần mở của mỗi chương, LV 4.4 và LV 5.1) để đi vấn đáp.
+3. Mỗi điểm từ 3 trở xuống kèm **một đề xuất cụ thể**.
+4. Đọc lướt toàn bộ luận văn (Mở đầu, phần mở của mỗi chương, LV 4.4 và LV 5.1) để đi vấn đáp.
 
 ### 6.3 Khung báo cáo luận văn (Minh ghép trên Template 2)
 
-| Phần | Nguồn |
+| Phần trong báo cáo | Người viết |
 | --- | --- |
-| Trang bìa | Minh |
-| I. Thông tin chung và tóm tắt luận văn (bằng lời của nhóm) | D |
-| II. Tiêu chí, thang điểm, cách hiểu các bước với một luận văn đã hoàn thành | Minh đưa sẵn vào Template 2, lấy từ Mục 4.2 và 4.4 |
-| III. Đánh giá chi tiết: bảng 39 tiêu chí theo 7 bước, mỗi bước có dòng nhận xét chung và điểm trung bình | 4 người điền dòng của mình; nhận xét chung theo Mục 6.1 |
-| IV. Tổng hợp theo 7 bước: Bước · Điểm TB · Xếp loại · Việc cần sửa chính | Người viết nhận xét chung của bước ghi việc cần sửa chính; điểm tự tính |
-| V. Kết luận: điểm trung bình chung, xếp loại, điểm mạnh, hạn chế, tính lặp của quy trình | Cả nhóm chốt ở buổi họp luận văn, D viết |
-| VI. Câu hỏi phản biện cho tác giả | Mỗi người viết 2–3 câu vào `cau_hoi.tex` của mình; cả nhóm chọn ở buổi họp luận văn |
-| Tài liệu tham khảo, khai báo dùng AI | Mỗi người ghi nguồn và việc đã dùng AI vào `nguon_ai.tex` của mình |
+| Trang bìa, tiêu chí đánh giá, thang điểm đánh giá | Có sẵn trong Template 2 |
+| Thông tin luận văn, tóm tắt luận văn | D, file `thong_tin_tom_tat.tex` |
+| Bảng đánh giá chi tiết: 39 tiêu chí theo 7 bước | 4 người điền tiêu chí của mình; nhận xét chung của bước theo Mục 6.1 |
+| Tổng hợp điểm đánh giá | Điểm tự tính; người viết nhận xét chung của bước ghi nội dung cần chỉnh sửa |
+| Kết luận chung | Cả nhóm chốt ở buổi họp luận văn, D viết vào `ket_luan.tex` |
+| Tài liệu tham khảo, khai báo sử dụng công cụ AI | Mỗi người ghi vào `nguon_ai.tex` của mình |
 
 ## 7. Nhiệm vụ chi tiết từng gói
 
@@ -459,7 +456,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 
 - Viết trọn báo cáo đánh giá Bài 3: 39 tiêu chí có điểm (Mục 4.1), điểm trung bình (Mục 4.2).
 - Chấm và viết lý giải 7 tiêu chí luận văn: 7.4–7.10.
-- Viết nhận xét chung và việc cần sửa chính cho Bước 7 (hỏi thêm ý C về 7.1–7.3).
+- Viết nhận xét chung và nội dung cần chỉnh sửa cho Bước 7 (hỏi thêm ý C về 7.1–7.3).
 - Đọc chéo: báo cáo Bài 2 (của B).
 
 **Gợi ý điểm cần soi – Bài 3**
@@ -490,7 +487,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 
 - Viết trọn báo cáo đánh giá Bài 2: 39 tiêu chí có điểm (Mục 4.1, chuyển tiêu chí cho bài tổng quan), điểm trung bình (Mục 4.2).
 - Chấm và viết lý giải 11 tiêu chí luận văn: 1.1–1.6, 2.1–2.5.
-- Viết nhận xét chung và việc cần sửa chính cho Bước 1 và Bước 2.
+- Viết nhận xét chung và nội dung cần chỉnh sửa cho Bước 1 và Bước 2.
 - Đọc chéo: báo cáo Bài 1 (của C).
 
 **Gợi ý điểm cần soi – Bài 2**
@@ -525,7 +522,7 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 
 - Viết trọn báo cáo đánh giá Bài 1: 39 tiêu chí có điểm (Mục 4.1, chuyển tiêu chí cho bài tổng quan), điểm trung bình (Mục 4.2).
 - Chấm và viết lý giải 10 tiêu chí luận văn: 4.2, 4.3, 6.1–6.5, 7.1–7.3.
-- Viết nhận xét chung và việc cần sửa chính cho Bước 4 (hỏi thêm ý D về 4.1, 4.4) và Bước 6.
+- Viết nhận xét chung và nội dung cần chỉnh sửa cho Bước 4 (hỏi thêm ý D về 4.1, 4.4) và Bước 6.
 - Đọc chéo: báo cáo Bài 4 (của D).
 
 **Gợi ý điểm cần soi – Bài 1**
@@ -557,14 +554,14 @@ Những việc ai cũng làm như nhau thì không đưa vào bảng: đọc ch�
 - 7.2: phần thảo luận có lý giải theo cơ chế mô hình (điểm mạnh), nhưng **Chương 4 và 5 không có trích dẫn nào**, tức là không so sánh với các nghiên cứu đã tổng quan ở Chương 2.
 - 7.3: LV 5.1 dùng từ "chứng minh" (tr. 62, 63) trong khi chỉ chạy 1 lần. Xác thực mới thử với người giả mạo là người dùng khác trong cùng bộ dữ liệu; tác giả có nêu ở LV 5.2 và LV 5.3. Ngược lại, tr. 59 viết thận trọng, không khái quát quá mức về hai bộ dữ liệu (điểm mạnh).
 
-### D (Loan) – Bài 4 (FedAU) + Luận văn Bước 3, 4.1, 4.4, Bước 5 + Phần I và V của báo cáo luận văn
+### D (Loan) – Bài 4 (FedAU) + Luận văn Bước 3, 4.1, 4.4, Bước 5 + Phần tóm tắt và kết luận của báo cáo luận văn
 
 **Nhiệm vụ**
 
 - Viết trọn báo cáo đánh giá Bài 4: 39 tiêu chí có điểm (Mục 4.1), điểm trung bình (Mục 4.2).
 - Chấm và viết lý giải 11 tiêu chí luận văn: 3.1–3.3, 4.1, 4.4, 5.1–5.6. Làm Bước 3 trước và gửi C các giả thiết H1–H3 ngay khi xong.
-- Viết nhận xét chung và việc cần sửa chính cho Bước 3 và Bước 5.
-- Viết hai phần nội dung của báo cáo luận văn (`phan_I.tex`, `phan_V.tex`): **phần I** (thông tin chung, tóm tắt luận văn) và **phần V** (kết luận, theo ý cả nhóm chốt ở buổi họp luận văn).
+- Viết nhận xét chung và nội dung cần chỉnh sửa cho Bước 3 và Bước 5.
+- Viết hai phần nội dung của báo cáo luận văn (`thong_tin_tom_tat.tex`, `ket_luan.tex`): **thông tin và tóm tắt luận văn**, và **kết luận chung** (theo ý cả nhóm chốt ở buổi họp luận văn).
 - Đọc chéo: báo cáo Bài 3 (của A).
 
 **Gợi ý điểm cần soi – Bài 4**
@@ -613,50 +610,54 @@ Hai loại công trình có hai bộ tiêu chí khác nhau, nên dùng **hai fil
 | Tên file (trong [bao_cao/template](../bao_cao/template/)) | `Template_BaiBao.tex` | `Template_LuanVan.tex` |
 | Dùng cho | 4 báo cáo, mỗi người một thư mục | 1 báo cáo, chia file riêng cho từng người ([bao_cao/README.md](../bao_cao/README.md)) |
 | Tiêu chí | 39 tiêu chí, phần I–IV (Mục 4.1) | 39 tiêu chí, 7 bước (Mục 4.4) |
-| Các cột | STT · Tiêu chí đánh giá · Lý giải dựa vào nội dung bài báo · Đánh giá · Điểm | Mã · Tiêu chí · Đối chiếu với nội dung luận văn · Đánh giá · Điểm |
-| Dòng đặc biệt | 5 dòng tiêu đề nhóm (I.5, I.6, II.2, II.6, II.8) ghi trung bình mục con; dòng điểm trung bình cuối mỗi phần | 7 dòng tên bước, có nhận xét chung và điểm trung bình bước |
-| Bảng tổng hợp | 4 phần + điểm trung bình chung | 7 bước + điểm trung bình chung + việc cần sửa chính |
-| Phần riêng | Thông tin công bố; khuyến nghị (chấp nhận / sửa nhỏ / sửa lớn / từ chối) | Cách hiểu các bước với luận văn; tính lặp của quy trình; câu hỏi phản biện cho tác giả |
+| Các cột | STT · Tiêu chí đánh giá · Lý giải dựa vào nội dung của bài báo · Đánh giá (điểm, mức, nhận xét ngắn) | Mã · Tiêu chí đánh giá · Đối chiếu với nội dung luận văn · Đánh giá (điểm, mức, nhận xét ngắn) |
+| Dòng đặc biệt | Dòng tên phần và 5 dòng tiêu đề nhóm (I.5, I.6, II.2, II.6, II.8) ghi điểm trung bình | 7 dòng tên bước, có nhận xét chung và điểm trung bình bước |
+| Bảng tổng hợp | 4 phần + điểm trung bình chung | 7 bước + điểm trung bình chung + nội dung cần chỉnh sửa |
+| Phần riêng | Thông tin công bố; khuyến nghị (chấp nhận / sửa nhỏ / sửa lớn / từ chối) | Tóm tắt luận văn; nhận xét chung từng bước; tính lặp của quy trình |
 
 ### 8.1 Template 1: báo cáo bài báo (`BaoCao_Paper01` … `BaoCao_Paper04`)
 
-1. **Trang bìa** (khổ dọc): trường, môn học, tên báo cáo, công trình được đánh giá, nhóm (họ tên, MSSV), giảng viên.
-2. **Thông tin công trình:** trích dẫn đầy đủ, nơi đăng và xếp hạng, DOI hoặc link, số trích dẫn (ghi nguồn và ngày tra).
-3. **Tóm tắt nội dung** bằng lời của nhóm (½–1 trang): bài toán, phương pháp, dữ liệu, kết quả, đóng góp.
-4. **Thang điểm và cách tính** (ngắn, lấy từ Mục 4.2).
-5. **Bảng đánh giá** (khổ ngang): STT | Tiêu chí đánh giá | Lý giải dựa vào nội dung bài báo | Đánh giá | **Điểm**. Gồm 4 phần I–IV; cuối mỗi phần có dòng **"Điểm trung bình phần"**.
-6. **Bảng tổng hợp điểm:** Phần | Số tiêu chí | Tổng điểm | Điểm trung bình | Xếp loại; dòng cuối là điểm trung bình chung.
-7. **Kết luận chung:** điểm trung bình và xếp loại, điểm mạnh, hạn chế chính, khuyến nghị.
-8. **Tài liệu tham khảo.**
-9. **Khai báo sử dụng AI.**
+**Bìa khổ dọc, toàn bộ phần sau khổ ngang.**
+
+1. **Trang bìa:** trường, khoa, logo, tên báo cáo, tên bài báo, môn học, giảng viên, nhóm và lớp. Danh sách thành viên nằm ở bảng phân công.
+2. **Thông tin bài báo:** tên bài, tác giả, nơi công bố, xếp hạng, loại bài báo, lượt trích dẫn (có nguồn trong tài liệu tham khảo).
+3. **Thang điểm đánh giá** (ngắn, lấy từ Mục 4.2).
+4. **Bảng đánh giá chi tiết**, 4 cột: STT | Tiêu chí đánh giá | Lý giải dựa vào nội dung của bài báo | **Đánh giá**. Cột Đánh giá ghi điểm (ví dụ 4/5), mức và một nhận xét ngắn. Dòng tên phần và dòng tiêu đề nhóm ghi điểm trung bình.
+5. **Tổng hợp điểm đánh giá:** Phần | Nội dung đánh giá | Số tiêu chí | Điểm trung bình | Xếp loại; dòng cuối là điểm toàn bài.
+6. **Kết luận chung:** bảng gồm kết quả đánh giá, nhận định chung, ưu điểm, hạn chế, đề xuất, giá trị tham khảo và khuyến nghị.
+7. **Tài liệu tham khảo.**
+8. **Khai báo sử dụng công cụ AI.**
 
 ### 8.2 Template 2: báo cáo luận văn (`BaoCao_LuanVan`)
 
-1. **Trang bìa** (khổ dọc): trường, môn học, tên báo cáo, tên luận văn được đánh giá, nhóm (họ tên, MSSV), giảng viên.
-2. **I. Thông tin chung và tóm tắt luận văn** bằng lời của nhóm: bài toán, dữ liệu, phương pháp, kết quả, đóng góp.
-3. **II. Tiêu chí, thang điểm và cách hiểu** các bước với một luận văn đã hoàn thành.
-4. **III. Bảng đánh giá chi tiết** (khổ ngang): Mã | Tiêu chí | Đối chiếu với nội dung luận văn | Đánh giá | **Điểm**. Mỗi bước mở đầu bằng một dòng tô màu ghi tên bước, 1–2 câu nhận xét chung và **điểm trung bình bước**.
-5. **IV. Tổng hợp theo 7 bước:** Bước | Số tiêu chí | Tổng điểm | Điểm trung bình | Xếp loại | Việc cần sửa chính; dòng cuối là điểm trung bình chung.
-6. **V. Kết luận:** điểm trung bình chung và xếp loại, điểm mạnh, hạn chế chính, tính lặp của quy trình.
-7. **VI. Câu hỏi phản biện cho tác giả.**
-8. **Tài liệu tham khảo.**
-9. **Khai báo sử dụng AI.**
+**Bìa khổ dọc, toàn bộ phần sau khổ ngang.** Bố cục giống Template 1, còn tiêu chí và cách đánh giá là riêng cho luận văn.
+
+1. **Trang bìa:** như Template 1, tên báo cáo là "BÁO CÁO ĐÁNH GIÁ LUẬN VĂN".
+2. **Thông tin luận văn:** tên đề tài, loại công trình, cơ sở đào tạo, thời gian hoàn thành, quy mô, công bố liên quan.
+3. **Tóm tắt luận văn** bằng lời của nhóm: bài toán, mục tiêu, dữ liệu, phương pháp, kết quả, đóng góp.
+4. **Tiêu chí đánh giá:** bảng 7 bước và trọng tâm đánh giá của từng bước.
+5. **Thang điểm đánh giá** (lấy từ Mục 4.2).
+6. **Bảng đánh giá chi tiết**, 4 cột: Mã | Tiêu chí đánh giá | Đối chiếu với nội dung luận văn | **Đánh giá**. Cột Đánh giá ghi điểm, mức và một nhận xét ngắn. Mỗi bước mở đầu bằng dòng ghi tên bước, 1–2 câu nhận xét chung và **điểm trung bình bước**.
+7. **Tổng hợp điểm đánh giá:** Bước | Nội dung đánh giá | Số tiêu chí | Điểm trung bình | Xếp loại | Nội dung cần chỉnh sửa; dòng cuối là điểm toàn luận văn.
+8. **Kết luận chung:** bảng gồm kết quả đánh giá, nhận định chung, ưu điểm, hạn chế, đề xuất, tính lặp của quy trình và giá trị tham khảo.
+9. **Tài liệu tham khảo.**
+10. **Khai báo sử dụng công cụ AI.**
 
 Ai viết phần nào: xem Mục 6.3.
 
 ### 8.3 Định dạng chung cho cả hai template
 
-- Times New Roman 13, giãn dòng 1,5 (trong bảng 1,2); trang bìa khổ dọc, bảng đánh giá khổ ngang (giống bài lab cá nhân trước).
+- Times New Roman 13, giãn dòng 1,5; trang bìa khổ dọc, toàn bộ phần sau khổ ngang.
 - Mỗi dòng tiêu chí có lý giải khoảng 3–8 dòng, kèm vị trí dẫn chứng.
-- Cột Điểm căn giữa, in đậm; điểm trung bình ghi 2 chữ số thập phân, dùng dấu phẩy.
-- Bảng, hình đánh số và có chú thích; thuật ngữ thống nhất trong cả 5 báo cáo.
+- Điểm căn giữa, in đậm; điểm trung bình ghi 2 chữ số thập phân, dùng dấu phẩy.
+- Mỗi bảng có đề mục riêng, tự sinh từ template; thuật ngữ thống nhất trong cả 5 báo cáo.
 - Không ghi các câu kiểu "dựa theo slide" hay "theo mẫu" trong nội dung báo cáo.
 
 ### 8.4 Kiểm tra template trước khi gửi nhóm (đã xong)
 
 - [x] Template 1 đủ 39 dòng chấm điểm (I: 15, II: 14, III: 9, IV: 1) và 5 dòng tiêu đề nhóm
 - [x] Template 2 đủ 39 dòng chấm điểm (6, 5, 3, 4, 6, 5, 10) và 7 dòng tên bước
-- [x] Cả hai có cột Điểm, dòng điểm trung bình, bảng tổng hợp và bảng thang điểm
+- [x] Cả hai có điểm trong cột Đánh giá, dòng điểm trung bình, bảng tổng hợp và bảng thang điểm
 - [x] Dòng tiêu đề của bảng tự lặp lại khi sang trang; bìa khổ dọc, bảng khổ ngang
 - [x] Mỗi file luận văn ghi rõ người phụ trách ở phần chú thích đầu file (không in ra PDF)
 - [x] Đã xuất thử PDF, không vỡ bảng hay lỗi font tiếng Việt
@@ -674,10 +675,10 @@ Loại: Nội dung / Phương pháp / Số liệu / Trích dẫn / Hình thức.
 - 4 báo cáo bài báo dùng **Template 1**, báo cáo luận văn dùng **Template 2** (Mục 8). Cả 5 báo cáo dùng chung **một thang điểm** (Mục 4.2).
 - Không tự sửa cấu trúc template. Cần đổi thì báo Minh để sửa một lần cho cả nhóm.
 - Mỗi nhận xét phản biện phải có **dẫn chứng cụ thể**: trang, mục, bảng hoặc công thức. Không dịch hay tóm tắt lại bài.
-- Không để trống ô Điểm. Tiêu chí không chấm được thì ghi KĐG và nêu lý do.
+- Không để trống điểm. Tiêu chí không chấm được thì ghi KĐG và nêu lý do.
 - Hạn chế nào tác giả đã tự thừa nhận thì ghi rõ là tác giả đã nêu, không trình bày như phát hiện của nhóm.
 - Đầu mỗi báo cáo ghi đầy đủ thông tin trích dẫn của công trình được đánh giá.
-- Cuối mỗi báo cáo có **mục khai báo dùng AI** (công cụ, dùng vào việc gì), theo đoạn mẫu Minh soạn.
+- Cuối mỗi báo cáo có **mục khai báo dùng AI** (công cụ, dùng vào việc gì, đã kiểm chứng thế nào). Câu mở đầu có sẵn trong template.
 - Tên file: `BaoCao_Paper01` … `BaoCao_Paper04`, `BaoCao_LuanVan`, `BangPhanCong`; mỗi báo cáo có mã nguồn .tex và bản .pdf.
 - Không tự sửa phần hay điểm của người khác; góp ý trong `GHI_CHU.md` của mình hoặc bình luận trên PR.
 
@@ -693,7 +694,7 @@ Hạn duy nhất là **28 tháng 12, 2026**. Các việc dưới đây xếp the
 | 4 | Đọc kỹ phần luận văn của mình, đọc lướt phần còn lại; ghi Sổ phát hiện; điền lý giải, điểm và nhận xét chung cho bước được giao | Mỗi người | Bảng luận văn đủ 39 dòng có điểm |
 | 5 | Họp chốt luận văn (khoảng 1 giờ): rà điểm từng bước, điểm trung bình chung, xếp loại, điểm mạnh, hạn chế | Cả nhóm | Điểm luận văn đã chốt |
 | 6 | Đọc chéo báo cáo bài báo, chấm lại ít nhất 10 tiêu chí; gửi câu hỏi vấn đáp cho Minh | Cả nhóm | Góp ý đọc chéo |
-| 7 | Sửa báo cáo và điểm theo góp ý; D viết phần I và V của báo cáo luận văn | Cả nhóm | Bản sửa cuối |
+| 7 | Sửa báo cáo và điểm theo góp ý; D viết phần tóm tắt và kết luận của báo cáo luận văn | Cả nhóm | Bản sửa cuối |
 | 8 | Ghép báo cáo luận văn, hoàn thành bảng điểm, bảng phân công, soát hình thức, xuất file, nén zip và **nộp** | Minh | File .zip đã nộp |
 
 Vòng đọc chéo: A (Đức Anh) đọc báo cáo của B (Minh), B đọc của C (Linh), C đọc của D (Loan), D đọc của A. Mỗi người góp ít nhất 3 ý, trong đó ít nhất 1 ý về một tiêu chí có điểm chưa khớp với lý giải hoặc thiếu dẫn chứng.
@@ -712,7 +713,7 @@ Vòng đọc chéo: A (Đức Anh) đọc báo cáo của B (Minh), B đọc c�
 
 - [ ] Đủ 5 báo cáo, mỗi báo cáo có bản .pdf và mã nguồn LaTeX; mã nguồn sau khi giải nén biên dịch lại được
 - [ ] Mỗi báo cáo bài báo chấm đủ 39 tiêu chí của phần I–IV
-- [ ] Báo cáo luận văn chấm đủ 39 tiêu chí của 7 bước, có bảng tổng hợp và câu hỏi phản biện
+- [ ] Báo cáo luận văn chấm đủ 39 tiêu chí của 7 bước, có bảng tổng hợp và kết luận chung
 - [ ] Mọi tiêu chí đều có mức đánh giá và điểm (hoặc KĐG kèm lý do)
 - [ ] Có điểm trung bình từng phần/bước và điểm trung bình chung; đã kiểm lại phép tính
 - [ ] Điểm trong báo cáo khớp với bảng tổng hợp ở Mục 4.6
@@ -722,5 +723,6 @@ Vòng đọc chéo: A (Đức Anh) đọc báo cáo của B (Minh), B đọc c�
 - [ ] Cả 5 báo cáo và bảng phân công không còn chữ đỏ; `python tools/kiem_tra.py --nop-bai` không báo lỗi
 - [ ] Mỗi báo cáo có mục khai báo dùng AI
 - [ ] Có bảng phân công ghi rõ nhiệm vụ và tỷ lệ hoàn thành từng người
-- [ ] Tên file đúng quy ước; thư mục đặt tên `MSSV1-MSSV2-MSSV3-MSSV4`
-- [ ] Đã nén .zip và nộp trước hạn
+- [ ] Tên file đúng quy ước; thư mục đặt tên `24127013-24127072-24127078-24127197`
+- [ ] `python tools/dong_goi.py` báo "SẴN SÀNG NỘP"; đã mở xem từng PDF trong `submission/`
+- [ ] Đã nộp file .zip trước hạn

@@ -4,26 +4,27 @@
 % Gợi ý điểm cần soi: thanh_vien/B_Minh/README.md
 %
 % Cách điền:
-%   - Ghi điểm vào cặp ngoặc thứ hai: \begin{tieuchi}{mã}{4}. Dùng 1, 2, 3, 4, 5 hoặc KDG.
-%   - Mức (Tốt, Khá...), điểm trung bình và xếp loại tự tính. Đừng gõ tay.
-%   - Viết ngay sau nhãn \dat, \chuadat; nhãn nào không dùng thì để trống, sẽ không in ra.
-%   - Để một dòng trống giữa các đoạn. Muốn gạch đầu dòng thì dùng \y ở đầu đoạn.
-%   - Dấu phần trăm phải gõ \% (ví dụ 27,8\%). Ký tự _ và & gõ là \_ và \&.
-%   - Dẫn vị trí cụ thể: tr. 5, Table 3, Eq. (4). Trích tài liệu bằng \cite{khóa}.
+%   \begin{tieuchi}{mã}{điểm}[nhận xét ngắn]
+%   - Điểm: 1, 2, 3, 4, 5 hoặc KDG. Mức và điểm trung bình tự tính.
+%   - Nhận xét ngắn: dưới 10 từ, in nghiêng ngay dưới điểm.
+%   - Mỗi đoạn là một gạch đầu dòng; để một dòng trống giữa các đoạn.
+%   - Viết câu trọn vẹn, văn phong khách quan; tránh văn nói và tính từ chung chung.
+%   - \dat = "Ưu điểm:", \chuadat = "Hạn chế:", \goiy = "Đề xuất:".
+%     Muốn nhãn khác thì dùng \nhan{Dữ liệu}, \nhan{Nhận xét}... Nhãn để trống sẽ không in ra.
+%   - Ý nhỏ bên trong: \y ở đầu đoạn.
+%   - Trích nguyên văn: \trich{câu trích}. Kèm vị trí: \cite[tr. 5]{baibao}, \cite[Table 3]{baibao}.
+%   - Dấu phần trăm phải gõ \%. Ký tự _ và & gõ là \_ và \&.
 
 % ==========================================================================
 % PHẦN I. NGHIÊN CỨU TỐT
-% Viết 1-2 câu nhận xét chung cho cả phần.
 % ==========================================================================
-\begin{nhanxet}{I}
-
-\end{nhanxet}
 
 % --------------------------------------------------------------------------
-% I.1  Lựa chọn chủ đề hứa hẹn: vấn đề thách thức, ít người làm
+% I.1 (trong PDF: 1.1)  Lựa chọn chủ đề hứa hẹn: những vấn đề thách thức và ít người làm
+%   trong lĩnh vực nghiên cứu của bạn
 % Nêu bài toán, vì sao khó, đã nhiều hay ít người làm (dẫn mục Introduction). Nhận xét
 % tính thời sự của chủ đề ở thời điểm công bố và hiện nay.
-\begin{tieuchi}{I.1}{}
+\begin{tieuchi}{I.1}{}[]
 \dat
 
 \chuadat
@@ -31,9 +32,9 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.2  Đọc những khảo sát liên quan
+% I.2 (trong PDF: 1.2)  Đọc những khảo sát liên quan đến lĩnh vực nghiên cứu
 % Phần Related Work có đủ các hướng chính, có phân tích ưu và nhược điểm, hay chỉ liệt kê?
-\begin{tieuchi}{I.2}{}
+\begin{tieuchi}{I.2}{}[]
 \dat
 
 \chuadat
@@ -41,10 +42,10 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.3  Tốn nhiều thời gian cho tham khảo
+% I.3 (trong PDF: 1.3)  Tốn nhiều thời gian cho tham khảo
 % Số lượng, độ cập nhật và chất lượng tài liệu tham khảo; có bỏ sót hướng quan trọng nào
 % không; tỷ lệ tự trích dẫn.
-\begin{tieuchi}{I.3}{}
+\begin{tieuchi}{I.3}{}[]
 \dat
 
 \chuadat
@@ -52,12 +53,13 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.4  Phát biểu bài toán, thiết lập cơ sở dữ liệu chuẩn và tiến hành thực nghiệm
+% I.4 (trong PDF: 1.4)  Phát biểu bài toán, thiết lập các cơ sở dữ liệu chuẩn và tiến
+%   hành thực nghiệm
 % Bài toán có phát biểu rõ (đầu vào, đầu ra, giả định) không; bộ dữ liệu có phải chuẩn, có
 % phù hợp không; cài đặt có đủ chi tiết để làm lại không.
 % Với bài tổng quan: phương pháp tổng quan: bài có nêu cách tìm và chọn tài liệu, cách
 % phân loại không.
-\begin{tieuchi}{I.4}{}
+\begin{tieuchi}{I.4}{}[]
 \dat
 
 \chuadat
@@ -65,20 +67,16 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.5  Phân tích sâu kết quả thực nghiệm
-% Tiêu đề nhóm: điểm = trung bình 5.1–5.6; viết 1–2 câu nhận xét chung.
-% Với bài tổng quan: xem các bảng, phần so sánh và nhận định của bài tổng quan như "kết
-% quả thực nghiệm".
-\begin{nhanxet}{I.5}
-
-\end{nhanxet}
+% I.5 (trong PDF: 1.5)  Phân tích sâu kết quả thực nghiệm
+% Tiêu đề nhóm: không cần viết gì, điểm tự tính từ các mục con.
 
 % --------------------------------------------------------------------------
-% I.5.1  Bài báo có phân tích đủ chi tiết các trường hợp thực nghiệm chưa?
+% I.5.1 (trong PDF: 1.5.1)  Bài báo có phân tích đủ chi tiết với các trường hợp thực
+%   nghiệm chưa?
 % Liệt kê các trường hợp đã thử và chỉ ra trường hợp còn thiếu.
 % Với bài tổng quan: bài có phân tích đủ các nhóm nghiên cứu và trường hợp tiêu biểu
 % không.
-\begin{tieuchi}{I.5.1}{}
+\begin{tieuchi}{I.5.1}{}[]
 \dat
 
 \chuadat
@@ -86,12 +84,13 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.5.2  Những lựa chọn nào được xem xét ở các điểm khác nhau của thí nghiệm? Vì sao chọn thí nghiệm này?
+% I.5.2 (trong PDF: 1.5.2)  a) Những lựa chọn nào được xem xét ở những điểm khác nhau
+%   của thí nghiệm? b) Làm thế nào lựa chọn thí nghiệm? Tại sao chọn thực nghiệm này?
 % Nêu lựa chọn về dữ liệu, cách chia, baseline, độ đo; tác giả có giải thích lý do không;
 % lựa chọn đó có hợp lý không.
 % Với bài tổng quan: bài chọn nghiên cứu, bộ dữ liệu, độ đo nào để điểm; có giải thích vì
 % sao không.
-\begin{tieuchi}{I.5.2}{}
+\begin{tieuchi}{I.5.2}{}[]
 \dat
 
 \chuadat
@@ -99,11 +98,11 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.5.3  Kết quả thực nghiệm có nhất quán với kết luận không?
+% I.5.3 (trong PDF: 1.5.3)  Kết quả thực nghiệm có tính nhất quán với kết luận không?
 % Tự tính lại các con số tác giả nêu ở tóm tắt và kết luận, đối chiếu với bảng.
 % Với bài tổng quan: nhận định và kết luận của bài có khớp với các nghiên cứu được điểm
 % không; đối chiếu bảng với chữ.
-\begin{tieuchi}{I.5.3}{}
+\begin{tieuchi}{I.5.3}{}[]
 \dat
 
 \chuadat
@@ -111,11 +110,13 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.5.4  Có thể tinh chỉnh thông số chính để kết quả tốt hơn hoặc tệ hơn không?
+% I.5.4 (trong PDF: 1.5.4)  Có thể tinh chỉnh một số thông số chính để có kết quả tốt
+%   hơn hoặc tệ hơn không? Nếu có thì dùng hình minh họa hoặc bảng hiển thị hiệu suất hệ
+%   thống
 % Có ablation, phân tích độ nhạy siêu tham số không; dẫn bảng hoặc hình cụ thể.
 % Với bài tổng quan: bài có phân tích ảnh hưởng của các yếu tố (dữ liệu, kiến trúc...) qua
 % các nghiên cứu được điểm không.
-\begin{tieuchi}{I.5.4}{}
+\begin{tieuchi}{I.5.4}{}[]
 \dat
 
 \chuadat
@@ -123,10 +124,11 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.5.5  Kết quả thực nghiệm có tương ứng với mục tiêu bài báo không?
+% I.5.5 (trong PDF: 1.5.5)  Kết quả thực nghiệm có tương ứng với mục tiêu bài báo hay
+%   không?
 % Đối chiếu từng đóng góp tác giả tuyên bố với bằng chứng thực nghiệm tương ứng.
 % Với bài tổng quan: nội dung tổng quan có đáp ứng mục tiêu bài đặt ra không.
-\begin{tieuchi}{I.5.5}{}
+\begin{tieuchi}{I.5.5}{}[]
 \dat
 
 \chuadat
@@ -134,13 +136,14 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.5.6  Điều gì bất thường nên tránh trong thực nghiệm?
+% I.5.6 (trong PDF: 1.5.6)  Cái gì được tìm thấy là bất thường nên tránh trong thực
+%   nghiệm?
 % Chỉ ra điểm bất thường có thật trong bài (baseline yếu, thiếu độ lệch chuẩn, nghi rò rỉ
 % dữ liệu, số liệu lệch nhau), không viết chung chung như mẫu. Càng ít bất thường, điểm
 % càng cao.
 % Với bài tổng quan: điểm bất thường trong cách tổng hợp: số liệu lệch, lấy nguyên kết quả
 % mà không bình luận...
-\begin{tieuchi}{I.5.6}{}
+\begin{tieuchi}{I.5.6}{}[]
 \dat
 
 \chuadat
@@ -148,17 +151,14 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.6  Tìm ra trường hợp thuyết phục
-% Tiêu đề nhóm: điểm = trung bình 6.1–6.5; viết 1–2 câu nhận xét chung.
-\begin{nhanxet}{I.6}
-
-\end{nhanxet}
+% I.6 (trong PDF: 1.6)  Tìm ra trường hợp thuyết phục
+% Tiêu đề nhóm: không cần viết gì, điểm tự tính từ các mục con.
 
 % --------------------------------------------------------------------------
-% I.6.1  Vấn đề cần giải quyết chính xác là gì?
+% I.6.1 (trong PDF: 1.6.1)  Vấn đề cần giải quyết chính xác là gì?
 % Phát biểu lại bằng lời mình, trong 2–3 câu; chấm theo mức độ rõ ràng mà bài báo nêu vấn
 % đề.
-\begin{tieuchi}{I.6.1}{}
+\begin{tieuchi}{I.6.1}{}[]
 \dat
 
 \chuadat
@@ -166,10 +166,10 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.6.2  Ý tưởng đang xem xét có hiệu quả đáng kể không?
+% I.6.2 (trong PDF: 1.6.2)  Ý tưởng đang xem xét có hiệu quả đáng kể không?
 % Mức cải thiện cụ thể; có độ lệch chuẩn, kiểm định thống kê hay chạy lặp nhiều lần không
 % (trung bình, độ lệch chuẩn, t-test, mức độ ảnh hưởng).
-\begin{tieuchi}{I.6.2}{}
+\begin{tieuchi}{I.6.2}{}[]
 \dat
 
 \chuadat
@@ -177,10 +177,10 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.6.3  Chất lượng của những bài báo tham chiếu thế nào?
+% I.6.3 (trong PDF: 1.6.3)  Chất lượng của những bài báo nghiên cứu tham chiếu thế nào?
 % Nơi đăng của các tài liệu chính, độ cập nhật; có dựa nhiều vào preprint hay tự trích dẫn
 % không.
-\begin{tieuchi}{I.6.3}{}
+\begin{tieuchi}{I.6.3}{}[]
 \dat
 
 \chuadat
@@ -188,10 +188,11 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.6.4  Việc so sánh với các nghiên cứu trước có tốt, có hiệu quả không?
+% I.6.4 (trong PDF: 1.6.4)  Việc so sánh nghiên cứu của tác giả với các trường hợp trước
+%   đây có tốt, có hiệu quả hay không?
 % So sánh có công bằng không (cùng dữ liệu, cùng backbone, cùng điều kiện); baseline có đủ
 % mạnh và đủ mới không.
-\begin{tieuchi}{I.6.4}{}
+\begin{tieuchi}{I.6.4}{}[]
 \dat
 
 \chuadat
@@ -199,10 +200,11 @@
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
-% I.6.5  Hệ thống đã được kiểm tra chưa, có thể thành ứng dụng thực tế không?
+% I.6.5 (trong PDF: 1.6.5)  Hệ thống đã lập trình sử dụng có qua kiểm tra hay chưa, có
+%   phổ biến thành ứng dụng thực tế được không?
 % Chi phí tính toán; giả định nào cản trở triển khai thực tế; đã thử trong điều kiện thật
 % chưa.
-\begin{tieuchi}{I.6.5}{}
+\begin{tieuchi}{I.6.5}{}[]
 \dat
 
 \chuadat

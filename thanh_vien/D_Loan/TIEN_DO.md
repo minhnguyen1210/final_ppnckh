@@ -8,7 +8,7 @@ Bạn tự cập nhật trang này. Xong việc nào thì đổi `- [ ]` thành 
 - [ ] Phần I: 15 tiêu chí (`2_phan_I.tex`)
 - [ ] Phần II: 14 tiêu chí (`3_phan_II.tex`)
 - [ ] Phần III và IV: 10 tiêu chí (`4_phan_III_IV.tex`)
-- [ ] Thông tin công trình và tóm tắt (`1_thong_tin_tom_tat.tex`)
+- [ ] Thông tin bài báo (`1_thong_tin.tex`)
 - [ ] Kết luận và khuyến nghị (`5_ket_luan.tex`)
 - [ ] Tài liệu tham khảo và khai báo AI (`6_tai_lieu_ai.tex`)
 - [ ] PR đã được merge, PDF không còn chữ đỏ
@@ -28,12 +28,11 @@ Bạn tự cập nhật trang này. Xong việc nào thì đổi `- [ ]` thành 
 - [ ] Tiêu chí 5.4 (`buoc5.tex`)
 - [ ] Tiêu chí 5.5 (`buoc5.tex`)
 - [ ] Tiêu chí 5.6 (`buoc5.tex`)
-- [ ] Nhận xét chung và việc cần sửa chính của Bước 3 và Bước 5
-- [ ] Phần I: thông tin chung và tóm tắt luận văn (`phan_I.tex`)
-- [ ] Phần V: kết luận, viết sau buổi họp chốt (`phan_V.tex`)
+- [ ] Nhận xét chung và nội dung cần chỉnh sửa của Bước 3 và Bước 5
+- [ ] Thông tin và tóm tắt luận văn (`thong_tin_tom_tat.tex`)
+- [ ] Kết luận chung, viết sau buổi họp chốt (`ket_luan.tex`)
 - [ ] Nguồn và khai báo AI (`nguon_ai.tex`)
 - [ ] Ghi phát hiện vào sổ chung
-- [ ] 2–3 câu hỏi phản biện (`cau_hoi.tex`)
 
 ## Đọc chéo và vấn đáp
 

@@ -16,11 +16,11 @@ Bản rút gọn để tra nhanh. Quy định đầy đủ ở [PHAN_CONG.md](PH
 - Chỉ dùng điểm nguyên. Dùng hết thang khi có căn cứ; đừng cho "Tốt" ở mọi dòng như file mẫu bài báo.
 - **Thiếu khác với KĐG.** Công trình đáng lẽ phải có mà không có thì chấm điểm thấp.
 - Điểm phải khớp với lý giải: điểm 5 không đi kèm hạn chế lớn.
-- Với luận văn, mỗi điểm từ 3 trở xuống kèm một gợi ý sửa cụ thể.
+- Với luận văn, mỗi điểm từ 3 trở xuống kèm một đề xuất cụ thể.
 
 ## Viết lý giải
 
-- Mỗi tiêu chí khoảng 3–8 dòng, nêu cả điểm đạt và điểm chưa đạt.
+- Mỗi tiêu chí khoảng 3–8 dòng, nêu cả ưu điểm và hạn chế.
 - Trích tối đa 1–2 câu ngắn, rồi diễn giải bằng lời của mình. Không dịch hay tóm tắt lại bài.
 - Con số nào tính lại thì ghi luôn cách tính.
 - Số trích dẫn, xếp hạng tạp chí, quy trình phản biện: ghi nguồn và ngày tra.
@@ -50,10 +50,12 @@ Ai cũng xem được repo. Không đưa lên email, số điện thoại, mật
 
 | Ngày | Quyết định | Ai chốt |
 | --- | --- | --- |
-| 26/12/2026 | Nộp PDF và mã nguồn LaTeX (`.zip`), không cần `.docx` như đề ghi | Giảng viên đồng ý, Minh báo lại |
+| 26/12/2026 | Nộp PDF và mã nguồn LaTeX, không cần `.docx` như đề ghi | Giảng viên đồng ý, Minh báo lại |
 | 26/12/2026 | Repo để công khai | Minh |
-| 26/12/2026 | Phần chữ giãn dòng 1,5, trong bảng 1,2 | Minh |
-| 26/12/2026 | CI chỉ kiểm tra PR, không tự commit. Minh cập nhật PDF chung trong `bao_cao/pdf/` | Minh |
+| 27/12/2026 | Báo cáo bài báo: bìa dọc, phần sau nằm ngang, bảng 4 cột, giãn dòng 1,5; bỏ mục tóm tắt và nhận xét chung từng phần | Minh |
+| 27/12/2026 | Báo cáo luận văn: cùng bố cục với bài báo (bìa dọc, phần sau nằm ngang, bảng 4 cột, giãn dòng 1,5); giữ mục tóm tắt, nhận xét chung từng bước; không có mục câu hỏi phản biện vì đề bài và file mẫu không yêu cầu | Minh |
+| 26/12/2026 | CI không tự commit. Minh cập nhật PDF chung trong `bao_cao/pdf/` | Minh |
+| 27/12/2026 | Mỗi PR và mỗi lần merge, CI build lại toàn bộ PDF và tạo gói `submission`, tải ở mục Artifacts | Minh |
 | 26/12/2026 | Commit và pull request không ghi AI là đồng tác giả | Minh |
 | 26/12/2026 | Mỗi phần việc một nhánh mới và một PR; Minh đọc lại rồi mới merge; không ai push thẳng lên `main` | Minh |
 | 26/12/2026 | Bài 3 đã đăng chính thức trên IEEE TIFS, không còn là bản thảo ([TRA_CUU.md](TRA_CUU.md)) | Đã đối chiếu Crossref và arXiv |

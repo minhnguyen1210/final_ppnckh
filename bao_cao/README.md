@@ -19,11 +19,11 @@ Trong mỗi thư mục:
 
 | File | Nội dung |
 | --- | --- |
-| `1_thong_tin_tom_tat.tex` | Thông tin công trình, tóm tắt |
+| `1_thong_tin.tex` | Thông tin bài báo |
 | `2_phan_I.tex` | Phần I, 15 tiêu chí |
 | `3_phan_II.tex` | Phần II, 14 tiêu chí |
 | `4_phan_III_IV.tex` | Phần III, 9 tiêu chí, và phần IV, 1 tiêu chí |
-| `5_ket_luan.tex` | Điểm mạnh, hạn chế, khuyến nghị |
+| `5_ket_luan.tex` | Kết luận chung |
 | `6_tai_lieu_ai.tex` | Tài liệu tham khảo, khai báo AI |
 
 ### Luận văn
@@ -39,8 +39,8 @@ Trong mỗi thư mục:
 | Loan | [D_Loan/buoc3.tex](luan_van/D_Loan/buoc3.tex) | 3.1–3.3, nhận xét chung Bước 3 |
 | Loan | [D_Loan/buoc4.tex](luan_van/D_Loan/buoc4.tex) | 4.1, 4.4 |
 | Loan | [D_Loan/buoc5.tex](luan_van/D_Loan/buoc5.tex) | 5.1–5.6, nhận xét chung Bước 5 |
-| Loan | [D_Loan/phan_I.tex](luan_van/D_Loan/phan_I.tex), [phan_V.tex](luan_van/D_Loan/phan_V.tex) | Tóm tắt luận văn; kết luận |
-| Mỗi người | `cau_hoi.tex`, `nguon_ai.tex` trong thư mục của mình | Câu hỏi phản biện; nguồn và khai báo AI |
+| Loan | [D_Loan/thong_tin_tom_tat.tex](luan_van/D_Loan/thong_tin_tom_tat.tex), [ket_luan.tex](luan_van/D_Loan/ket_luan.tex) | Thông tin và tóm tắt luận văn; kết luận chung |
+| Mỗi người | `nguon_ai.tex` trong thư mục của mình | Nguồn và khai báo AI |
 
 Bước 4 và Bước 7 có hai người chấm nên tách thành hai file ở hai thư mục.
 
@@ -48,10 +48,10 @@ Bước 4 và Bước 7 có hai người chấm nên tách thành hai file ở h
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| [chung](chung/) | Kiểu trình bày, tên tiêu chí, thang điểm, thông tin trang bìa |
+| [chung](chung/) | Kiểu trình bày (`nhom.sty`: phần lõi, trang bìa; `trinh_bay.sty`: bố cục chung; `bai_bao.sty`, `luan_van.sty`: phần riêng), tên tiêu chí, logo |
 | [template](template/) | Hai template mẫu có ví dụ, để xem cách viết |
 | [bang_phan_cong](bang_phan_cong/) | Bảng phân công nộp giảng viên |
-| File `BaoCao_*.tex`, `luan_van/phan_II.tex` | Khung của từng báo cáo |
+| File `BaoCao_*.tex` | Khung của từng báo cáo |
 
 ## PDF
 

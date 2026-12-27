@@ -61,10 +61,13 @@ Thư mục của từng người, dùng cho bước 5:
 
 ## Đọc kết quả kiểm tra trên PR
 
-Khoảng 2 phút sau khi mở PR, cuối trang PR hiện kết quả **Kiểm tra và build PDF**. Bấm vào đó, chọn **Summary** ở góc trái: trang này có bảng kết quả, danh sách lỗi và file **PDF** để tải về ở cuối trang.
+Mỗi lần mở PR hoặc đẩy thêm commit, GitHub tự kiểm tra và **build lại toàn bộ PDF**. Khoảng 2 phút sau, cuối trang PR hiện kết quả **Kiểm tra và build PDF**. Bấm vào đó, chọn **Summary** ở góc trái: trang này có bảng kết quả và danh sách lỗi; cuối trang, mục **Artifacts** có hai file tải về:
+
+- **PDF**: tất cả báo cáo, bảng phân công và hai bản mẫu.
+- **submission**: gói nộp bài mới nhất. Còn thiếu nội dung thì có thêm `CHUA_NOP_DUOC.txt` ghi rõ thiếu gì.
 
 - Dấu ✅: không có lỗi. Cảnh báo vẫn có thể còn, đó là việc chưa làm xong.
-- Dấu ❌: xem mục **Lỗi** và **Biên dịch**, sửa rồi đẩy lại trên cùng nhánh.
+- Dấu ❌: xem mục **Lỗi** và **Build PDF**, sửa rồi đẩy lại trên cùng nhánh.
 
 ## Dành cho Minh: cách merge
 
@@ -74,7 +77,9 @@ Khoảng 2 phút sau khi mở PR, cuối trang PR hiện kết quả **Kiểm tr
 
 GitHub không cho tự duyệt PR của mình, nên với PR của Minh thì tích ô cho phép bỏ qua duyệt rồi merge.
 
-Cập nhật PDF và bảng điểm chung: tạo nhánh mới như trên, chạy hai lệnh này, rồi commit và mở PR.
+Sau khi merge, GitHub build lại một lần nữa trên `main`, nên bản mới nhất luôn có ở tab **Actions**, lần chạy trên cùng của `main`. Nếu `bao_cao/pdf` cũ hơn nội dung thì trang đó sẽ nhắc.
+
+Cập nhật PDF, bảng điểm chung và gói nộp trên máy: tạo nhánh mới như trên, chạy hai lệnh này, rồi commit và mở PR.
 
 ```bash
 python tools/build.py --xuat

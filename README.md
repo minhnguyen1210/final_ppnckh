@@ -13,7 +13,7 @@ Mở trang của bạn trong bảng dưới. Trang đó ghi đủ việc cần l
 | A | Lê Đức Anh | 24127013 | Bài 3, OrdCon | 7.4–7.10 | [Mở trang của Đức Anh](thanh_vien/A_DucAnh/README.md) |
 | B | Nguyễn Hữu Gia Minh (nhóm trưởng) | 24127078 | Bài 2, Archana và Jeevaraj | 1.1–1.6, 2.1–2.5 | [Mở trang của Minh](thanh_vien/B_Minh/README.md) |
 | C | Nguyễn Khánh Linh | 24127197 | Bài 1, Shen và cộng sự | 4.2, 4.3, 6.1–6.5, 7.1–7.3 | [Mở trang của Linh](thanh_vien/C_Linh/README.md) |
-| D | Bùi Thị Bích Loan | 24127072 | Bài 4, FedAU | 3.1–3.3, 4.1, 4.4, 5.1–5.6; phần I và V | [Mở trang của Loan](thanh_vien/D_Loan/README.md) |
+| D | Bùi Thị Bích Loan | 24127072 | Bài 4, FedAU | 3.1–3.3, 4.1, 4.4, 5.1–5.6; tóm tắt và kết luận | [Mở trang của Loan](thanh_vien/D_Loan/README.md) |
 
 Cách viết: [docs/HUONG_DAN_LATEX.md](docs/HUONG_DAN_LATEX.md). Cách lấy bài và đẩy lên: [docs/HUONG_DAN_GIT.md](docs/HUONG_DAN_GIT.md), có cả cách sửa ngay trên web. Bản PDF chung: [bao_cao/pdf](bao_cao/pdf/).
 
@@ -61,13 +61,13 @@ final_ppnckh/
 │   ├── luan_van/           Luận văn được đánh giá
 │   ├── huong_dan/          Đề bài, slide, 2 file mẫu
 │   └── goc/                File zip gốc giảng viên gửi
-├── tools/                  Script build và kiểm tra
-├── .github/                Kiểm tra tự động cho PR
+├── tools/                  Script build, kiểm tra và đóng gói nộp bài
+├── .github/                Tự động kiểm tra, build PDF và tạo gói nộp
 └── AGENTS.md, CLAUDE.md    Quy tắc cho trợ lý AI làm việc trong repo
 ```
 
 ## Nộp bài gì
 
 - 4 báo cáo đánh giá bài báo, 1 báo cáo đánh giá luận văn, 1 bảng phân công có tỷ lệ hoàn thành.
-- Mỗi báo cáo có bản `.pdf`, kèm mã nguồn LaTeX nén `.zip`.
-- Tất cả đặt trong thư mục tên là 4 MSSV nối bằng dấu gạch ngang, rồi nén thành một file `.zip`. Minh làm bước này.
+- Mỗi báo cáo có bản `.pdf`, kèm mã nguồn LaTeX.
+- Tất cả đặt trong thư mục tên là 4 MSSV nối bằng dấu gạch ngang, rồi nén thành một file `.zip`. Minh tạo bằng `python tools/dong_goi.py`, hoặc tải bản `submission` mới nhất ở tab Actions; kết quả nằm trong `submission/` trên máy, không đẩy lên GitHub. File `.zip` chỉ được tạo khi cả 5 báo cáo và bảng phân công đã đủ nội dung.
