@@ -1,5 +1,6 @@
 %% ============================================================
-%%  nhom.sty: kiểu trình bày và cách tính điểm dùng chung
+%%  nhom.sty: phần lõi dùng chung: phông chữ, trang bìa, cách tính điểm.
+%%  Bố cục báo cáo: trinh_bay.sty. Phần riêng: bai_bao.sty, luan_van.sty
 %%  Chỉ Minh sửa file này. Biên dịch bằng XeLaTeX.
 %% ============================================================
 \NeedsTeXFormat{LaTeX2e}
@@ -46,9 +47,6 @@
 \setlist{nosep,leftmargin=1.2cm}
 
 % ---------- Màu, tên gọi tiếng Việt ----------
-\definecolor{xanhdam}{HTML}{1F3864}
-\definecolor{xanhnhat}{HTML}{D9E2F3}
-\definecolor{xamnhat}{HTML}{EDEDED}
 \definecolor{canhbao}{HTML}{C00000}
 \renewcommand\tablename{Bảng}
 \renewcommand\figurename{Hình}
@@ -71,17 +69,12 @@
   \global\topmargin=\dimexpr#5-1in\relax
   \global\hsize=\textwidth \global\columnwidth=\textwidth \global\linewidth=\textwidth
   \global\@colht=\textheight \global\@colroom=\textheight \global\vsize=\textheight}
-\newcommand\TrangNgang{\nhom@datkho{297mm}{210mm}{1.8cm}{1.8cm}{1.6cm}{2cm}{}{}}
-\newcommand\TrangDoc{\nhom@datkho{210mm}{297mm}{2.5cm}{2cm}{2cm}{2.2cm}{}{}}
 
 % ---------- Chỗ còn phải điền: hiện chữ đỏ để không sót ----------
 \newcommand\candien[1]{\textcolor{canhbao}{\bfseries[#1]}}
 
-% ---------- Nhãn dùng trong phần lý giải ----------
-\newcommand\nhom@nhan[1]{\ifvmode\else\par\fi\noindent\textbf{#1}\enspace\ignorespaces}
-\newcommand\dat{\nhom@nhan{Đạt được:}}
-\newcommand\chuadat{\nhom@nhan{Chưa đạt:}}
-\newcommand\goiy{\nhom@nhan{Gợi ý sửa:}}
+% ---------- Trích nguyên văn và gạch đầu dòng ----------
+\newcommand\trich[1]{“\emph{#1}”}% trích nguyên văn, in nghiêng
 \newcommand\y{\ifvmode\else\par\fi\noindent\hangindent=1em\hangafter=1 –\enspace\ignorespaces}
 
 % ---------- Dấu " gõ từ bàn phím tự thành ngoặc kép mở và đóng ----------
@@ -113,18 +106,17 @@
 \prop_new:N \g_nhom_lygiai_prop
 \prop_new:N \g_nhom_nhanxet_prop
 \prop_new:N \g_nhom_viecsua_prop
-\seq_new:N  \g_nhom_cauhoi_seq
 \seq_new:N  \g_nhom_nguon_seq
 \seq_new:N  \g_nhom_ai_seq
 \tl_new:N   \g_nhom_phanht_tl
 \int_new:N  \g_nhom_thieu_int
 \bool_new:N \g_nhom_datinh_bool
-\bool_new:N \g_nhom_luanvan_bool
 \tl_new:N \l_nhom_bang_tl   \tl_new:N \l_nhom_a_tl  \tl_new:N \l_nhom_b_tl
 \seq_new:N \l_nhom_doan_seq \seq_new:N \l_nhom_loc_seq
 \box_new:N \l_nhom_ten_box  \box_new:N \l_nhom_doan_box
 \bool_new:N \l_nhom_dau_bool
 \int_new:N \l_nhom_so_int
+\dim_new:N \l_nhom_caotoithieu_dim % ô tên hoặc ô đánh giá, lấy ô cao hơn
 \dim_new:N \g_nhom_rongten_dim \dim_new:N \g_nhom_ronglg_dim
 \dim_gset:Nn \g_nhom_rongten_dim {47mm}
 \dim_gset:Nn \g_nhom_ronglg_dim {143mm}
@@ -153,7 +145,6 @@
   \prop_gput:NnV \g_nhom_phan_prop {#2} \g_nhom_phanht_tl
   \tl_if_blank:nF {#1} { \prop_gput:Nnn \g_nhom_cha_prop {#2}{#1} }
 }
-\NewDocumentCommand \CheDoLuanVan {} { \bool_gset_true:N \g_nhom_luanvan_bool }
 \cs_new_protected:Npn \nhom_dem_moi:n #1 {
   \int_new:c {g_nhom_tong_#1_int} \int_new:c {g_nhom_dem_#1_int} \int_new:c {g_nhom_so_#1_int}
 }
@@ -169,7 +160,9 @@
   \tl_if_blank:VT \l_nhom_b_tl { \tl_clear:N \l_nhom_a_tl } % chỉ có dòng trống thì coi như chưa viết
   \prop_gput:NnV #1 {#2} \l_nhom_a_tl
 }
-\NewDocumentEnvironment {tieuchi} {m m +b} {
+\prop_new:N \g_nhom_ngan_prop % nhận xét ngắn in dưới điểm
+\NewDocumentEnvironment {tieuchi} {m m O{} +b} {
+  \tl_if_blank:nF {#3} { \prop_gput:Nnn \g_nhom_ngan_prop {#1}{#3} }
   \prop_if_in:NnF \g_nhom_phan_prop {#1} { \msg_error:nnn {nhom}{ma-sai}{#1} }
   \str_case:nnF {#2} {
     {}{} {1}{\prop_gput:Nnn \g_nhom_diem_prop{#1}{1}} {2}{\prop_gput:Nnn \g_nhom_diem_prop{#1}{2}}
@@ -177,11 +170,10 @@
     {5}{\prop_gput:Nnn \g_nhom_diem_prop{#1}{5}}
     {KDG}{\prop_gput:Nnn \g_nhom_diem_prop{#1}{KDG}} {KĐG}{\prop_gput:Nnn \g_nhom_diem_prop{#1}{KDG}}
   } { \msg_error:nnnn {nhom}{diem-sai}{#1}{#2} }
-  \nhom_luu:Nnn \g_nhom_lygiai_prop {#1}{#3}
+  \nhom_luu:Nnn \g_nhom_lygiai_prop {#1}{#4}
 } {}
 \NewDocumentEnvironment {nhanxet} {m +b} { \nhom_luu:Nnn \g_nhom_nhanxet_prop {#1}{#2} } {}
 \NewDocumentEnvironment {viecsua} {m +b} { \nhom_luu:Nnn \g_nhom_viecsua_prop {#1}{#2} } {}
-\NewDocumentCommand \cauhoi {+m} { \tl_if_blank:nF {#1} { \seq_gput_right:Nn \g_nhom_cauhoi_seq {#1} } }
 \NewDocumentCommand \nguon {m +m} { \tl_if_blank:nF {#2} { \seq_gput_right:Nn \g_nhom_nguon_seq {{#1}{#2}} } }
 \NewDocumentCommand \khaibaoai {+m +m +m} { \tl_if_blank:nF {#1#2#3} { \seq_gput_right:Nn \g_nhom_ai_seq {{#1}{#2}{#3}} } }
 
@@ -243,6 +235,7 @@
 % gộp các đoạn đầu cho đến khi cao bằng ô tên tiêu chí, để không hở dòng
 \cs_new_protected:Npn \nhom_gop:n #1 {
   \vbox_set:Nn \l_nhom_ten_box { \hsize\g_nhom_rongten_dim \GianDongBang \RaggedRight \parindent0pt #1 \par }
+  \dim_set:Nn \l_nhom_caotoithieu_dim { \dim_max:nn {\l_nhom_caotoithieu_dim} { \box_ht:N\l_nhom_ten_box+\box_dp:N\l_nhom_ten_box } }
   \tl_clear:N \l_nhom_a_tl
   \seq_clear:N \l_nhom_loc_seq
   \bool_set_true:N \l_nhom_dau_bool
@@ -251,7 +244,7 @@
       \tl_if_empty:NF \l_nhom_a_tl { \tl_put_right:Nn \l_nhom_a_tl {\par} }
       \tl_put_right:Nn \l_nhom_a_tl {##1}
       \vbox_set:Nn \l_nhom_doan_box { \hsize\g_nhom_ronglg_dim \GianDongBang \parindent0pt \l_nhom_a_tl \par }
-      \dim_compare:nNnF { \box_ht:N\l_nhom_doan_box+\box_dp:N\l_nhom_doan_box } < { \box_ht:N\l_nhom_ten_box+\box_dp:N\l_nhom_ten_box-2pt } {
+      \dim_compare:nNnF { \box_ht:N\l_nhom_doan_box+\box_dp:N\l_nhom_doan_box } < { \l_nhom_caotoithieu_dim-2pt } {
         \bool_set_false:N \l_nhom_dau_bool
         \seq_put_right:NV \l_nhom_loc_seq \l_nhom_a_tl
       }
@@ -259,168 +252,51 @@
   }
   \bool_if:NT \l_nhom_dau_bool { \seq_put_right:NV \l_nhom_loc_seq \l_nhom_a_tl }
   \seq_set_eq:NN \l_nhom_doan_seq \l_nhom_loc_seq
+  \dim_zero:N \l_nhom_caotoithieu_dim
 }
 
-% ----- Dựng từng dòng của bảng đánh giá -----
+% ----- Ghép dần nội dung bảng -----
 \cs_new_protected:Npn \nhom_them_tl:n #1 { \tl_put_right:Nn \l_nhom_bang_tl {#1} }
 \cs_new_protected:Npn \nhom_them_tl:x #1 { \tl_put_right:Nx \l_nhom_bang_tl {#1} }
-\cs_new_protected:Npn \nhom_dong_tc:n #1 {
-  \nhom_tach:Nn \g_nhom_lygiai_prop {#1}
-  \seq_if_empty:NT \l_nhom_doan_seq { \seq_put_right:Nn \l_nhom_doan_seq { \candien{Chưa~có~lý~giải} } }
-  \exp_args:Nx \nhom_gop:n { \prop_item:Nn \g_nhom_ten_prop {#1} }
-  \int_zero:N \l_nhom_so_int
-  \seq_map_inline:Nn \l_nhom_doan_seq {
-    \int_incr:N \l_nhom_so_int
-    \int_compare:nNnTF \l_nhom_so_int = 1 {
-      \nhom_them_tl:x { \prop_item:Nn \g_nhom_stt_prop {#1} \exp_not:n{&} \prop_item:Nn \g_nhom_ten_prop {#1} \exp_not:n{& ##1 &}
-        \prop_if_in:NnTF \g_nhom_diem_prop {#1}
-          { \nhom_muc:x{\prop_item:Nn \g_nhom_diem_prop {#1}} \exp_not:n{&\bfseries}
-            \str_if_eq:eeTF {\prop_item:Nn \g_nhom_diem_prop {#1}}{KDG} {KĐG} {\prop_item:Nn \g_nhom_diem_prop {#1}} }
-          { \exp_not:n{ \candien{Chưa~chấm} & \candien{?} } } }
-    } { \nhom_them_tl:n { && ##1 && } }
-    \nhom_them_tl:n { \tabularnewline }
-  }
-  \nhom_them_tl:n { \hline }
-}
-\cs_new_protected:Npn \nhom_dong_nhanxet:nnnn #1#2#3#4 { % mã, màu, ô mức, ô điểm
-  \nhom_tach:Nn \g_nhom_nhanxet_prop {#1}
-  \seq_if_empty:NT \l_nhom_doan_seq { \seq_put_right:Nn \l_nhom_doan_seq { \candien{Chưa~có~nhận~xét~chung} } }
-  \nhom_them_tl:x { \exp_not:n{\rowcolor{#2}\bfseries} \bool_if:NT \g_nhom_luanvan_bool {Bước~}
-    \prop_item:Nn \g_nhom_stt_prop {#1} \exp_not:n{&\bfseries} \prop_item:Nn \g_nhom_ten_prop {#1} \exp_not:n{&}
-    \seq_use:Nn \l_nhom_doan_seq {\par} \exp_not:n{&\bfseries} #3 \exp_not:n{&\bfseries} #4 \exp_not:n{\tabularnewline\nhom@kedinh} }
-}
-\cs_new_protected:Npn \nhom_dong:nn #1#2 {
-  \str_case:nn {#1} {
-    {tc} { \nhom_dong_tc:n {#2} }
-    {nhom} { \nhom_dong_nhanxet:nnnn {#2}{xamnhat}{\nhom_xl:n{#2}}{\nhom_tb:n{#2}} }
-    {phan} { \bool_if:NTF \g_nhom_luanvan_bool
-        { \nhom_dong_nhanxet:nnnn {#2}{xanhnhat}{\nhom_xl:n{#2}}{\nhom_tb:n{#2}} }
-        { \nhom_dong_cuoi: \tl_gset:Nn \g_nhom_phanht_tl {#2} \nhom_dong_nhanxet:nnnn {#2}{xanhnhat}{}{} } }
-  }
-}
-\cs_new_protected:Npn \nhom_dong_cuoi: { % dòng "Điểm trung bình phần", chỉ dùng cho bài báo
-  \tl_if_empty:NF \g_nhom_phanht_tl {
-    \nhom_them_tl:x { \exp_not:n{\rowcolor{xanhnhat}\multicolumn{3}{|r|}} {\exp_not:n{\bfseries} Điểm~trung~bình~phần~\g_nhom_phanht_tl}
-      \exp_not:n{&\bfseries} \nhom_xl:V \g_nhom_phanht_tl \exp_not:n{&\bfseries} \nhom_tb:V \g_nhom_phanht_tl \exp_not:n{\tabularnewline\hline} }
-  }
-}
-\cs_generate_variant:Nn \nhom_xl:n {V} \cs_generate_variant:Nn \nhom_tb:n {V}
-
-\newcommand\nhom@td[1]{\multicolumn{1}{|c|}{\cellcolor{xanhdam}\color{white}\bfseries #1}}
-\newcommand\nhom@tds[1]{\multicolumn{1}{c|}{\cellcolor{xanhdam}\color{white}\bfseries #1}}
-\NewDocumentCommand \BangDanhGia {m m m} { % chú thích, tiêu đề cột 2, tiêu đề cột 3
-  \nhom_tinh:
-  \int_compare:nNnT \g_nhom_thieu_int > 0 {
-    \noindent\textcolor{canhbao}{\bfseries BẢN~NHÁP:~còn~\int_use:N\g_nhom_thieu_int/\int_use:c{g_nhom_so_chung_int}~tiêu~chí~chưa~chấm.~Điểm~trung~bình~chỉ~tính~trên~các~tiêu~chí~đã~chấm.}\par
-  }
-  \begingroup
-  \GianDongBang \setlength\tabcolsep{2mm} \setlength\extrarowheight{3pt}
-  \setlength\LTleft{0pt plus 1fil} \setlength\LTright{0pt plus 1fil} \setlength\LTcapwidth{\textwidth}
-  \setlength\parskip{0pt} \setlength\parindent{0pt}
-  \tl_clear:N \l_nhom_bang_tl \tl_gclear:N \g_nhom_phanht_tl
-  \seq_map_inline:Nn \g_nhom_ct_seq { \nhom_dong:nn ##1 }
-  \bool_if:NF \g_nhom_luanvan_bool { \nhom_dong_cuoi: }
-  \begin{longtable}{|>{\Centering}p{13mm}|>{\RaggedRight}p{\g_nhom_rongten_dim}|>{\justifying\parindent0pt}p{\g_nhom_ronglg_dim}|>{\Centering}p{23mm}|>{\Centering\bfseries\arraybackslash}p{13mm}|}
-  \caption{#1}\tabularnewline \hline
-  \nhom@td{\bool_if:NTF\g_nhom_luanvan_bool{Mã}{STT}}&\nhom@tds{#2}&\nhom@tds{#3}&\nhom@tds{Đánh~giá}&\nhom@tds{Điểm}\tabularnewline\hline \endfirsthead
-  \hline \nhom@td{\bool_if:NTF\g_nhom_luanvan_bool{Mã}{STT}}&\nhom@tds{#2}&\nhom@tds{#3}&\nhom@tds{Đánh~giá}&\nhom@tds{Điểm}\tabularnewline\hline \endhead
-  \noalign{\vskip-\arrayrulewidth} \hline \endfoot \endlastfoot
-  \tl_use:N \l_nhom_bang_tl
-  \end{longtable}
-  \endgroup
-}
-
-% ----- Bảng tổng hợp -----
-\cs_new_protected:Npn \nhom_dong_th:nn #1#2 {
-  \nhom_them_tl:x { \bool_if:NTF \g_nhom_luanvan_bool {#1.~}{Phần~#1.~} \prop_item:Nn \g_nhom_ten_prop {#1}
-    \exp_not:n{&} \int_use:c{g_nhom_dem_#1_int}/\int_use:c{g_nhom_so_#1_int} \exp_not:n{&} \int_use:c{g_nhom_tong_#1_int}
-    \exp_not:n{&\bfseries} \nhom_tb:n{#1} \exp_not:n{&} \nhom_xl:n{#1} #2 \exp_not:n{\tabularnewline\hline} }
-}
-\cs_new:Npn \nhom_viecsua:n #1 { \exp_not:n{&}
-  \prop_if_in:NnTF \g_nhom_viecsua_prop {#1} { \exp_args:Nf \nhom_viecsua_ra:n { \prop_item:Nn \g_nhom_viecsua_prop {#1} } } { \exp_not:n{\candien{Chưa~có}} } }
-\cs_new:Npn \nhom_viecsua_ra:n #1 { \tl_if_blank:nTF {#1} { \exp_not:n{\candien{Chưa~có}} } { \exp_not:n{#1} } }
-\NewDocumentCommand \BangTongHop {m} {
-  \nhom_tinh: \par
-  \begingroup \GianDongBang \setlength\tabcolsep{2mm} \setlength\extrarowheight{3pt} \setlength\parskip{0pt} \setlength\parindent{0pt}
-  \setlength\LTcapwidth{\textwidth}
-  \tl_clear:N \l_nhom_bang_tl
-  \seq_map_inline:Nn \g_nhom_phan_seq { \nhom_dong_th:nn {##1}{ \bool_if:NT \g_nhom_luanvan_bool { \nhom_viecsua:n {##1} } } }
-  \nhom_them_tl:x { \exp_not:n{\rowcolor{xanhnhat}\bfseries Điểm~trung~bình~chung&\bfseries} \int_use:c{g_nhom_dem_chung_int}/\int_use:c{g_nhom_so_chung_int}
-    \exp_not:n{&\bfseries} \int_use:c{g_nhom_tong_chung_int} \exp_not:n{&\bfseries} \nhom_tb:n{chung} \exp_not:n{&\bfseries} \nhom_xl:n{chung}
-    \bool_if:NT \g_nhom_luanvan_bool { \exp_not:n{&} Quy~đổi~thang~10:~\exp_not:n{\DiemMuoi} } \exp_not:n{\tabularnewline\hline} }
-  \bool_if:NTF \g_nhom_luanvan_bool {
-    \begin{longtable}{|>{\RaggedRight}p{62mm}|>{\Centering}p{18mm}|>{\Centering}p{17mm}|>{\Centering}p{17mm}|>{\Centering}p{23mm}|>{\justifying\parindent0pt\arraybackslash}p{95mm}|}
-    \caption{#1}\tabularnewline\hline
-    \nhom@td{Bước}&\nhom@tds{Có~điểm}&\nhom@tds{Tổng}&\nhom@tds{TB}&\nhom@tds{Xếp~loại}&\nhom@tds{Việc~cần~sửa~chính}\tabularnewline\hline\endfirsthead
-    \hline\nhom@td{Bước}&\nhom@tds{Có~điểm}&\nhom@tds{Tổng}&\nhom@tds{TB}&\nhom@tds{Xếp~loại}&\nhom@tds{Việc~cần~sửa~chính}\tabularnewline\hline\endhead
-    \tl_use:N \l_nhom_bang_tl
-    \end{longtable}
-  } {
-    \begin{longtable}{|>{\RaggedRight}p{70mm}|>{\Centering}p{19mm}|>{\Centering}p{16mm}|>{\Centering}p{16mm}|>{\Centering\arraybackslash}p{23mm}|}
-    \caption{#1}\tabularnewline\hline
-    \nhom@td{Phần}&\nhom@tds{Có~điểm}&\nhom@tds{Tổng}&\nhom@tds{TB}&\nhom@tds{Xếp~loại}\tabularnewline\hline\endfirsthead
-    \tl_use:N \l_nhom_bang_tl
-    \end{longtable}
-  }
-  \endgroup
-}
-
-% ----- Dùng điểm trong câu văn: luôn khớp với bảng -----
-\NewDocumentCommand \DiemChung {} { \nhom_tinh: \nhom_tb:n {chung} }
-\NewDocumentCommand \XepLoaiChung {} { \nhom_tinh: \nhom_xl:n {chung} }
+% ----- Điểm quy đổi thang 10, dùng trong bảng kết luận -----
 \NewDocumentCommand \DiemMuoi {} { \nhom_tinh: \int_compare:nNnTF {\int_use:c{g_nhom_dem_chung_int}} = 0 {–}
   { \nhom_insoxu:x { \int_eval:n { 2*\nhom_xu:n{chung} } } } }
-\NewDocumentCommand \DiemPhan {m} { \nhom_tinh: \nhom_tb:n {#1} }
-\NewDocumentCommand \XepLoaiPhan {m} { \nhom_tinh: \nhom_xl:n {#1} }
 
-% ----- Câu hỏi phản biện, tài liệu tham khảo, khai báo AI -----
-\NewDocumentCommand \InCauHoi {} {
-  \seq_if_empty:NTF \g_nhom_cauhoi_seq { \candien{Chưa~có~câu~hỏi~phản~biện} }
-  { \begin{enumerate} \seq_map_inline:Nn \g_nhom_cauhoi_seq { \item ##1 } \end{enumerate} }
-}
+% ----- Tài liệu tham khảo -----
 \cs_new_protected:Npn \nhom_innguon:nn #1#2 { \bibitem{#1} #2 }
 \NewDocumentCommand \InTaiLieu {} {
   \seq_if_empty:NTF \g_nhom_nguon_seq { \section*{Tài~liệu~tham~khảo} \candien{Chưa~có~tài~liệu~tham~khảo} }
   { \begin{thebibliography}{99} \seq_map_inline:Nn \g_nhom_nguon_seq { \nhom_innguon:nn ##1 } \end{thebibliography} }
 }
-\cs_new_protected:Npn \nhom_dongai:nnn #1#2#3 { \nhom_them_tl:n { #1&#2&#3\tabularnewline\hline } }
-\NewDocumentCommand \InKhaiBaoAI {} {
-  \seq_if_empty:NTF \g_nhom_ai_seq { \par\noindent\candien{Chưa~khai~báo~việc~dùng~AI} }
-  { \par \begingroup \GianDongBang \setlength\parindent{0pt}\setlength\parskip{0pt}\setlength\extrarowheight{3pt}
-    \tl_clear:N \l_nhom_bang_tl \seq_map_inline:Nn \g_nhom_ai_seq { \nhom_dongai:nnn ##1 }
-    \begin{longtable}{|>{\RaggedRight}p{35mm}|>{\RaggedRight}p{58mm}|>{\RaggedRight\arraybackslash}p{55mm}|}
-    \caption{Các~công~cụ~AI~đã~dùng}\tabularnewline\hline
-    \nhom@td{Công~cụ}&\nhom@tds{Dùng~vào~việc~gì}&\nhom@tds{Đã~kiểm~chứng~thế~nào}\tabularnewline\hline\endfirsthead
-    \tl_use:N \l_nhom_bang_tl
-    \end{longtable} \endgroup }
-}
 \ExplSyntaxOff
 
-% ---------- Bảng thông tin công trình: hai cột nhãn và nội dung ----------
-\newenvironment{bangthongtin}[1]{%
-  \par\begingroup\GianDongBang\setlength\parindent{0pt}\setlength\parskip{0pt}\setlength\extrarowheight{3pt}%
-  \begin{longtable}{|>{\RaggedRight\bfseries}p{42mm}|>{\RaggedRight\arraybackslash}p{110mm}|}
-  \caption{#1}\tabularnewline\hline}{\end{longtable}\endgroup}
+% ---------- Một dòng của bảng hai cột: nhãn và nội dung ----------
 \newcommand\dongtt[2]{#1&#2\tabularnewline\hline}
 
 % ---------- Trang bìa ----------
+\graphicspath{{../chung/}}
 \newcommand\TrangBia[2]{% tên báo cáo, công trình được đánh giá
-  \begin{titlepage}\begin{singlespace}\centering
-  {\large\bfseries\TenTruong\par}
-  \vspace{2.2cm}
-  {\large Môn học: \textbf{\TenMonHoc}\par}
-  \vspace{1.6cm}
-  {\LARGE\bfseries #1\par}
-  \vspace{1cm}
-  {\large Công trình được đánh giá\par}\vspace{6pt}
-  {\Large\bfseries #2\par}
+  \begin{titlepage}\centering\setstretch{1.44}\parskip=0pt
+  \advance\oddsidemargin-2.5mm % lề trái 2,5 cm, phải 2 cm: dời để bìa cân giữa trang
+  {\Large\bfseries\MakeUppercase{\TenDaiHoc}\par
+   \MakeUppercase{\TenTruong}\par
+   \MakeUppercase{\TenKhoa}\par}
   \vfill
-  \begin{tabular}{@{}l@{\hspace{1.2cm}}l@{}}
-  \multicolumn{2}{@{}l}{\textbf{Nhóm thực hiện}}\\[4pt]
-  \DanhSachNhom
-  \\[2pt]\textbf{Giảng viên}&\TenGiangVien
-  \end{tabular}\par
-  \vspace{2cm}
-  {\NoiThoiGian\par}
-  \end{singlespace}\end{titlepage}}
+  \includegraphics[width=7.2cm]{hcmus.png}\par
+  \vfill
+  {\LARGE\bfseries #1\par}
+  \vspace{0.5cm}
+  {\large\bfseries “\MakeUppercase{#2}”\par}
+  \vspace{0.6cm}
+  {\Large\bfseries MÔN HỌC: \MakeUppercase{\TenMonHoc}\par}
+  \vfill
+  {\large\begin{tabular}{@{}l@{\hspace{1cm}}l@{}}
+  \textbf{Giảng viên hướng dẫn:}&\GiangVienMot\\
+  &\GiangVienHai\\
+  \textbf{Nhóm:}&\TenNhom\\
+  \textbf{Lớp:}&\TenLop
+  \end{tabular}\par}
+  \vfill
+  {\itshape\NoiThoiGian\par}
+  \end{titlepage}}
 \endinput

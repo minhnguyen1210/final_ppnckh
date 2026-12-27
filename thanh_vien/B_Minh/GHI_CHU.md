@@ -1,6 +1,6 @@
 # Ghi chú của Minh (gói B)
 
-Những phần không nằm trong báo cáo LaTeX. Câu hỏi phản biện cho tác giả luận văn viết ở [cau_hoi.tex](../../bao_cao/luan_van/B_Minh/cau_hoi.tex).
+Những phần không nằm trong báo cáo LaTeX.
 
 ## 1. Tóm tắt Bài 2 để ôn vấn đáp
 
@@ -36,6 +36,7 @@ Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (
 | Ngày | Công cụ | Dùng vào việc gì | Đã tự kiểm lại thế nào |
 | --- | --- | --- | --- |
 | 26/12/2026 | Claude Code | Đọc tài liệu gốc, soạn gợi ý bổ sung cho 4 gói, sắp xếp repo và viết tài liệu hướng dẫn | *(Minh điền)* |
+| 27/12/2026 | Claude Code | Dựng lại hai template LaTeX, bảng phân công, script kiểm tra và đóng gói; rà soát tài liệu | *(Minh điền)* |
 | | | | |
 
 ## 5. Nguồn đã tra ngoài repo

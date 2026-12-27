@@ -1,0 +1,190 @@
+%% ============================================================
+%%  trinh_bay.sty: bố cục dùng chung của báo cáo bài báo và luận văn
+%%  Bìa dọc, toàn bộ phần sau nằm ngang, bảng đánh giá 4 cột.
+%%  Chỉ Minh sửa file này.
+%% ============================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{trinh_bay}[2026/12/27 Bo cuc chung cua cac bao cao]
+\RequirePackage{nhom}
+\urlstyle{same}
+
+% ---------- Giãn dòng 1,5 kiểu Word (22,45 pt với chữ 13) ----------
+\renewcommand\GianDongBang{\setstretch{1.44}}
+\newcommand\TrangNgangBaoCao{%
+  \nhom@datkho{297mm}{210mm}{2cm}{2cm}{2cm}{2.2cm}{}{}%
+  \global\footskip=24pt
+  \setcounter{page}{2}% trang bìa là trang 1
+  \GianDongBang \parindent=0pt \parskip=0pt}
+
+% ---------- Đề mục: đậm, in hoa, canh giữa ----------
+\newcommand\DeMuc[1]{\par\addvspace{10pt}{\centering\bfseries\MakeUppercase{#1}\par}\nobreak\vspace{5pt}}
+\renewcommand\section{\@startsection{section}{1}{\z@}{10pt}{3pt}{\normalfont\normalsize\bfseries\MakeUppercase}}
+
+% ---------- Gạch đầu dòng và nhãn đậm trong phần lý giải ----------
+\newcommand\tb@cham{\ifvmode\else\par\fi\noindent\hangindent=11pt\hangafter=1\makebox[11pt][l]{•}\ignorespaces}
+\newcommand\nhan[1]{\tb@cham\textbf{#1:} \ignorespaces}
+\newcommand\dat{\nhan{Ưu điểm}}
+\newcommand\chuadat{\nhan{Hạn chế}}
+\newcommand\goiy{\nhan{Đề xuất}}
+\renewcommand\y{\ifvmode\else\par\fi\noindent\hangindent=22pt\hangafter=1\hspace*{11pt}\makebox[11pt][l]{–}\ignorespaces}
+
+% không ngắt dòng giữa số tài liệu và vị trí: [1, tr. 26]
+\def\@cite#1#2{[{#1\if@tempswa ,~#2\fi}]}
+
+% ---------- Bảng hai cột: thông tin, tóm tắt, kết luận ----------
+\newenvironment{tb@haicot}{%
+  \begingroup\GianDongBang\tabcolsep=5pt\LTpre=4pt\LTpost=0pt\LTleft=0pt\LTright=0pt plus 1fil
+  \begin{longtable}{|>{\RaggedRight\bfseries}p{138pt}|>{\RaggedRight\parindent0pt\arraybackslash}p{569pt}|}\hline}
+  {\end{longtable}\endgroup}
+\newcommand\muc{\tb@cham}% một ý trong bảng kết luận
+
+% \tb@bang{đề mục}{khai báo cột}{dòng tiêu đề}{nội dung}
+% Bảng nằm trọn trên một trang cùng đề mục; dài hơn một trang thì tự ngắt giữa các dòng.
+\newsavebox\tb@hop
+\newcommand\tb@bang[4]{%
+  \setbox\tb@hop=\vbox{\hsize=\textwidth\GianDongBang\tabcolsep=5pt\parindent=0pt
+    \DeMuc{#1}\begin{tabular}{#2}\hline#3#4\end{tabular}}%
+  \par
+  \ifdim\dimexpr\ht\tb@hop+\dp\tb@hop\relax<\textheight
+    \addvspace{10pt}\noindent\box\tb@hop\par
+  \else
+    \clearpage\DeMuc{#1}
+    \begingroup\GianDongBang\tabcolsep=5pt\LTpre=4pt\LTpost=0pt\LTleft=0pt\LTright=0pt plus 1fil
+    \begin{longtable}{#2}\hline#3\endhead#4\end{longtable}\endgroup
+  \fi}
+\NewDocumentEnvironment{ketluanchung}{+b}{%
+  \tb@bang{Kết luận chung}{|>{\RaggedRight\bfseries}p{138pt}|>{\justifying\parindent0pt\arraybackslash}p{569pt}|}{}%
+    {\dongtt{Kết quả đánh giá}{\bfseries\KetQuaChung}#1}}{}
+
+\ExplSyntaxOn
+\dim_gset:Nn \g_nhom_rongten_dim {109pt}
+\dim_gset:Nn \g_nhom_ronglg_dim {434pt}
+\dim_const:Nn \c_tb_rongdg_dim {107pt}
+\box_new:N \l_tb_dg_box
+\cs_generate_variant:Nn \nhom_gop:n {x}
+
+% chữ đỏ ở ô chưa viết; báo cáo luận văn ghi thêm người viết và tên file
+\cs_new_protected:Npn \tb_chuaco:n #1 { \candien{Chưa~có~nội~dung} }
+
+% ô Đánh giá: 4/5, mức, nhận xét ngắn in nghiêng
+\cs_new:Npn \tb_danhgia:n #1 {
+  \prop_if_in:NnTF \g_nhom_diem_prop {#1} {
+    \exp_not:n{\bfseries}
+    \str_if_eq:eeTF {\prop_item:Nn \g_nhom_diem_prop {#1}}{KDG} {KĐG} {\prop_item:Nn \g_nhom_diem_prop {#1}/5}
+    \exp_not:n{\par} \nhom_muc:x {\prop_item:Nn \g_nhom_diem_prop {#1}}
+  } { \exp_not:n{\candien{Chưa~đánh~giá}} }
+  \prop_if_in:NnT \g_nhom_ngan_prop {#1} { \exp_not:n{\par\normalfont\itshape} \prop_item:Nn \g_nhom_ngan_prop {#1} }
+}
+% đoạn nào chưa có nhãn thì tự thêm dấu chấm đầu dòng
+\cs_new_protected:Npn \tb_themcham: {
+  \seq_clear:N \l_nhom_loc_seq
+  \seq_map_inline:Nn \l_nhom_doan_seq {
+    \bool_lazy_any:nTF {
+      { \tl_if_head_eq_meaning_p:nN {##1} \dat } { \tl_if_head_eq_meaning_p:nN {##1} \chuadat }
+      { \tl_if_head_eq_meaning_p:nN {##1} \goiy } { \tl_if_head_eq_meaning_p:nN {##1} \nhan }
+      { \tl_if_head_eq_meaning_p:nN {##1} \y } { \tl_if_head_eq_meaning_p:nN {##1} \[ }
+      { \tl_if_head_eq_meaning_p:nN {##1} \begin }
+    } { \seq_put_right:Nn \l_nhom_loc_seq {##1} } { \seq_put_right:Nn \l_nhom_loc_seq {\tb@cham ##1} }
+  }
+  \seq_set_eq:NN \l_nhom_doan_seq \l_nhom_loc_seq
+}
+\cs_new_protected:Npn \tb_dong_tc:nnn #1#2#3 { % mã, STT, tên
+  \nhom_tach:Nn \g_nhom_lygiai_prop {#1}
+  \seq_if_empty:NTF \l_nhom_doan_seq { \seq_put_right:Nn \l_nhom_doan_seq { \tb_chuaco:n {#1} } } { \tb_themcham: }
+  \tl_set:Nx \l_tmpa_tl { \tb_danhgia:n {#1} }
+  \vbox_set:Nn \l_tb_dg_box { \hsize\c_tb_rongdg_dim \GianDongBang \Centering \parindent0pt \l_tmpa_tl \par }
+  \dim_set:Nn \l_nhom_caotoithieu_dim { \box_ht:N\l_tb_dg_box+\box_dp:N\l_tb_dg_box }
+  \nhom_gop:x { \exp_not:n {#3} }
+  \int_zero:N \l_nhom_so_int
+  \seq_map_inline:Nn \l_nhom_doan_seq {
+    \int_incr:N \l_nhom_so_int
+    \int_compare:nNnTF \l_nhom_so_int = 1
+      { \nhom_them_tl:n {#2 & #3 & ##1 &} \nhom_them_tl:x { \tb_danhgia:n {#1} } }
+      { \nhom_them_tl:n { && ##1 & } }
+    \nhom_them_tl:n { \tabularnewline }
+  }
+  \nhom_them_tl:n { \hline }
+}
+\cs_generate_variant:Nn \tb_dong_tc:nnn {nxx}
+\cs_new_protected:Npn \tb_odiem:n #1 { % ô điểm trung bình của phần, nhóm hoặc bước
+  \int_compare:nNnTF {\int_use:c{g_nhom_dem_#1_int}} = 0 { \nhom_them_tl:n {\candien{Chưa~đánh~giá}} }
+    { \nhom_them_tl:x { TB:~\nhom_tb:n {#1}/5 \exp_not:n{\par} \nhom_xl:n {#1} } }
+}
+% mỗi loại báo cáo tự định nghĩa cách in dòng trong bai_bao.sty, luan_van.sty
+\cs_new_protected:Npn \tb_dong:nn #1#2 { }
+
+\newcommand\tb@td[1]{\multicolumn{1}{|c|}{\bfseries #1}}
+\newcommand\tb@tds[1]{\multicolumn{1}{c|}{\bfseries #1}}
+\NewDocumentCommand \BangDanhGia {m m} { % tiêu đề cột 1, tiêu đề cột 3
+  \nhom_tinh:
+  \int_compare:nNnT \g_nhom_thieu_int > 0 {
+    \candien{Bản~nháp:~\int_use:N\g_nhom_thieu_int/\int_use:c{g_nhom_so_chung_int}~tiêu~chí~chưa~được~đánh~giá}\par
+  }
+  \begingroup
+  \GianDongBang \tabcolsep=5pt \LTpre=4pt \LTpost=6pt \LTleft=0pt \LTright=0pt
+  \tl_clear:N \l_nhom_bang_tl
+  \seq_map_inline:Nn \g_nhom_ct_seq { \tb_dong:nn ##1 }
+  \begin{longtable}{|>{\Centering}p{36.7pt}|>{\RaggedRight}p{\g_nhom_rongten_dim}|>{\justifying\parindent0pt}p{\g_nhom_ronglg_dim}|>{\Centering\arraybackslash}p{\c_tb_rongdg_dim}|}
+  \hline \tb@td{#1}&\tb@tds{Tiêu~chí~đánh~giá}&\tb@tds{#2}&\tb@tds{Đánh~giá}\tabularnewline\hline \endhead
+  \noalign{\vskip-\arrayrulewidth} \hline \endfoot \endlastfoot
+  \tl_use:N \l_nhom_bang_tl
+  \end{longtable}
+  \endgroup
+}
+
+% kết quả toàn bài, dùng trong bảng kết luận
+\NewDocumentCommand \KetQuaChung {} {
+  \nhom_tinh: \int_compare:nNnTF {\int_use:c{g_nhom_dem_chung_int}} = 0 { \candien{Chưa~đánh~giá} }
+    { \nhom_tb:n {chung}/5~(quy~đổi~thang~10:~\DiemMuoi);~xếp~loại:~\nhom_xl:n {chung} }
+}
+
+% số tiêu chí; có KĐG thì ghi số đã tính điểm trên tổng số, ví dụ 14/15
+\cs_new:Npn \tb_sotc:n #1 {
+  \int_compare:nNnTF {\int_use:c{g_nhom_dem_#1_int}} = {\int_use:c{g_nhom_so_#1_int}}
+    { \int_use:c{g_nhom_so_#1_int} } { \int_use:c{g_nhom_dem_#1_int}/\int_use:c{g_nhom_so_#1_int} }
+}
+
+% ----- Thang điểm; dòng KĐG chỉ in khi báo cáo có dùng -----
+\bool_new:N \l_tb_cokdg_bool
+\NewDocumentCommand \BangThangDiem {} {
+  \bool_set_false:N \l_tb_cokdg_bool
+  \prop_map_inline:Nn \g_nhom_diem_prop { \str_if_eq:nnT {##2}{KDG} { \bool_set_true:N \l_tb_cokdg_bool } }
+  \begingroup \GianDongBang \tabcolsep=5pt
+  \tl_set:Nn \l_nhom_bang_tl {
+    5&Tốt&4,50–5,00&Đáp~ứng~đầy~đủ~tiêu~chí,~dẫn~chứng~rõ~ràng,~không~có~thiếu~sót~đáng~kể\tabularnewline\hline
+    4&Khá&3,50–4,49&Đáp~ứng~phần~lớn~tiêu~chí,~còn~thiếu~sót~nhỏ\tabularnewline\hline
+    3&Trung~bình&2,50–3,49&Đáp~ứng~một~phần~tiêu~chí,~còn~thiếu~sót~quan~trọng~cần~bổ~sung\tabularnewline\hline
+    2&Yếu&1,50–2,49&Phần~lớn~chưa~đáp~ứng~tiêu~chí~hoặc~có~sai~sót~nghiêm~trọng\tabularnewline\hline
+    1&Kém&1,00–1,49&Không~đáp~ứng~tiêu~chí\tabularnewline\hline
+  }
+  \bool_if:NT \l_tb_cokdg_bool { \nhom_them_tl:n { KĐG&Không~đánh~giá&–&Không~đủ~căn~cứ~để~đánh~giá;~không~tính~vào~điểm~trung~bình\tabularnewline\hline } }
+  \begin{tabular}{|>{\Centering}p{55pt}|>{\Centering}p{105pt}|>{\Centering}p{115pt}|>{\RaggedRight\arraybackslash}p{411pt}|}
+  \hline \tb@td{Điểm}&\tb@tds{Xếp~loại}&\tb@tds{Điểm~trung~bình}&\tb@tds{Ý~nghĩa}\tabularnewline\hline
+  \tl_use:N \l_nhom_bang_tl
+  \end{tabular}\par
+  \endgroup
+}
+
+% ----- Khai báo sử dụng công cụ AI -----
+\cs_new_protected:Npn \tb_dongai:nnn #1#2#3 { \nhom_them_tl:n { #1&#2&#3\tabularnewline\hline } }
+\NewDocumentCommand \BangKhaiBaoAI {} {
+  \seq_if_empty:NTF \g_nhom_ai_seq { \candien{Chưa~khai~báo}\par }
+  { \begingroup \GianDongBang \tabcolsep=5pt \LTpre=4pt \LTpost=0pt \LTleft=0pt \LTright=0pt~plus~1fil
+    \tl_clear:N \l_nhom_bang_tl \seq_map_inline:Nn \g_nhom_ai_seq { \tb_dongai:nnn ##1 }
+    \begin{longtable}{|>{\RaggedRight}p{138pt}|>{\RaggedRight}p{275pt}|>{\RaggedRight\arraybackslash}p{283pt}|}
+    \hline \tb@td{Công~cụ}&\tb@tds{Mục~đích~sử~dụng}&\tb@tds{Cách~kiểm~chứng}\tabularnewline\hline\endhead
+    \tl_use:N \l_nhom_bang_tl
+    \end{longtable} \endgroup }
+}
+\ExplSyntaxOff
+
+% ---------- Phần cuối báo cáo: tài liệu tham khảo và khai báo AI ----------
+\newcommand\PhanCuoi[1]{% bài báo hoặc luận văn
+  {\@endparpenalty=10000 \InTaiLieu}\nopagebreak % ghi chú luôn đi cùng danh mục
+  \emph{Ghi chú:} Số trang trong các trích dẫn được tính theo tệp PDF của #1.\par
+  % còn dưới 160pt thì sang trang mới, để đề mục không tách khỏi bảng
+  \ifdim\dimexpr\pagegoal-\pagetotal\relax<160pt \clearpage\fi
+  \section*{Khai báo sử dụng công cụ AI}
+  Nhóm sử dụng công cụ AI với vai trò hỗ trợ. Mọi nhận định đều được đối chiếu với #1 gốc; nhóm tự quyết định điểm số, kết luận và chịu trách nhiệm về nội dung báo cáo.\par
+  \BangKhaiBaoAI}
+\endinput

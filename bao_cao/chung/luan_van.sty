@@ -1,0 +1,105 @@
+%% ============================================================
+%%  luan_van.sty: phần riêng của báo cáo đánh giá luận văn
+%%  Bố cục giống báo cáo bài báo, tiêu chí theo 7 bước nghiên cứu.
+%%  Chỉ Minh sửa file này.
+%% ============================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{luan_van}[2026/12/27 Bao cao danh gia luan van]
+\RequirePackage{trinh_bay}
+\ExplSyntaxOn % tên tiêu chí luận văn dài hơn bài báo nên cột 2 rộng hơn
+\dim_gset:Nn \g_nhom_rongten_dim {168pt}
+\dim_gset:Nn \g_nhom_ronglg_dim {375pt}
+\ExplSyntaxOff
+
+% ---------- Thông tin và tóm tắt: đề mục đi liền với bảng ----------
+\NewDocumentEnvironment{thongtinluanvan}{+b}{%
+  \tb@bang{Thông tin luận văn}{|>{\RaggedRight\bfseries}p{138pt}|>{\RaggedRight\parindent0pt\arraybackslash}p{569pt}|}{}{#1}}{}
+\NewDocumentEnvironment{tomtatluanvan}{+b}{%
+  \tb@bang{Tóm tắt luận văn}{|>{\RaggedRight\bfseries}p{138pt}|>{\justifying\parindent0pt\arraybackslash}p{569pt}|}{}{#1}}{}
+
+\ExplSyntaxOn
+% ---------- Ai viết phần nào: hiện trong ô chữ đỏ của bản nháp ----------
+\prop_new:N \g_lv_nguoi_prop \prop_new:N \g_lv_tep_prop
+\NewDocumentCommand \PhuTrach {m m m} { % danh sách mã, người viết, tên file
+  \clist_map_inline:nn {#1} { \prop_gput:Nnn \g_lv_nguoi_prop {##1}{#2} \prop_gput:Nnn \g_lv_tep_prop {##1}{#3} }
+}
+\cs_new_protected:Npn \lv_ghi:nn #1#2 { \candien{ #1~–~\prop_item:Nn \g_lv_nguoi_prop {#2}~viết~tại~\prop_item:Nn \g_lv_tep_prop {#2} } }
+\cs_set_protected:Npn \tb_chuaco:n #1 { \lv_ghi:nn {Chưa~có~nội~dung} {#1} }
+
+% ---------- Dòng tên bước: tên, nhận xét chung, điểm trung bình ----------
+\cs_new_protected:Npn \lv_dong_buoc:n #1 {
+  \nhom_tach:Nn \g_nhom_nhanxet_prop {#1}
+  \nhom_them_tl:x { \exp_not:n{\bfseries} #1 \exp_not:n{&\multicolumn{2}{>{\justifying\parindent0pt}p{553.4pt}|}}
+    { \exp_not:n{\textbf}{\exp_not:n{\MakeUppercase}{\prop_item:Nn \g_nhom_ten_prop {#1}}} \exp_not:n{\par}
+      \seq_if_empty:NTF \l_nhom_doan_seq { \exp_not:n{\lv_ghi:nn {Nhận~xét~chung}{#1}} } { \exp_not:n{\emph{Nhận~xét~chung:}~} \seq_use:Nn \l_nhom_doan_seq {\par} } }
+    \exp_not:n{&\bfseries} }
+  \tb_odiem:n {#1}
+  \nhom_them_tl:n { \tabularnewline\nhom@kedinh }
+}
+\cs_set_protected:Npn \tb_dong:nn #1#2 {
+  \str_case:nn {#1} {
+    {phan} { \lv_dong_buoc:n {#2} }
+    {tc}   { \tb_dong_tc:nxx {#2} {\prop_item:Nn \g_nhom_stt_prop {#2}} {\prop_item:Nn \g_nhom_ten_prop {#2}} }
+  }
+}
+
+% ---------- Tổng hợp theo bước ----------
+\cs_new_protected:Npn \lv_cansua:n #1 {
+  \tl_clear:N \l_tmpa_tl \prop_get:NnNF \g_nhom_viecsua_prop {#1} \l_tmpa_tl { \tl_clear:N \l_tmpa_tl }
+  \tl_if_blank:VTF \l_tmpa_tl { \nhom_them_tl:n { \lv_ghi:nn {Chưa~có}{#1} } } { \tl_put_right:NV \l_nhom_bang_tl \l_tmpa_tl }
+}
+\NewDocumentCommand \BangTongHopLuanVan {} {
+  \nhom_tinh:
+  \tl_clear:N \l_nhom_bang_tl
+  \seq_map_inline:Nn \g_nhom_phan_seq {
+    \nhom_them_tl:x { ##1 \exp_not:n{&} \prop_item:Nn \g_nhom_ten_prop {##1} \exp_not:n{&} \tb_sotc:n {##1} \exp_not:n{&} \nhom_tb:n {##1} \exp_not:n{&} \nhom_xl:n {##1} \exp_not:n{&} }
+    \lv_cansua:n {##1}
+    \nhom_them_tl:n { \tabularnewline\hline }
+  }
+  \nhom_them_tl:x { \exp_not:n{&\bfseries Toàn~luận~văn&\bfseries} \tb_sotc:n {chung} \exp_not:n{&\bfseries} \nhom_tb:n {chung} \exp_not:n{&\bfseries} \nhom_xl:n {chung} \exp_not:n{&\tabularnewline\hline} }
+  \tb@bang{Tổng~hợp~điểm~đánh~giá}
+    {|>{\Centering}p{36.7pt}|>{\RaggedRight}p{160pt}|>{\Centering}p{68pt}|>{\Centering}p{96pt}|>{\Centering}p{72pt}|>{\RaggedRight\arraybackslash}p{233pt}|}
+    {\tb@td{Bước}&\tb@tds{Nội~dung~đánh~giá}&\tb@tds{Số~tiêu~chí}&\tb@tds{Điểm~trung~bình}&\tb@tds{Xếp~loại}&\tb@tds{Nội~dung~cần~chỉnh~sửa}\tabularnewline\hline}
+    {\tl_use:N \l_nhom_bang_tl}
+}
+
+\NewExpandableDocumentCommand \TenMuc {m} { \prop_item:Nn \g_nhom_ten_prop {#1} }
+\ExplSyntaxOff
+
+% ---------- Tiêu chí đánh giá ----------
+\newcommand\bbuoc[2]{#1&\TenMuc{#1}&#2\tabularnewline\hline}
+\newcommand\BangTieuChi{%
+  \begingroup\tabcolsep=5pt
+  \begin{tabular}{|>{\Centering}p{36.7pt}|>{\RaggedRight}p{345pt}|>{\RaggedRight\arraybackslash}p{315pt}|}
+  \hline\tb@td{Bước}&\tb@tds{Nội dung}&\tb@tds{Trọng tâm đánh giá}\tabularnewline\hline
+  \bbuoc{1}{Phạm vi, ý nghĩa, mục tiêu và câu hỏi nghiên cứu}
+  \bbuoc{2}{Mức độ đầy đủ, tính phản biện, khoảng trống nghiên cứu}
+  \bbuoc{3}{Tính rõ ràng và khả năng kiểm định của giả thiết}
+  \bbuoc{4}{Khung phân tích, phương pháp và thiết kế so sánh}
+  \bbuoc{5}{Nguồn dữ liệu, chọn mẫu, tiền xử lý, rò rỉ dữ liệu}
+  \bbuoc{6}{Độ đo, phân tích thống kê, tính nhất quán của số liệu}
+  \bbuoc{7}{Kết luận, đóng góp, hạn chế và hình thức trình bày}
+  \end{tabular}\par\endgroup}
+
+\newcommand\NoiDungThongTin{\input{D_Loan/thong_tin_tom_tat}}
+\newcommand\NoiDungKetLuan{\input{D_Loan/ket_luan}}
+\newcommand\BaoCaoLuanVan[1]{% tên luận văn in trên bìa
+  \TrangBia{BÁO CÁO ĐÁNH GIÁ LUẬN VĂN}{#1}
+  \TrangNgangBaoCao
+  \NoiDungThongTin
+  \clearpage
+  \DeMuc{Tiêu chí đánh giá}
+  Luận văn được đánh giá theo bảy bước của quy trình nghiên cứu khoa học.\par\vspace{4pt}
+  \BangTieuChi
+  \vspace{12pt}\noindent\begin{minipage}{\textwidth}
+  \DeMuc{Thang điểm đánh giá}
+  Mỗi tiêu chí được đánh giá theo thang điểm 5. Điểm của từng bước và điểm toàn luận văn là trung bình cộng của các tiêu chí tương ứng, làm tròn đến hai chữ số thập phân.\par\vspace{4pt}
+  \BangThangDiem
+  \end{minipage}
+  \clearpage
+  \DeMuc{Bảng đánh giá chi tiết}
+  \BangDanhGia{Mã}{Đối chiếu với nội dung luận văn}
+  \BangTongHopLuanVan
+  \NoiDungKetLuan
+  \PhanCuoi{luận văn}}
+\endinput

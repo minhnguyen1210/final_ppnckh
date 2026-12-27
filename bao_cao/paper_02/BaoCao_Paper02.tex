@@ -2,44 +2,22 @@
 % ============================================================
 %  Báo cáo đánh giá Bài 2: file khung, KHÔNG cần sửa.
 %  Người viết: Minh (gói B). Nội dung nằm trong thư mục noi_dung/.
+%  Bố cục và câu chữ cố định của cả 4 báo cáo: ../chung/bai_bao.sty
 %  Biên dịch: mở file này trong VS Code rồi bấm nút Build,
 %  hoặc chạy ở thư mục gốc: python tools/build.py paper_02
 % ============================================================
 \documentclass[a4paper]{article}
 \makeatletter\def\input@path{{../chung/}}\makeatother
-\usepackage{nhom}
+\usepackage{bai_bao}
 \input{thong_tin_chung}
 \input{tieu_chi_bai_bao}
-\hypersetup{pdftitle={Báo cáo đánh giá Bài 2}}
+\hypersetup{pdftitle={Báo cáo đánh giá bài báo khoa học – Bài 2}}
 
-% Nạp điểm và nhận xét
 \input{noi_dung/2_phan_I}
 \input{noi_dung/3_phan_II}
 \input{noi_dung/4_phan_III_IV}
 \input{noi_dung/6_tai_lieu_ai}
 
 \begin{document}
-\TrangBia{BÁO CÁO PHÂN TÍCH VÀ\\ ĐÁNH GIÁ BÀI BÁO KHOA HỌC}{Deep learning models for digital image processing: a review}
-
-\input{noi_dung/1_thong_tin_tom_tat}
-
-\section{Thang điểm và cách tính}
-\input{thang_diem}
-
-\TrangNgang
-\section{Đánh giá chi tiết}
-\BangDanhGia{Đánh giá bài báo theo 39 tiêu chí}{Tiêu chí đánh giá}{Lý giải dựa vào nội dung bài báo}
-\TrangDoc
-
-\section{Tổng hợp điểm}
-\BangTongHop{Tổng hợp điểm theo bốn phần}
-
-\section{Kết luận chung}
-\input{noi_dung/5_ket_luan}
-
-\InTaiLieu
-
-\section*{Khai báo sử dụng AI}
-\input{khai_bao_ai}
-\InKhaiBaoAI
+\BaoCaoBaiBao{Deep learning models for digital image processing: a~review}
 \end{document}

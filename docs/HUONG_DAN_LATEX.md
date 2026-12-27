@@ -2,34 +2,63 @@
 
 Bạn không cần biết nhiều LaTeX. Chỉ cần điền điểm và nhận xét vào các ô có sẵn; tên tiêu chí, mức đánh giá, điểm trung bình và bảng tổng hợp đều tự sinh.
 
-## Điền một tiêu chí
+## Bài báo: điền một tiêu chí
+
+Báo cáo có bìa dọc, phần còn lại nằm ngang; bảng 4 cột: STT, tiêu chí, lý giải, đánh giá.
 
 ```latex
-\begin{tieuchi}{6.4}{3}
-\dat Các con số 27,8\% và 57,5 lần tính lại đều khớp (tr. 57, 59).
+\begin{tieuchi}{I.5.3}{3}[Nhất quán một phần]
+\dat kết luận về chéo tập dữ liệu khớp với bảng số liệu \cite[Table 3]{baibao}.
 
-\chuadat Mức giảm EER ghi 39,8\%, tính lại là 40,8\% (tr. 57, 62).
+\chuadat tóm tắt khẳng định \trich{state-of-the-art} nhưng tác giả chỉ xếp thứ 3 \cite[tr. 9]{baibao}.
 
-\goiy Sửa con số ở cả hai trang và ghi cách tính.
+\goiy báo cáo thêm độ lệch chuẩn qua nhiều lần chạy.
 \end{tieuchi}
 ```
 
 | Phần | Ý nghĩa |
 | --- | --- |
-| `{6.4}` | Mã tiêu chí, có sẵn, đừng đổi |
-| `{3}` | Điểm: `1`, `2`, `3`, `4`, `5`, hoặc `KDG` nếu không đủ căn cứ |
-| `\dat` | In ra "Đạt được:" |
-| `\chuadat` | In ra "Chưa đạt:" |
-| `\goiy` | In ra "Gợi ý sửa:". Luận văn bắt buộc có khi điểm từ 3 trở xuống |
-| `\y` | Gạch đầu dòng, đặt ở đầu đoạn |
+| `{I.5.3}` | Mã tiêu chí, có sẵn, đừng đổi. Trong PDF in là 1.5.3 |
+| `{3}` | Điểm: `1`, `2`, `3`, `4`, `5`, hoặc `KDG` nếu không đủ căn cứ. Mức tự in dưới điểm |
+| `[Nhất quán một phần]` | Nhận xét ngắn, dưới 10 từ, in nghiêng dưới mức |
+| `\dat`, `\chuadat`, `\goiy` | In ra "Ưu điểm:", "Hạn chế:", "Đề xuất:". Chữ ngay sau nhãn viết thường |
+| `\nhan{Dữ liệu}` | Nhãn tự đặt, in đậm: "Dữ liệu:" |
+| `\y` | Ý nhỏ bên trong, đặt ở đầu đoạn |
+| `\trich{...}` | Trích nguyên văn, tự có ngoặc kép và in nghiêng |
+| `\cite[tr. 9]{baibao}` | Dẫn vị trí, in ra [1, tr. 9] |
 
-Nhãn nào không dùng thì để trống, sẽ không in ra. Chỗ chưa điền hiện **chữ đỏ** trong PDF.
+Mỗi đoạn tự thành một gạch đầu dòng; cách nhau bằng một dòng trống. Dòng tiêu đề nhóm (1.5, 1.6, 2.2, 2.6, 2.8) không phải viết gì, điểm tự tính.
 
-Các ô khác:
+**Văn phong:** câu trọn vẹn, khách quan, có dẫn chứng. Viết "bài báo chưa công bố mã nguồn" thay vì "không thấy code đâu"; viết "tính lại từ Table 4 được 1,09" thay vì "số này sai".
 
-- `\begin{nhanxet}{...}`: nhận xét chung của phần, nhóm hoặc bước, 1–2 câu.
-- `\begin{viecsua}{...}`: việc cần sửa chính của bước, chỉ có ở luận văn.
-- `\candien{...}`: chỗ còn phải điền. Thay cả lệnh này bằng nội dung thật.
+**Kết luận** (`5_ket_luan.tex`): điền sáu dòng Nhận định chung, Ưu điểm, Hạn chế, Đề xuất, Giá trị tham khảo, Khuyến nghị; dòng Kết quả đánh giá tự lấy điểm. Mỗi ý bắt đầu bằng `\muc`. Chỉ nêu lại điều đã đánh giá trong bảng, không đưa nhận định mới. **Đề mục và câu chữ cố định** của cả 4 báo cáo nằm trong `bao_cao/chung/`, chỉ Minh sửa.
+
+## Luận văn: điền phần của mình
+
+Đầu mỗi file có khung ghi **người viết**, **việc phải viết trong file đó** và **ranh giới với người khác**. Tiêu chí điền giống bài báo, mã là số bước và số thứ tự, dẫn chứng dùng khóa `luanvan`:
+
+```latex
+\begin{tieuchi}{6.4}{3}[Một số liệu chưa khớp]
+\dat các con số 27,8\% và 57,5 lần tính lại đều khớp \cite[tr. 57, 59]{luanvan}.
+
+\chuadat mức giảm EER ghi 39,8\%, tính lại là 40,8\% \cite[tr. 57, 62]{luanvan}.
+
+\goiy sửa con số ở cả hai trang và ghi cách tính.
+\end{tieuchi}
+```
+
+Điểm từ 3 trở xuống bắt buộc có `\goiy`. Khi nhắc mục của luận văn, viết rõ "mục 5.2" để không nhầm với tiêu chí 5.2.
+
+Các ô chỉ có ở luận văn:
+
+| Ô | Viết gì | In ở đâu |
+| --- | --- | --- |
+| `\begin{nhanxet}{6}` | Nhận xét chung của bước, 1–2 câu | Dưới tên bước trong bảng đánh giá |
+| `\begin{viecsua}{6}` | Nội dung cần chỉnh sửa của bước, 1–2 câu | Bảng tổng hợp điểm |
+
+## Chỗ chưa điền
+
+Chỗ chưa điền hiện **chữ đỏ** trong PDF; ở luận văn còn ghi luôn ai viết và viết ở file nào. Gặp `\candien{...}` thì thay cả lệnh bằng nội dung thật. Nhãn nào không dùng thì để trống, sẽ không in ra.
 
 Xem ví dụ đầy đủ ở [Template_BaiBao.tex](../bao_cao/template/Template_BaiBao.tex) và [Template_LuanVan.tex](../bao_cao/template/Template_LuanVan.tex).
 

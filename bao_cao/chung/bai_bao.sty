@@ -1,0 +1,59 @@
+%% ============================================================
+%%  bai_bao.sty: phần riêng của 4 báo cáo đánh giá bài báo
+%%  Đề mục và câu chữ cố định nằm ở đây và trinh_bay.sty,
+%%  nên sửa một lần là cả 4 báo cáo đổi theo.
+%%  Chỉ Minh sửa file này.
+%% ============================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{bai_bao}[2026/12/27 Bao cao danh gia bai bao]
+\RequirePackage{trinh_bay}
+
+\newenvironment{thongtinbaibao}{\begin{tb@haicot}}{\end{tb@haicot}}
+
+\ExplSyntaxOn
+\cs_new_protected:Npn \bb_dong_nhom:nn #1#2 { % mã, kiểu chữ của tên
+  \nhom_them_tl:x { \exp_not:n{\bfseries} \prop_item:Nn \g_nhom_stt_prop {#1}
+    \exp_not:n{&\multicolumn{2}{l|}}{\exp_not:n{\bfseries #2}{\prop_item:Nn \g_nhom_ten_prop {#1}}} \exp_not:n{&\bfseries} }
+  \tb_odiem:n {#1}
+  \nhom_them_tl:n { \tabularnewline\nhom@kedinh }
+}
+\cs_set_protected:Npn \tb_dong:nn #1#2 {
+  \str_case:nn {#1} {
+    {phan} { \str_if_eq:nnF {#2}{IV} { \bb_dong_nhom:nn {#2}{\MakeUppercase} } }
+    {nhom} { \bb_dong_nhom:nn {#2}{} }
+    {tc}   { \str_if_eq:nnTF {#2}{IV.1}
+      { \tb_dong_tc:nnn {#2} {\bfseries IV} {\bfseries ĐĂNG~BÁO} }
+      { \tb_dong_tc:nxx {#2} {\prop_item:Nn \g_nhom_stt_prop {#2}} {\prop_item:Nn \g_nhom_ten_prop {#2}} } }
+  }
+}
+\NewDocumentCommand \BangTongHopBaiBao {} {
+  \nhom_tinh:
+  \tl_clear:N \l_nhom_bang_tl
+  \seq_map_inline:Nn \g_nhom_phan_seq {
+    \nhom_them_tl:x { ##1 \exp_not:n{&} \prop_item:Nn \g_nhom_ten_prop {##1} \exp_not:n{&} \tb_sotc:n {##1} \exp_not:n{&} \nhom_tb:n {##1} \exp_not:n{&} \nhom_xl:n {##1} \exp_not:n{\tabularnewline\hline} }
+  }
+  \nhom_them_tl:x { \exp_not:n{&\bfseries Toàn~bài&\bfseries} \tb_sotc:n {chung} \exp_not:n{&\bfseries} \nhom_tb:n {chung} \exp_not:n{&\bfseries} \nhom_xl:n {chung} \exp_not:n{\tabularnewline\hline} }
+  \tb@bang{Tổng~hợp~điểm~đánh~giá}
+    {|>{\Centering}p{49pt}|>{\RaggedRight}p{267pt}|>{\Centering}p{115pt}|>{\Centering}p{115pt}|>{\Centering\arraybackslash}p{130pt}|}
+    {\tb@td{Phần}&\tb@tds{Nội~dung~đánh~giá}&\tb@tds{Số~tiêu~chí}&\tb@tds{Điểm~trung~bình}&\tb@tds{Xếp~loại}\tabularnewline\hline}
+    {\tl_use:N \l_nhom_bang_tl}
+}
+\ExplSyntaxOff
+
+\newcommand\NoiDungThongTin{\input{noi_dung/1_thong_tin}}
+\newcommand\NoiDungKetLuan{\input{noi_dung/5_ket_luan}}
+\newcommand\BaoCaoBaiBao[1]{% tên bài báo in trên bìa
+  \TrangBia{BÁO CÁO ĐÁNH GIÁ BÀI BÁO KHOA HỌC}{#1}
+  \TrangNgangBaoCao
+  \DeMuc{Thông tin bài báo}
+  \NoiDungThongTin
+  \DeMuc{Thang điểm đánh giá}
+  Mỗi tiêu chí được đánh giá theo thang điểm 5. Điểm của từng phần và điểm toàn bài là trung bình cộng của các tiêu chí tương ứng, làm tròn đến hai chữ số thập phân.\par\vspace{4pt}
+  \BangThangDiem
+  \clearpage
+  \DeMuc{Bảng đánh giá chi tiết}
+  \BangDanhGia{STT}{Lý giải dựa vào nội dung của bài báo}
+  \BangTongHopBaiBao
+  \NoiDungKetLuan
+  \PhanCuoi{bài báo}}
+\endinput

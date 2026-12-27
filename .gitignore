@@ -22,7 +22,7 @@ _minted*/
 /bao_cao/*/build/
 
 # --- Gói nộp bài: tạo ra trên máy, không đẩy lên ---
-/nop_bai/
+/submission/
 *.zip
 !/tai_lieu/goc/ppnckh_2026.zip
 

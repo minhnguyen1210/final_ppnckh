@@ -8,7 +8,7 @@ Bạn chỉ sửa các file này; không ai khác sửa chúng nên không lo xu
 
 | File | Nội dung |
 | --- | --- |
-| [Bài 1: 1_thong_tin_tom_tat.tex](../../bao_cao/paper_01/noi_dung/1_thong_tin_tom_tat.tex) | Thông tin công trình, tóm tắt |
+| [Bài 1: 1_thong_tin.tex](../../bao_cao/paper_01/noi_dung/1_thong_tin.tex) | Thông tin bài báo |
 | [Bài 1: 2_phan_I.tex](../../bao_cao/paper_01/noi_dung/2_phan_I.tex) | Phần I, 15 tiêu chí |
 | [Bài 1: 3_phan_II.tex](../../bao_cao/paper_01/noi_dung/3_phan_II.tex) | Phần II, 14 tiêu chí |
 | [Bài 1: 4_phan_III_IV.tex](../../bao_cao/paper_01/noi_dung/4_phan_III_IV.tex) | Phần III và IV, 10 tiêu chí |
@@ -17,7 +17,6 @@ Bạn chỉ sửa các file này; không ai khác sửa chúng nên không lo xu
 | [Luận văn: buoc4.tex](../../bao_cao/luan_van/C_Linh/buoc4.tex) | 4.2, 4.3, nhận xét chung Bước 4 |
 | [Luận văn: buoc6.tex](../../bao_cao/luan_van/C_Linh/buoc6.tex) | 6.1–6.5, nhận xét chung Bước 6 |
 | [Luận văn: buoc7.tex](../../bao_cao/luan_van/C_Linh/buoc7.tex) | 7.1–7.3 |
-| [Luận văn: cau_hoi.tex](../../bao_cao/luan_van/C_Linh/cau_hoi.tex) | 2–3 câu hỏi phản biện |
 | [Luận văn: nguon_ai.tex](../../bao_cao/luan_van/C_Linh/nguon_ai.tex) | Nguồn tham khảo, khai báo AI |
 | [GHI_CHU.md](GHI_CHU.md) | Tóm tắt ôn vấn đáp, câu hỏi vấn đáp, đọc chéo, nhật ký dùng AI |
 
@@ -32,7 +31,7 @@ Tài liệu: [paper_01.pdf](../../tai_lieu/bai_bao/paper_01.pdf) (28 trang). She
 1. Đọc giới thiệu nhanh ở [Mục 3](../../docs/PHAN_CONG.md#3-giới-thiệu-nhanh-5-công-trình), rồi đọc hết bài gốc.
 2. Chấm đủ 39 tiêu chí theo [Mục 4.1](../../docs/PHAN_CONG.md#41-tiêu-chí-đánh-giá-bài-báo-39-tiêu-chí), dùng [thang điểm và cách tính ở Mục 4.2](../../docs/PHAN_CONG.md#42-thang-điểm-và-cách-tính-điểm-trung-bình-dùng-chung-cho-cả-5-báo-cáo).
 3. Bài này là bài tổng quan nên một số tiêu chí hiểu theo nghĩa tương đương: xem khung ở cuối [Mục 4.1](../../docs/PHAN_CONG.md#41-tiêu-chí-đánh-giá-bài-báo-39-tiêu-chí).
-4. Viết các phần còn lại của báo cáo: thông tin công trình, tóm tắt, bảng tổng hợp, kết luận và khuyến nghị, tài liệu tham khảo, khai báo AI ([cấu trúc Template 1](../../docs/PHAN_CONG.md#81-template-1-báo-cáo-bài-báo-baocao_paper01--baocao_paper04)).
+4. Viết các phần còn lại của báo cáo: thông tin bài báo, kết luận và khuyến nghị, tài liệu tham khảo, khai báo AI ([cấu trúc Template 1](../../docs/PHAN_CONG.md#81-template-1-báo-cáo-bài-báo-baocao_paper01--baocao_paper04)).
 5. Chạy `python tools/kiem_tra.py paper_01` hoặc mở PR để kiểm tra. Điểm trung bình tự tính, không cần gửi riêng.
 
 ## Việc 2: phần luận văn
@@ -48,18 +47,17 @@ Tài liệu: [bao_cao_luan_van.pdf](../../tai_lieu/luan_van/bao_cao_luan_van.pdf
 | 6.3 | Mô tả, so sánh kết quả qua bảng và hình | 4.1 (tr. 50–55) |
 | 6.4 | Số liệu nhất quán, tính lại được | Chương 4 (tr. 50–60), 5.1 (tr. 61–63) |
 | 6.5 | Chi phí tính toán, khả năng triển khai | 4.3 (tr. 59–60), Bảng 4.5 (tr. 53) |
-| 7.1 | Kết luận về giả thuyết và mục tiêu | 4.4 (tr. 60), 5.1 (tr. 61–63) |
+| 7.1 | Kết luận về giả thiết và mục tiêu | 4.4 (tr. 60), 5.1 (tr. 61–63) |
 | 7.2 | Lý giải, so sánh với nghiên cứu trước | Chương 4 (thảo luận) (tr. 55–60) |
 | 7.3 | Phân biệt kết quả với kết luận | 4.4 (tr. 60), 5.1 (tr. 61–63) |
 
 Ngoài bảng điểm, bạn viết thêm:
 
-- Nhận xét chung và việc cần sửa chính của **Bước 4** (hỏi thêm ý Loan về 4.1, 4.4) và **Bước 6**.
-- 2–3 câu hỏi phản biện cho tác giả, trong `cau_hoi.tex`.
+- Nhận xét chung và nội dung cần chỉnh sửa của **Bước 4** (hỏi thêm ý Loan về 4.1, 4.4) và **Bước 6**.
 
 Phối hợp với người khác ([ranh giới đầy đủ ở Mục 6.1](../../docs/PHAN_CONG.md#61-ranh-giới-tránh-làm-trùng-hoặc-bỏ-sót)):
 
-- 7.1 cần giả thiết H1–H3 của Loan, ghi ở [GHI_CHU.md của Loan](../D_Loan/GHI_CHU.md). Trong lúc chờ có thể dùng bản nháp ở [gợi ý gói D](../../docs/PHAN_CONG.md#d-loan--bài-4-fedau--luận-văn-bước-3-41-44-bước-5--phần-i-và-v-của-báo-cáo-luận-văn).
+- 7.1 cần giả thiết H1–H3 của Loan, ghi ở [GHI_CHU.md của Loan](../D_Loan/GHI_CHU.md). Trong lúc chờ có thể dùng bản nháp ở [gợi ý gói D](../../docs/PHAN_CONG.md#d-loan--bài-4-fedau--luận-văn-bước-3-41-44-bước-5--phần-tóm-tắt-và-kết-luận-của-báo-cáo-luận-văn).
 - 4.2 chấm phần mô tả kiến trúc. Khả năng làm lại thí nghiệm là phần của Loan (5.2).
 - **Đọc chéo:** Bài 4 của Loan. **Người đọc chéo bài của bạn:** Minh.
 
@@ -89,7 +87,7 @@ Phối hợp với người khác ([ranh giới đầy đủ ở Mục 6.1](../.
 
 - [ ] Đủ 39 dòng có điểm (hoặc KĐG kèm lý do); điểm khớp với lý giải
 - [ ] Mỗi nhận xét có trang, mục, bảng hoặc công thức; đã mở bản gốc kiểm lại
-- [ ] Trong PDF không còn chữ đỏ ở phần của mình (tên trường, giảng viên ở bìa do Minh điền)
+- [ ] Trong PDF không còn chữ đỏ ở phần của mình
 - [ ] Hạn chế tác giả đã tự nêu được ghi rõ là tác giả đã nêu
 - [ ] Có khai báo AI, nguồn và ngày tra; không còn `\candien`
 - [ ] Đã đọc [LUU_Y.md](../../docs/LUU_Y.md)

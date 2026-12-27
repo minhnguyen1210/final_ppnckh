@@ -1,11 +1,14 @@
-# CI chỉ kiểm tra pull request và biên dịch thử PDF.
-# Không commit, không ghi gì vào repo.
+# Mỗi pull request và mỗi lần merge vào main: kiểm tra nội dung, build lại toàn bộ PDF
+# và tạo gói nộp bài mới nhất. Kết quả tải ở trang Summary của lần chạy.
+# CI chỉ đọc repo: không commit, không ghi gì vào nhánh nào.
 name: Kiểm tra báo cáo
 
 on:
   pull_request:
     branches: [main]
     types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       nop_bai:
@@ -22,7 +25,7 @@ concurrency:
 
 jobs:
   kiem-tra:
-    name: Kiểm tra và build PDF
+    name: Kiểm tra và build PDF # ruleset của main đòi đúng tên này, đừng đổi
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     defaults:
@@ -51,22 +54,66 @@ jobs:
         run: |
           echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends latexmk texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-liberation
-          # Không tải được Times New Roman thì template tự dùng Liberation Serif (cùng độ rộng chữ)
+          sudo apt-get install -y -qq --no-install-recommends latexmk texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-liberation fontconfig
+          # Máy chủ phông có lúc từ chối kết nối mà lệnh cài vẫn báo xong, nên thử lại tối đa 3 lần.
+          # Vẫn không có Times New Roman thì template dùng Liberation Serif (cùng độ rộng chữ) và có cảnh báo.
           sudo apt-get install -y -qq ttf-mscorefonts-installer || true
+          for lan in 1 2 3; do
+            if fc-list | grep -qi "Times New Roman"; then break; fi
+            echo "Chưa có Times New Roman, tải lại lần $lan"
+            sudo timeout 60 /usr/lib/update-notifier/package-data-downloader || true
+            sudo fc-cache -f
+          done
 
-      - name: Biên dịch
+      - name: Build toàn bộ PDF
+        id: build
         if: ${{ !cancelled() }}
         run: |
-          { echo; echo "### Biên dịch"; echo; echo '```text'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo; echo "### Build PDF"; echo; echo '```text'; } >> "$GITHUB_STEP_SUMMARY"
           ma=0; python3 tools/build.py | tee -a "$GITHUB_STEP_SUMMARY" || ma=$?
           echo '```' >> "$GITHUB_STEP_SUMMARY"
+          if fc-list | grep -qi "Times New Roman"; then
+            echo "Phông chữ: Times New Roman." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::Không tải được Times New Roman nên PDF dùng phông thay thế. Đừng nộp bản này; bấm Re-run để build lại."
+            echo "⚠️ **Phông chữ: Liberation Serif**, vì không tải được Times New Roman. Đừng nộp bản này; bấm **Re-run** để build lại." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          mkdir -p ket_qua && cp bao_cao/*/build/*.pdf ket_qua/ || true
           exit $ma
 
-      - name: Đính kèm PDF để xem thử
+      - name: Tạo gói nộp bài (submission)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          { echo; echo "### Gói nộp bài"; echo; echo '```text'; } >> "$GITHUB_STEP_SUMMARY"
+          # Mã thoát 2: gói đã tạo nhưng nội dung còn thiếu, chưa phải là lỗi khi nhóm đang viết
+          ma=0; python3 tools/dong_goi.py | tee -a "$GITHUB_STEP_SUMMARY" || ma=$?
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          [ "$ma" -eq 0 ] || [ "$ma" -eq 2 ]
+
+      - name: Nhắc cập nhật bao_cao/pdf
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+        run: |
+          moc=$(git log -1 --format=%H -- bao_cao/pdf)
+          moi=$(git diff --name-only "$moc" HEAD -- bao_cao ':!bao_cao/pdf' ':!bao_cao/template' ':!*.md')
+          if [ -n "$moi" ]; then
+            echo "::warning::bao_cao/pdf trên main cũ hơn nội dung báo cáo. Minh chạy: python tools/build.py --xuat, rồi mở PR."
+            { echo; echo "⚠️ **\`bao_cao/pdf\` trên main cũ hơn nội dung báo cáo.** Bản mới nhất nằm trong mục Artifacts của trang này. Minh chạy \`python tools/build.py --xuat\` rồi mở PR để cập nhật."; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Đính kèm PDF
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v7
         with:
           name: PDF
-          path: bao_cao/*/build/*.pdf
+          path: ket_qua/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Đính kèm gói nộp bài
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: submission
+          path: submission/
+          if-no-files-found: error
           retention-days: 14

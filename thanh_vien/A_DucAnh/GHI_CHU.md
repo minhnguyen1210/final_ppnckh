@@ -1,6 +1,6 @@
 # Ghi chú của Đức Anh (gói A)
 
-Những phần không nằm trong báo cáo LaTeX. Câu hỏi phản biện cho tác giả luận văn viết ở [cau_hoi.tex](../../bao_cao/luan_van/A_DucAnh/cau_hoi.tex).
+Những phần không nằm trong báo cáo LaTeX.
 
 ## 1. Tóm tắt Bài 3 để ôn vấn đáp
 
