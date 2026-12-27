@@ -59,6 +59,8 @@
 
 \chuadat hai thuật toán nhận tập cần quên trong phần đầu vào trước giai đoạn huấn luyện mô-đun phụ. Cấu hình đầy đủ được dẫn sang Phụ lục A. Bản chính vì vậy mô tả được thiết lập nhưng chưa đủ để lặp lại toàn bộ \cite[tr. 5--6]{baibao}.
 
+\nhan{Nguồn tra cấu hình} Phụ lục A và Bảng 3 của bản arXiv v2 nêu thêm cách chia dữ liệu và các tham số thực nghiệm theo mô hình \cite[Phụ lục A, tr. 10]{fedau-arxiv}.
+
 \goiy công bố cấu hình, cách chia dữ liệu và một kịch bản đánh giá yêu cầu chỉ xuất hiện sau khi huấn luyện.
 \end{tieuchi}
 
@@ -94,7 +96,7 @@
 % --------------------------------------------------------------------------
 % I.5.3 (trong PDF: 1.5.3)  Kết quả thực nghiệm có tính nhất quán với kết luận không?
 % Tự tính lại các con số tác giả nêu ở tóm tắt và kết luận, đối chiếu với bảng.
-\begin{tieuchi}{I.5.3}{3}[Xu hướng đúng, mốc chưa rõ]
+\begin{tieuchi}{I.5.3}{3}[Diễn giải chưa khớp Hình 3]
 \dat tốc độ xử lý sau yêu cầu phù hợp với xu hướng tác giả nêu. Khi quên mẫu CIFAR10, độ chính xác tập còn lại của FedAU là 86,24\%, gần đối chứng huấn luyện lại 87,36\% \cite[Bảng 1--2, tr. 6--7]{baibao}.
 
 \[
@@ -106,7 +108,9 @@
 }
 \]
 
-\chuadat mức giảm lần lượt là $87{,}77-86{,}24=1{,}53$ điểm phần trăm so với FedAvg và $87{,}36-86{,}24=1{,}12$ điểm so với huấn luyện lại. Nhận định giảm dưới 1,5\% cần chỉ rõ mốc. Ở Hình 3 bên trái, khoảng cách so với huấn luyện lại tăng khi số client yêu cầu tăng từ 1 lên 10 \cite[tr. 6--7]{baibao}.
+\chuadat mức giảm lần lượt là $87{,}77-86{,}24=1{,}53$ điểm phần trăm so với FedAvg và $87{,}36-86{,}24=1{,}12$ điểm so với huấn luyện lại. Nhận định giảm dưới 1,5\% cần chỉ rõ mốc \cite[tr. 6--7]{baibao}.
+
+\nhan{Xu hướng trong Hình 3} Khi số client yêu cầu tăng, mục 4.3 nhận định độ chính xác của FedAU trên cả hai tập \trich{approaches that of the retraining method}. Biểu đồ bên trái cho thấy khoảng cách độ chính xác trên tập còn lại rộng ra khi số client tăng từ 1 lên 10. Kết luận về tập còn lại vì vậy chưa khớp với hình \cite[Hình 3, tr. 7]{baibao}.
 
 \[
 \parbox{.97\hsize}{%
@@ -124,7 +128,7 @@
 %   hơn hoặc tệ hơn không? Nếu có thì dùng hình minh họa hoặc bảng hiển thị hiệu suất hệ
 %   thống
 % Có ablation, phân tích độ nhạy siêu tham số không; dẫn bảng hoặc hình cụ thể.
-\begin{tieuchi}{I.5.4}{3}[Có khảo sát, thiếu hệ số chính]
+\begin{tieuchi}{I.5.4}{3}[Bài chính chưa có đồ thị hệ số]
 \dat Hình 3 thay đổi số client yêu cầu, còn Hình 4 thay đổi mức không đồng nhất của dữ liệu. Hai thí nghiệm cho thấy mỗi yếu tố ảnh hưởng thế nào đến độ chính xác trên tập cần quên và tập còn lại \cite[tr. 7]{baibao}.
 
 \[
@@ -136,6 +140,8 @@
 \]
 
 \chuadat tác giả nêu sẽ khảo sát hệ số $\alpha$ và $\beta$, nhưng dẫn kết quả sang Phụ lục C. Bản được giao chưa cho phép kiểm tra miền giá trị ổn định của hai hệ số \cite[mục 4.3, tr. 7]{baibao}.
+
+\nhan{Nguồn tra hệ số} Hình 5 trong Phụ lục C của bản arXiv v2 khảo sát ảnh hưởng của $\alpha$ và $\beta$ đến độ chính xác trên tập cần quên và tập còn lại ở CIFAR10 \cite[Hình 5, tr. 13]{fedau-arxiv}.
 
 \goiy đưa ít nhất một đồ thị quét hệ số vào phần chính, kèm độ phân tán qua các lần chạy.
 \end{tieuchi}
@@ -191,7 +197,7 @@
 % Nơi đăng của các tài liệu chính, độ cập nhật; có dựa nhiều vào preprint hay tự trích dẫn
 % không.
 \begin{tieuchi}{I.6.3}{4}[Nguồn chính có nơi công bố]
-\dat các đối chứng và nền tảng có nguồn từ AISTATS, AAAI, INFOCOM, ICML, IEEE/ACM Transactions on Networking và IEEE TIFS. Những nguồn này phù hợp để giải thích thiết lập FedAvg, huấn luyện lại và các hướng quên hiện có \cite[tr. 8--9]{baibao}.
+\dat các đối chứng và nền tảng có nguồn từ AISTATS, AAAI, INFOCOM, ICML và IEEE Transactions on Information Forensics and Security. Riêng FedEraser của Liu và cộng sự được công bố tại hội thảo IEEE/ACM IWQoS 2021. Những nguồn này phù hợp để giải thích thiết lập FedAvg, huấn luyện lại và các hướng quên hiện có \cite[tr. 8--9]{baibao}.
 
 \chuadat một số nguồn khảo sát hoặc kiểm chứng vẫn được ghi dưới dạng preprint. Hai dòng Liu 2022a và 2022b trùng thông tin công bố, làm tăng số mục tham khảo mà không bổ sung bằng chứng \cite[tr. 8--9]{baibao}.
 \end{tieuchi}

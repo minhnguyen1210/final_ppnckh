@@ -59,12 +59,16 @@ Phát biểu từng giả thiết cùng yếu tố thay đổi, biến kết qu�
 % biến phụ thuộc (DV)
 % Đọc trong luận văn: Suy ra từ 1.2 (tr. 14–15), 2.5 (tr. 26)
 % Căn cứ: Bài 2 – Bước 3 (slide tr. 48–59)
-\begin{tieuchi}{3.2}{3}[Suy ra được loại và biến]
-\dat từ mục tiêu và khoảng trống có thể đề xuất ba giả thiết giải thích về ảnh hưởng của lựa chọn mô hình hoặc điều kiện danh tính lên kết quả \cite[tr. 14--15, 26]{luanvan}.
+\begin{tieuchi}{3.2}{2}[Thiếu giả thiết và ánh xạ biến]
+\dat từ mục tiêu và khoảng trống nghiên cứu, nhóm đánh giá suy ra ba giả thiết giải thích dưới dạng so sánh có hướng \cite[tr. 14--15, 26]{luanvan}.
 
-\nhan{Biến theo giả thiết} H1 thay đổi nhóm mô hình và đo hiệu năng theo từng nhiệm vụ. H2 thay đổi danh tính khai báo từ khớp sang khác trên cùng tín hiệu và đo sai số tái tạo. H3 đối chiếu nhóm học độ đo với nhóm mô hình sinh theo từng nhiệm vụ, ưu tiên Accuracy cho nhận dạng, ROC-AUC và EER cho xác thực \cite[tr. 42--51, 57--58]{luanvan}.
+\nhan{H1} Trên cùng bộ dữ liệu và cách chia tập, các mô hình học sâu được kỳ vọng đạt Accuracy và F1 nhận dạng cao hơn, ROC-AUC xác thực cao hơn và EER thấp hơn các mô hình học máy truyền thống. Biến độc lập là nhóm mô hình, biến phụ thuộc là các độ đo theo từng nhiệm vụ.
 
-\chuadat luận văn chưa phát biểu loại giả thiết, gắn từng yếu tố với biến kết quả chính hay quy định chiều kỳ vọng. Trên PPG-DaLiA, SNN-T cao hơn Diffusion về Accuracy, còn Diffusion cao hơn về F1, nên kết luận H3 phụ thuộc độ đo được chọn \cite[tr. 14--15, 26, Bảng 4.1]{luanvan}.
+\nhan{H2} Với cùng đoạn PPG và cùng mô hình tái tạo, sai số kỳ vọng ở điều kiện danh tính khai báo khớp thấp hơn ở điều kiện danh tính khai báo khác. Biến độc lập là điều kiện danh tính khớp hay khác, biến phụ thuộc là sai số tái tạo \cite[tr. 57--58]{luanvan}.
+
+\nhan{H3} Trong các cấu hình được thử, mô hình học độ đo được kỳ vọng có Accuracy nhận dạng cao hơn mô hình sinh dựa trên tái tạo. Ở nhiệm vụ xác thực, mô hình sinh được kỳ vọng có ROC-AUC cao hơn và EER thấp hơn mô hình học độ đo. Biến độc lập là nhóm mô hình, biến phụ thuộc là từng độ đo theo nhiệm vụ.
+
+\chuadat luận văn có mục tiêu và độ đo, nhưng chưa phát biểu, phân loại hay ánh xạ biến cho từng giả thiết. Việc chọn độ đo chính cũng ảnh hưởng đến đánh giá H3. Trên PPG-DaLiA, SNN-T cao hơn Diffusion về Accuracy, còn Diffusion cao hơn về F1 \cite[tr. 14--15, 26, Bảng 4.1 tr. 51]{luanvan}.
 
 \goiy ghi rõ biến độc lập và phụ thuộc của từng giả thiết, quy định độ đo chính trước thực nghiệm và giữ chung bộ dữ liệu cùng cách chia tập khi so sánh.
 

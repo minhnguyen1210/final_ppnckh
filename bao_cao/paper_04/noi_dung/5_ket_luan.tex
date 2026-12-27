@@ -6,7 +6,7 @@
 % Mỗi ý bắt đầu bằng \muc, viết câu trọn vẹn, có dẫn chứng \cite[tr. ...]{baibao}.
 % Chỉ nêu lại những điều đã đánh giá trong bảng, không đưa nhận định mới.
 % Khuyến nghị, chọn một: Chấp nhận / Sửa nhỏ / Sửa lớn / Từ chối. Bảng điểm chung đọc giá trị này.
-\newcommand\KhuyenNghi{Sửa lớn}
+\newcommand\KhuyenNghi{Sửa nhỏ}
 
 \begin{ketluanchung}
 \dongtt{Nhận định chung}{FedAU chuẩn bị mô-đun phụ trong giai đoạn học để giảm thời gian xử lý yêu cầu quên. Bằng chứng hiện có đến từ các bài toán phân loại ảnh được mô phỏng \cite[tr. 3--7]{baibao}.}
@@ -19,8 +19,8 @@
   \muc Độ chính xác phản ánh đầu ra. Chưa đủ bằng chứng về ảnh hưởng còn lại trong mô hình và chi phí đầu cuối \cite[tr. 3, 5--7]{baibao}.
   \muc Bảng chính thiếu kết quả CIFAR100, còn mức giảm độ chính xác cần ghi mốc so sánh \cite[tr. 6--7]{baibao}.}
 \dongtt{Đề xuất}{%
-  \muc Đo chi phí đầu cuối khi yêu cầu xuất hiện sau huấn luyện.
-  \muc Bổ sung kết quả CIFAR100, quy tắc chọn hệ số và độ đo hiệu quả quên bổ sung.}
+  \muc Ghi rõ mốc so sánh độ chính xác, phạm vi đo thời gian và diễn giải từng đồ thị trong Hình 3.
+  \muc Dẫn cụ thể các phụ lục về cấu hình, hệ số và độ đo bổ sung. Khi đánh giá khả năng triển khai, cần đo thêm chi phí đầu cuối và thử yêu cầu đến bất ngờ.}
 \dongtt{Giá trị tham khảo}{Đối chứng cho nghiên cứu quên nhiều cấp trong học liên kết \cite[tr. 2--7]{baibao}.}
-\dongtt{Khuyến nghị}{\textbf{\KhuyenNghi.} Cần đánh giá yêu cầu bất ngờ, chi phí đầu cuối và ảnh hưởng còn lại trong mô hình.}
+\dongtt{Khuyến nghị}{\textbf{\KhuyenNghi.} Bằng chứng hiện có cho thấy lợi thế về thời gian của bước quên trên CIFAR10. Bản chính cần làm rõ phạm vi kết luận, mốc so sánh và vị trí tra cấu hình \cite[tr. 6--7]{baibao}\cite[Phụ lục A và C]{fedau-arxiv}.}
 \end{ketluanchung}
