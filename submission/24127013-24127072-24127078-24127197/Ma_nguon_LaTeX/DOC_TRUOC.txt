@@ -1,0 +1,13 @@
+﻿MÃ NGUỒN LATEX CỦA 5 BÁO CÁO VÀ BẢNG PHÂN CÔNG
+
+chung/            Kiểu trình bày, danh sách tiêu chí, thông tin trang bìa, logo
+paper_01/ đến paper_04/  Báo cáo đánh giá 4 bài báo (BaoCao_Paper01.tex đến BaoCao_Paper04.tex)
+luan_van/         Báo cáo đánh giá luận văn (BaoCao_LuanVan.tex)
+bang_phan_cong/   Bảng phân công công việc cuối kỳ (BangPhanCong.tex)
+
+Biên dịch bằng XeLaTeX, giữ nguyên cấu trúc thư mục. Ví dụ:
+
+    cd paper_01
+    latexmk -xelatex BaoCao_Paper01.tex
+
+Phông chữ: Times New Roman. Máy không có phông này sẽ tự dùng phông tương đương.

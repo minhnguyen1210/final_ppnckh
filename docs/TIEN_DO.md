@@ -37,7 +37,7 @@ Ký hiệu: ⬜ chưa có trong repo · 🟡 đang làm · ✅ xong
 | Soát báo cáo luận văn đã ghép | ⬜ | File khung tự ghép phần của 4 người |
 | Tổng hợp câu hỏi vấn đáp | ⬜ | |
 | Bảng phân công cuối kỳ | 🟡 | [BangPhanCong.tex](../bao_cao/bang_phan_cong/BangPhanCong.tex); còn tỷ lệ hoàn thành |
-| Soát hình thức, đóng gói, nộp | 🟡 | Script [dong_goi.py](../tools/dong_goi.py) đã xong; còn chờ nội dung. Xem [checklist trước khi nộp](PHAN_CONG.md#13-checklist-trước-khi-nộp) |
+| Soát hình thức, đóng gói, nộp | 🟡 | Gói hiện tại ở [submission](../submission/), mới là bản nháp; còn chờ nội dung. Xem [checklist trước khi nộp](PHAN_CONG.md#13-checklist-trước-khi-nộp) |
 
 ## Đang chờ
 

@@ -17,7 +17,8 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-GOC = Path(__file__).resolve().parent.parent / "bao_cao"
+REPO = Path(__file__).resolve().parent.parent
+GOC = REPO / "bao_cao"
 BAO_CAO = {
     "paper_01": "paper_01/BaoCao_Paper01.tex",
     "paper_02": "paper_02/BaoCao_Paper02.tex",
@@ -53,6 +54,13 @@ def bien_dich(ten):
     return ten, kq.returncode, loi, canh_bao, tex.parent / "build" / (tex.stem + ".pdf")
 
 
+def co_dinh_gio():
+    """Cố định thời gian trong PDF để file chỉ đổi khi nội dung đổi."""
+    gio = subprocess.run(["git", "log", "-1", "--format=%ct", "--", "bao_cao", ":!bao_cao/pdf"],
+                         cwd=REPO, capture_output=True, text=True).stdout.strip()
+    os.environ.update(SOURCE_DATE_EPOCH=gio or "0", FORCE_SOURCE_DATE="1")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     xuat = "--xuat" in sys.argv
@@ -63,9 +71,7 @@ def main():
     if not shutil.which("latexmk"):
         sys.exit("Chưa cài LaTeX (không thấy lệnh latexmk). Xem docs/HUONG_DAN_LATEX.md.")
     if xuat:
-        # Cố định thời gian trong PDF để file chỉ đổi khi nội dung đổi
-        gio = subprocess.run(["git", "log", "-1", "--format=%ct", "--", "bao_cao", ":!bao_cao/pdf"], cwd=GOC.parent, capture_output=True, text=True).stdout.strip()
-        os.environ.update(SOURCE_DATE_EPOCH=gio or "0", FORCE_SOURCE_DATE="1")
+        co_dinh_gio()
     hong = 0
     with ThreadPoolExecutor(max_workers=3) as nhom:
         for ten, ma, loi, cb, pdf in nhom.map(bien_dich, chon):

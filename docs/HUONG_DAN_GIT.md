@@ -77,13 +77,13 @@ Mỗi lần mở PR hoặc đẩy thêm commit, GitHub tự kiểm tra và **bui
 
 GitHub không cho tự duyệt PR của mình, nên với PR của Minh thì tích ô cho phép bỏ qua duyệt rồi merge.
 
-Sau khi merge, GitHub build lại một lần nữa trên `main`, nên bản mới nhất luôn có ở tab **Actions**, lần chạy trên cùng của `main`. Nếu `bao_cao/pdf` cũ hơn nội dung thì trang đó sẽ nhắc.
+Sau khi merge, GitHub build lại một lần nữa trên `main`, nên bản mới nhất luôn có ở tab **Actions**, lần chạy trên cùng của `main`. Nếu `bao_cao/pdf` hoặc `submission` cũ hơn nội dung thì trang đó sẽ nhắc.
 
 Cập nhật PDF, bảng điểm chung và gói nộp trên máy: tạo nhánh mới như trên, chạy hai lệnh này, rồi commit và mở PR.
 
 ```bash
 python tools/build.py --xuat
-git add bao_cao/pdf docs/BANG_DIEM.md
+git add bao_cao/pdf submission docs/BANG_DIEM.md
 ```
 
 ## Khi gặp lỗi
@@ -102,4 +102,4 @@ git add bao_cao/pdf docs/BANG_DIEM.md
 - Lời ghi commit: ngắn, tiếng Việt, nói rõ phần nào. Ví dụ `Luận văn: điền 5.1 đến 5.6`.
 - **Không ghi AI là đồng tác giả** trong commit và mô tả PR. Cách sửa khi lỡ ghi: [CONTRIBUTING.md](../CONTRIBUTING.md).
 - Tên file và thư mục: không dấu, không khoảng trắng.
-- Không sửa file dùng chung: `docs/` (trừ sổ phát hiện), `tai_lieu/`, `bao_cao/chung/`, `bao_cao/template/`, file khung `BaoCao_*.tex`. Cần đổi thì báo Minh.
+- Không sửa file dùng chung: `docs/` (trừ sổ phát hiện), `submission/`, `tai_lieu/`, `bao_cao/chung/`, `bao_cao/template/`, file khung `BaoCao_*.tex`. Cần đổi thì báo Minh.

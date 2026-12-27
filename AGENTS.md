@@ -19,7 +19,7 @@ Repo bài tập cuối kỳ môn Phương pháp nghiên cứu khoa học: nhóm 
 | D | Loan | `thanh_vien/D_Loan/`, `bao_cao/paper_04/noi_dung/`, `bao_cao/luan_van/D_Loan/` |
 
 - Ai cũng được sửa bảng của mình trong `docs/SO_PHAT_HIEN.md`.
-- Không sửa tay `bao_cao/pdf/` và bảng điểm trong `docs/BANG_DIEM.md`; Minh cập nhật cả hai bằng `python tools/build.py --xuat` (lệnh này tạo lại luôn `submission/`).
+- Không sửa tay `bao_cao/pdf/`, `submission/` và bảng điểm trong `docs/BANG_DIEM.md`; Minh cập nhật cả ba bằng `python tools/build.py --xuat`.
 - Không sửa nội dung hay điểm của người khác. Không sửa `tai_lieu/`.
 - Chỉ Minh đổi `bao_cao/chung/`, `bao_cao/template/`, file khung `BaoCao_*.tex`, `tools/`, `.github/` và `docs/PHAN_CONG.md`.
 
@@ -48,5 +48,5 @@ Repo bài tập cuối kỳ môn Phương pháp nghiên cứu khoa học: nhóm 
 - Dấu phần trăm trong câu phải là `\%`.
 - Sau khi sửa, chạy `python tools/kiem_tra.py <báo cáo>` và `python tools/build.py <báo cáo>`, rồi xem PDF trong `build/` trước khi báo xong.
 - XeLaTeX, Times New Roman 13, giãn dòng 1,5. Bìa dọc, toàn bộ phần sau khổ ngang, bảng đánh giá 4 cột. Phần chung ở `trinh_bay.sty`, riêng bài báo ở `bai_bao.sty`, riêng luận văn ở `luan_van.sty`.
-- Gói nộp bài do `python tools/dong_goi.py` tạo trong `submission/`. Không sửa tay và không commit thư mục này.
+- Gói nộp bài do `python tools/dong_goi.py` tạo trong `submission/`. Không sửa tay; chỉ Minh cập nhật.
 - Tên file: `BaoCao_Paper01` … `BaoCao_Paper04`, `BaoCao_LuanVan`, `BangPhanCong`.

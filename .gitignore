@@ -18,13 +18,13 @@
 *.xdv
 _minted*/
 
-# PDF và file tạm khi biên dịch trên máy. Bản chung nằm ở bao_cao/pdf/
+# PDF và file tạm khi biên dịch trên máy. Bản chung nằm ở bao_cao/pdf/ và submission/
 /bao_cao/*/build/
 
-# --- Gói nộp bài: tạo ra trên máy, không đẩy lên ---
-/submission/
+# --- File nén: chỉ giữ file gốc của giảng viên và file nộp bài ---
 *.zip
 !/tai_lieu/goc/ppnckh_2026.zip
+!/submission/*.zip
 
 # --- Hệ điều hành, trình soạn thảo, Office ---
 .DS_Store
@@ -45,6 +45,6 @@ CLAUDE.local.md
 .env
 .env.*
 
-# --- Python (nếu có script phụ) ---
+# --- Python ---
 __pycache__/
 *.pyc

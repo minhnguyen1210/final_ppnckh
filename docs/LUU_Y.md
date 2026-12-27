@@ -55,6 +55,7 @@ Ai cũng xem được repo. Không đưa lên email, số điện thoại, mật
 | 27/12/2026 | Báo cáo bài báo: bìa dọc, phần sau nằm ngang, bảng 4 cột, giãn dòng 1,5; bỏ mục tóm tắt và nhận xét chung từng phần | Minh |
 | 27/12/2026 | Báo cáo luận văn: cùng bố cục với bài báo (bìa dọc, phần sau nằm ngang, bảng 4 cột, giãn dòng 1,5); giữ mục tóm tắt, nhận xét chung từng bước; không có mục câu hỏi phản biện vì đề bài và file mẫu không yêu cầu | Minh |
 | 26/12/2026 | CI không tự commit. Minh cập nhật PDF chung trong `bao_cao/pdf/` | Minh |
+| 27/12/2026 | Đưa thư mục `submission/` lên repo để cả nhóm xem; Minh cập nhật cùng lúc với `bao_cao/pdf/` | Minh |
 | 27/12/2026 | Mỗi PR và mỗi lần merge, CI build lại toàn bộ PDF và tạo gói `submission`, tải ở mục Artifacts | Minh |
 | 26/12/2026 | Commit và pull request không ghi AI là đồng tác giả | Minh |
 | 26/12/2026 | Mỗi phần việc một nhánh mới và một PR; Minh đọc lại rồi mới merge; không ai push thẳng lên `main` | Minh |
