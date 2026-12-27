@@ -1,54 +1,85 @@
 % !TEX root = ../BaoCao_LuanVan.tex
 
 \begin{nhanxet}{2}
-
+Tổng quan có bố cục hợp lý, nguồn uy tín và khoảng trống nghiên cứu dẫn được đến mục tiêu. Tuy nhiên, nội dung thiên về liệt kê, thiếu số liệu kết quả và chưa đối chiếu với công trình gần nhất.
 \end{nhanxet}
 
 \begin{viecsua}{2}
-
+Lập bảng tổng hợp các công trình kèm kết quả và hạn chế; bổ sung nền tảng của các mô hình chính; so sánh khoảng trống với Ghorbani và cộng sự (2024); sửa bốn trích dẫn không khớp ngữ cảnh.
 \end{viecsua}
 
-\begin{tieuchi}{2.1}{}[]
-\dat
+\begin{tieuchi}{2.1}{3}[Đủ phương pháp, thiếu kết quả và nền tảng]
+\nhan{Đã tóm tắt được} nguyên lý PPG, khái niệm nhận dạng và xác thực \cite[tr. 17--19]{luanvan}, cùng tám công trình sinh trắc học PPG. Phương pháp và mô hình của từng công trình được mô tả khá đầy đủ, từ kNN, SVM đến EfficientNet--LSTM, ResNet và GAN; sáu công trình được nêu tên tác giả, hai công trình dùng GAN chỉ dẫn bằng số \cite[tr. 22--25]{luanvan}.
 
-\chuadat
+\nhan{Còn thiếu kết quả cụ thể} mục 2.4 không nêu con số kết quả nào, chỉ nhận xét định tính như \trich{vượt trội} hay \trich{độ chính xác cao} \cite[tr. 23--24]{luanvan}. Nhiều bài gốc có công bố số liệu, ví dụ độ chính xác 99\% của Cherry và cộng sự \cite{B-cherry}, 93,10\% của Khan và cộng sự \cite{B-khan}.
 
-\goiy
+\nhan{Thiếu nền tảng của các mô hình chính} Chương 2 không trình bày nguyên lý của TCN, mạng Siamese, autoencoder và mô hình khuếch tán. Các mô hình này chỉ được mô tả ngắn trong Bảng 3.1 và khi bàn luận kết quả \cite[tr. 44--46, 55--58]{luanvan}.
 
+\nhan{Thiếu công trình gần với đề tài}
+
+\y nhận dạng bằng PPG cổ tay: BiometricNet \cite{B-biometricnet} và CorNET \cite{B-cornet};
+
+\y xác thực PPG với đặc trưng trích bằng autoencoder: Aly và Di Pietro \cite{B-aly};
+
+\y bài tổng quan chuyên về sinh trắc học PPG: Donida Labati và cộng sự \cite{B-survey}.
+
+\goiy lập bảng tổng hợp gồm bộ dữ liệu, vị trí đo, số người, phương pháp, kết quả và hạn chế; thêm một mục về học theo độ đo và mô hình sinh.
 \end{tieuchi}
 
-\begin{tieuchi}{2.2}{}[]
-\dat
+\begin{tieuchi}{2.2}{3}[Bố cục hợp lý, chọn lọc chưa sát]
+\nhan{Trình tự từ tổng thể đến chi tiết} chương đi lần lượt từ tín hiệu PPG, bài toán sinh trắc học, ứng dụng của PPG, các phương pháp nhận dạng đến khoảng trống nghiên cứu \cite[tr. 17--26]{luanvan}. Trình tự này hợp lý.
 
-\chuadat
+\nhan{Chưa chọn lọc theo vấn đề nghiên cứu} mục 2.3 về ứng dụng y sinh chiếm khoảng 28\% số từ của Chương 2 và 15/29 tài liệu được trích trong chương \cite[tr. 19--22]{luanvan}. Các nội dung như đo SpO\textsubscript{2}, nhịp thở hay dự đoán động kinh không giúp lựa chọn mô hình hoặc cách đánh giá. Phần về tuổi tác và độ cứng động mạch có liên quan đến khác biệt giữa các cá nhân, nhưng mục này chưa nối lại với lập luận về tính định danh đã nêu ở mục 2.1 \cite[tr. 18, 21]{luanvan}.
 
-\goiy
+\nhan{Thiếu lý thuyết cần dùng} học theo độ đo và lỗi tái tạo là cơ sở của hai mô hình tốt nhất, SNN-T và Diffusion, nhưng không có mục lý thuyết tương ứng \cite[tr. 17--26, 51]{luanvan}.
 
+\goiy rút mục 2.3 còn một đoạn về các yếu tố tạo nên khác biệt cá nhân; dành dung lượng đó cho học theo độ đo và mô hình sinh.
 \end{tieuchi}
 
-\begin{tieuchi}{2.3}{}[]
-\dat
+\begin{tieuchi}{2.3}{2}[Thiên về liệt kê, thiếu phản biện]
+\nhan{Chưa nêu hạn chế của từng công trình} phần lớn nghiên cứu được kể theo trình tự tác giả, phương pháp, kết quả tốt \cite[tr. 22--25]{luanvan}. Chẳng hạn, Cherry và cộng sự đo PPG ở đầu ngón tay \cite[tr. 23]{luanvan}, khác với cổ tay của luận văn, nhưng Chương 2 không bình luận khác biệt này. Đến Chương 3, luận văn mới so sánh chung hai vị trí đo khi giải thích cách chọn dữ liệu \cite[tr. 28, 30]{luanvan}.
 
-\chuadat
+\nhan{Chưa rút bài học về cách đánh giá} luận văn dẫn Hwang và cộng sự để nói rằng một số đặc trưng PPG \trich{vẫn duy trì tính ổn định tương đối theo thời gian} \cite[tr. 18]{luanvan}. Chính bài này báo cáo độ chính xác giảm từ 98\% khi đo cùng phiên xuống 87,1\% khi đo hai phiên \cite{B-hwang}. Bài học cần đánh giá khác phiên không được rút ra ở Chương 2, đến mục 5.2 mới xuất hiện dưới dạng hạn chế \cite[tr. 63]{luanvan}.
 
-\goiy
+\nhan{Điểm làm tốt} luận văn nhận xét được rằng GAN trong các nghiên cứu trước chỉ đóng vai trò hỗ trợ \cite[tr. 25]{luanvan}, và có phân tích ưu, nhược điểm của các bộ lọc, các cách tăng cường dữ liệu \cite[tr. 32--33, 39--41]{luanvan}. Tuy nhiên, phần phân tích sau nằm ở Chương 3 nên chưa giúp lập luận cho khoảng trống nghiên cứu.
 
+\goiy với mỗi nhóm phương pháp, thêm hai câu về hạn chế và bài học áp dụng cho luận văn, trước hết là vị trí đo, số người và cách chia dữ liệu theo phiên.
 \end{tieuchi}
 
-\begin{tieuchi}{2.4}{}[]
-\dat
+\begin{tieuchi}{2.4}{3}[Khoảng trống rõ, thiếu đối chiếu]
+\nhan{Điều đã biết và chưa biết} mục 2.5 nêu hai khoảng trống: chưa có quy trình chuẩn theo mô-đun để so sánh các thành phần; mô hình sinh chủ yếu dùng để tăng cường dữ liệu, chưa trực tiếp học đặc trưng của từng cá nhân \cite[tr. 26]{luanvan}. Cả hai dẫn thẳng đến mục tiêu ở mục 1.2.
 
-\chuadat
+\nhan{Chưa đối chiếu với công trình gần nhất} Ghorbani và cộng sự (2024), tài liệu số 1 trong danh mục của luận văn, đã dùng lỗi tái tạo để phân biệt người dùng, nhưng mục 2.5 không nhắc đến:
 
-\goiy
+\y phương pháp: tái tạo bằng PCA rồi đặt ngưỡng trên lỗi tái tạo \cite{B-ghorbani};
 
+\y dữ liệu: cùng bộ PPG-DaLiA. Khi huấn luyện riêng cho từng người trong hoạt động ngồi, AUC là 0,55 với PCA trên tín hiệu gốc và 0,78 khi thêm học biểu diễn \cite[Table 2]{B-ghorbani};
+
+\y tiền xử lý: cùng dải lọc 0,1--10 Hz và cửa sổ 8 giây như luận văn \cite[tr. 34, 37]{luanvan}, \cite{B-ghorbani}.
+
+Luận văn có giới thiệu bài này và phương pháp PCA-Reconstruction ở mục 3.1.6 \cite[tr. 42]{luanvan}, nhưng không liên hệ với khoảng trống đã nêu. Luận văn cũng chạy PCA trên PPG-DaLiA và được AUC 0,516 \cite[Bảng 4.1, tr. 51]{luanvan}, song không đối chiếu với kết quả của Ghorbani và cộng sự.
+
+\nhan{Điểm mới vẫn đứng vững} khác với PCA, luận văn dùng mô hình sinh có điều kiện theo danh tính, gồm cAE, cGAN và Diffusion \cite[tr. 45--46]{luanvan}. Trong các tài liệu đã đối chiếu, chưa thấy công trình nào làm điều này trên PPG, nên đây là phần cần được nêu rõ như đóng góp.
+
+\goiy phát biểu lại khoảng trống: "trong các công trình đã khảo sát, lỗi tái tạo mới được dùng với PCA, chưa được dùng với mô hình sinh có điều kiện theo danh tính", kèm so sánh với Ghorbani và cộng sự về phương pháp, thiết lập và kết quả.
 \end{tieuchi}
 
-\begin{tieuchi}{2.5}{}[]
-\dat
+\begin{tieuchi}{2.5}{3}[Nguồn uy tín, vài trích dẫn lệch]
+\nhan{Tác giả, định dạng và người đọc} danh mục có 35 tài liệu, phần lớn là bài tạp chí và hội nghị có bình duyệt của IEEE, Elsevier, Springer Nature và MDPI, hướng đến người nghiên cứu \cite[tr. 68--70]{luanvan}.
 
-\chuadat
+\nhan{Mục tiêu và phạm vi} 15 tài liệu phục vụ phần ứng dụng y sinh, trong khi mô hình khuếch tán, thành phần chính của đề xuất, không có tài liệu nền \cite[tr. 19--22, 68--70]{luanvan}.
 
-\goiy
+\nhan{Độ cập nhật và ngoại ngữ} toàn bộ là tài liệu tiếng Anh; 7/35 tài liệu (20\%) công bố từ năm 2023 \cite[tr. 68--70]{luanvan}.
 
+\nhan{Không khớp ngữ cảnh ở bốn trích dẫn}
+
+\y tài liệu số 18 được dẫn cho ảnh hưởng của tuổi tác \cite[tr. 21]{luanvan}, nhưng là bài so sánh cách đo huyết áp và trùng với số 15 \cite[tr. 69]{luanvan};
+
+\y tài liệu số 29 được dẫn cho việc sinh tín hiệu liên miền \cite[tr. 25]{luanvan}, nhưng đề xuất GAN tăng cường dữ liệu để phát hiện rung nhĩ \cite{B-ding};
+
+\y tài liệu số 9 và 10 được dẫn cho ước lượng nhịp mạch từ PPG bằng học máy và học sâu \cite[tr. 20]{luanvan}. Theo tóm tắt của bài gốc, bài thứ nhất đo bằng đốm laser qua camera điện thoại \cite{B-remer}, bài thứ hai tách xung tĩnh mạch cảnh từ PPG ở cổ \cite{B-garcia}; cả hai tóm tắt đều không nhắc đến học máy.
+
+\nhan{Khớp một phần ở một trích dẫn} DeepPhys, tài liệu số 11, dùng học sâu để đo nhịp tim, nhưng từ video chứ không từ cảm biến PPG tiếp xúc \cite{B-chen}.
+
+\goiy rà lại các trích dẫn trên với tóm tắt của bài gốc; bổ sung tài liệu nền về mô hình khuếch tán, TCN và triplet loss.
 \end{tieuchi}

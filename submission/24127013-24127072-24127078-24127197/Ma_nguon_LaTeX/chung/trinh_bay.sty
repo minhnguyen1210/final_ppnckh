@@ -27,6 +27,11 @@
 \newcommand\goiy{\nhan{Đề xuất}}
 \renewcommand\y{\ifvmode\else\par\fi\noindent\hangindent=22pt\hangafter=1\hspace*{11pt}\makebox[11pt][l]{–}\ignorespaces}
 
+% ---------- Ảnh cắt từ tài liệu gốc, đặt thành một đoạn riêng trong phần lý giải ----------
+% \anhgoc{tên file trong thư mục hinh}{chú thích}; kết thúc trong dòng chữ để dòng sau không đè lên ảnh
+\newcommand\anhgoc[2]{\noindent\hspace*{11pt}\parbox[b]{412pt}{\centering\vspace{3pt}%
+  \includegraphics[width=\linewidth,height=130pt,keepaspectratio]{hinh/#1}\\{\itshape #2}}}
+
 % không ngắt dòng giữa số tài liệu và vị trí: [1, tr. 26]
 \def\@cite#1#2{[{#1\if@tempswa ,~#2\fi}]}
 
@@ -82,7 +87,7 @@
       { \tl_if_head_eq_meaning_p:nN {##1} \dat } { \tl_if_head_eq_meaning_p:nN {##1} \chuadat }
       { \tl_if_head_eq_meaning_p:nN {##1} \goiy } { \tl_if_head_eq_meaning_p:nN {##1} \nhan }
       { \tl_if_head_eq_meaning_p:nN {##1} \y } { \tl_if_head_eq_meaning_p:nN {##1} \[ }
-      { \tl_if_head_eq_meaning_p:nN {##1} \begin }
+      { \tl_if_head_eq_meaning_p:nN {##1} \begin } { \tl_if_head_eq_meaning_p:nN {##1} \anhgoc }
     } { \seq_put_right:Nn \l_nhom_loc_seq {##1} } { \seq_put_right:Nn \l_nhom_loc_seq {\tb@cham ##1} }
   }
   \seq_set_eq:NN \l_nhom_doan_seq \l_nhom_loc_seq
