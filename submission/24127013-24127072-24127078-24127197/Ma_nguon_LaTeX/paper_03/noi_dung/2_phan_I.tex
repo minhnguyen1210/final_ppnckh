@@ -1,106 +1,101 @@
 % !TEX root = ../BaoCao_Paper03.tex
 
-\begin{tieuchi}{I.1}{}[]
-\dat
+\begin{tieuchi}{I.1}{4}[Chủ đề thách thức, có tính thời sự]
+\dat bài báo chọn bài toán trích xuất đặc trưng tuổi có khả năng tổng quát hóa cho hai tác vụ cốt lõi của sinh trắc học khuôn mặt là ước lượng tuổi và nhận dạng khuôn mặt bất biến theo tuổi (AIFR) \cite[mục I, tr. 1]{baibao}. Chủ đề mang tính thách thức thực tế vì các mô hình học có giám sát truyền thống thường suy giảm mạnh khi kiểm tra chéo bộ dữ liệu do ánh xạ trực tiếp đặc trưng vào nhãn huấn luyện mà bỏ qua bản chất thứ tự liên tục của quá trình lão hóa \cite[tr. 1]{baibao}. Hướng đánh giá chéo bộ dữ liệu cho dữ liệu có thứ tự vẫn ít được nghiên cứu chuyên sâu ở thời điểm công bố năm 2025 và giữ nguyên tính thời sự hiện nay.
 
-\chuadat
-
+\chuadat phần đặt vấn đề chưa bàn sâu bối cảnh các mô hình nền tảng thị giác--ngôn ngữ quy mô lớn (như FaRL chỉ xuất hiện muộn ở bảng thực nghiệm \cite[Table II, tr. 9]{baibao}) đang tác động thế nào đến bài toán tổng quát hóa đặc trưng tuổi.
 \end{tieuchi}
 
-\begin{tieuchi}{I.2}{}[]
-\dat
+\begin{tieuchi}{I.2}{4}[Đủ bốn nhánh chính, có so sánh định tính]
+\dat mục Related Work bao quát mạch lạc bốn hướng nền tảng gồm học tương phản, học thứ tự, ước lượng tuổi và AIFR \cite[mục II, tr. 3--4]{baibao}. Cuối mỗi tiểu mục, nhóm tác giả phân tích hạn chế của các nhánh trước (như SimCLR, SupCon, RNC, LDL, tách đặc trưng và sinh ảnh AIFR) rồi đối chiếu trực tiếp điểm khác biệt của OrdCon thay vì chỉ liệt kê tuần tự \cite[tr. 3--4]{baibao}.
 
-\chuadat
-
+\chuadat phần tổng quan thiếu bảng hệ thống hóa các nhóm phương pháp theo dữ liệu, hàm mất mát và kịch bản chéo bộ dữ liệu, đồng thời chưa giới thiệu MCGRL [80], đối thủ mạnh nhất ở ước lượng tuổi trên cùng bộ dữ liệu MORPH II \cite[mục II, tr. 3--4]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.3}{}[]
-\dat
+\begin{tieuchi}{I.3}{4}[Tài liệu phong phú, cập nhật đến 2025]
+\dat bài báo trích dẫn 95 tài liệu tham khảo bao phủ từ các công trình kinh điển đến nghiên cứu mới nhất \cite[tr. 14--16]{baibao}. Trong đó, 45/95 tài liệu (47,4\%) xuất bản giai đoạn 2020--2025 và 14/95 tài liệu (14,7\%) thuộc năm 2024--2025; tỷ lệ tự trích dẫn thấp, ở mức 5/95 tài liệu (5,26\%, gồm các mục [6], [15], [26], [58], [64]) \cite[tr. 14--15]{baibao}.
 
-\chuadat
-
+\chuadat danh mục còn thiếu một số nghiên cứu gần đây về mô hình khuếch tán và kiến trúc Vision Transformer cho bài toán tuổi, đồng thời một vài mục trình bày chưa đồng nhất định dạng tên hội nghị, tạp chí hoặc thiếu số trang, như các mục [46], [77], [79] \cite[tr. 14--15]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.4}{}[]
-\dat
+\begin{tieuchi}{I.4}{3}[Bài toán rõ, thiếu chi tiết tái lập]
+\dat mục III.A phát biểu khá rõ đầu vào ảnh khuôn mặt, đầu ra tuổi dự đoán và không gian đặc trưng danh tính \cite[tr. 4]{baibao}. Thực nghiệm sử dụng ba bộ dữ liệu chuẩn và phổ biến là MORPH II (55.134 ảnh), FG-NET (1.002 ảnh) và AgeDB (16.516 ảnh) cùng các giao thức chia tập chuẩn như Setting I--III, LOPO, LOIO và MegaFace \cite[Table I, mục IV.B, tr. 7--8]{baibao}.
 
-\chuadat
-
+\chuadat phần cài đặt còn thiếu nhiều siêu tham số then chốt để tái lập chính xác như tốc độ học, lịch suy giảm tốc độ học, tham số nhiệt độ $\tau$ trong các công thức (6), (11), (13), (14), (21), hệ số chuẩn hóa trọng số, kiến trúc chi tiết của mô hình GAN sinh ảnh theo nhóm tuổi và cấu hình GPU \cite[mục IV.B.3, tr. 8]{baibao}. Ngoài ra, quyết định không dùng IMDB-WIKI tiền huấn luyện không đi kèm số liệu đối chứng \cite[tr. 7, 9]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.1}{}[]
-\dat
+\begin{tieuchi}{I.5.1}{3}[Đủ kịch bản chính, thiếu vài thử nghiệm]
+\dat bài báo triển khai thực nghiệm trên cả hai bài toán (ước lượng tuổi và AIFR) theo hai chế độ cùng bộ dữ liệu và chéo bộ dữ liệu (6 cặp trên ba tập dữ liệu), bổ sung đánh giá chỉ số tổng quát hóa và nghiên cứu loại bỏ thành phần \cite[Table II--X, tr. 9--12]{baibao}.
 
-\chuadat
-
+\chuadat mục IV.F.1 nhận xét rằng mất mát khớp tâm mềm dùng riêng vẫn nắm bắt sơ bộ tiến trình lão hóa, nhưng Table IX không có dòng thử nghiệm chỉ dùng soft proxy mà chỉ có dòng chỉ dùng hard proxy (MAE 8,55) \cite[Table IX, tr. 12]{baibao}. Bài cũng thiếu thử nghiệm loại bỏ thành phần ở kịch bản chéo bộ dữ liệu, thiếu phân tích sai số theo nhóm tuổi, giới tính, chủng tộc và thiếu số liệu kiểm chứng khi tiền huấn luyện bằng IMDB-WIKI \cite[tr. 7--12]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.2}{}[]
-\dat
+\begin{tieuchi}{I.5.2}{4}[Lựa chọn tập dữ liệu, giao thức hợp lý]
+\dat tác giả giải thích rõ lý do chọn ba tập dữ liệu (MORPH II ảnh căn cước quy mô lớn, FG-NET và AgeDB ảnh tự nhiên giàu biến thiên PIE), lý do chỉ dùng AgeDB cho chéo tập và ablation do ít được báo cáo cùng tập, và lý do thống nhất backbone ResNet-50 cũng như chỉ dùng mã nguồn chính thức khi so sánh chéo tập \cite[mục IV.A--IV.D, tr. 7--11]{baibao}. Độ đo MAE cho ước lượng tuổi và Rank-1 Accuracy cho AIFR phù hợp chuẩn lĩnh vực.
 
-\chuadat
-
+\chuadat bài không giải thích vì sao chỉ khảo sát độ mịn nhóm tuổi từ 5 đến 10 năm trên AgeDB mà không kiểm tra độ ổn định của mốc 6 năm khi chuyển sang MORPH II hoặc FG-NET \cite[Table X, tr. 12]{baibao}, đồng thời thiếu độ đo sai số tích lũy (CS) vốn phổ biến trong ước lượng tuổi.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.3}{}[]
-\dat
+\begin{tieuchi}{I.5.3}{2}[Số liệu tóm tắt lệch bảng thực nghiệm]
+\dat mức tăng độ chính xác trung bình cho AIFR chéo bộ dữ liệu ở tóm tắt là 1,87\% hoàn toàn khớp khi tính lại từ Table VII so với đối thủ tốt nhất từng cột: $(0{,}88 + 0{,}72 + 3{,}56 + 2{,}85 + 1{,}79 + 1{,}44) / 6 \approx 1{,}87\%$ \cite[tr. 1; Table VII, tr. 11]{baibao}.
 
-\chuadat
+\chuadat hai nhận định quan trọng về ước lượng tuổi không nhất quán với số liệu gốc:
 
+\y tóm tắt khẳng định OrdCon giảm MAE trung bình khoảng 1,38 ở đánh giá chéo bộ dữ liệu \cite[tr. 1]{baibao}, nhưng tính lại từ Table IV chỉ đạt $(1{,}49 + 0{,}20 + 1{,}36 + 1{,}41 + 0{,}22 + 1{,}87) / 6 \approx 1{,}09$ so với đối thủ tốt nhất từng cột (FaRL+MLP đạt 9,82 ở cặp MO$\Rightarrow$AG) và $(1{,}49 + 1{,}31 + 1{,}36 + 1{,}41 + 0{,}22 + 1{,}87) / 6 \approx 1{,}28$ so với RNC \cite[Table IV, tr. 10]{baibao};
+
+\y mục IV.C.2 viết MAE chéo bộ dữ liệu khi kiểm tra trên MORPH II chỉ \trich{slightly higher} so với cùng bộ dữ liệu \cite[tr. 9]{baibao}, trong khi số của OrdCon tăng từ 2,07--2,36 lên 6,37 (AG$\Rightarrow$MO) và 10,72 (FG$\Rightarrow$MO), tức cao gấp 2,7 đến 5,2 lần \cite[Table II, IV, tr. 9--10]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.4}{}[]
-\dat
+\begin{tieuchi}{I.5.4}{3}[Có ablation, thiếu độ nhạy siêu tham số]
+\dat bài báo thực hiện nghiên cứu loại bỏ các thành phần cốt lõi (SupCon cơ sở, chỉ order learning, chỉ hard proxy, order kèm hard proxy và order kèm soft proxy) kèm minh họa không gian đặc trưng \cite[Table IX, Fig. 6, tr. 12]{baibao}, và khảo sát độ mịn chia nhóm tuổi từ 5 đến 10 năm cho AIFR \cite[Table X, tr. 12]{baibao}.
 
-\chuadat
-
+\chuadat tác giả ấn định theo kinh nghiệm $\lambda = 0{,}8$ ở công thức (17) và $\gamma = 10$ ở công thức (26) mà không cung cấp bảng hay đồ thị phân tích độ nhạy cho $\lambda$, $\tau$, $\gamma$, thời điểm bật GRL (epoch 500) hay kích thước batch \cite[mục IV.B.3, tr. 8]{baibao}. Mức cải thiện từ hard sang soft proxy khi đã có order learning cũng khá nhỏ (MAE từ 6,15 xuống 5,95; Rank-1 từ 97,21\% lên 97,44\%) và chỉ được thử trên AgeDB \cite[Table IX, tr. 12]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.5}{}[]
-\dat
+\begin{tieuchi}{I.5.5}{4}[Đáp ứng phần lớn năm đóng góp đã nêu]
+\dat các kết quả trong Table II--X nhìn chung tương ứng với mục tiêu đề ra: chứng minh khả năng ứng dụng linh hoạt của OrdCon trên cả ước lượng tuổi lẫn AIFR, khẳng định ưu thế ở đánh giá chéo bộ dữ liệu và thể hiện cải thiện trên hai chỉ số Align, Div \cite[mục I, tr. 2; mục IV, tr. 9--12]{baibao}.
 
-\chuadat
-
+\chuadat đóng góp thứ hai về hiệu quả riêng của soft proxy matching loss chưa được kiểm chứng tách biệt hoàn toàn do thiếu cấu hình chỉ dùng soft proxy ở Table IX \cite[tr. 2, 12]{baibao}, còn đóng góp thứ ba về việc là công trình đầu tiên định lượng tổng quát hóa dữ liệu thứ tự chưa được hậu thuẫn bằng phép đối chiếu lý thuyết đầy đủ \cite[tr. 2]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.6}{}[]
-\dat
+\begin{tieuchi}{I.5.6}{3}[Còn vài điểm bất thường trong thực nghiệm]
+\dat nhóm tác giả ghi chú rõ phương pháp nào dùng IMDB-WIKI tiền huấn luyện và chạy lại các phương pháp đối sánh bằng mã nguồn chính thức cho thí nghiệm chéo bộ dữ liệu để giảm sai lệch điều kiện đo \cite[Table II--IV, VII, tr. 9--11]{baibao}.
 
-\chuadat
+\chuadat thực nghiệm còn bốn điểm bất thường đáng lưu ý:
 
+\y không báo cáo độ lệch chuẩn hay kiểm định thống kê dù Setting I chạy 10 lần chia, Setting III chạy 5-fold và FG-NET chạy 82-fold \cite[mục IV.B.2, tr. 8--12]{baibao};
+
+\y nhánh AIFR dùng GAN sinh thêm ảnh cho mọi nhóm tuổi ngoài nhóm tuổi gốc, tạo lợi thế dữ liệu huấn luyện mà đa số phương pháp so sánh không có \cite[mục III.C, tr. 7]{baibao};
+
+\y số liệu giảm MAE 1,38 ở tóm tắt lệch so với Table IV (1,09 hoặc 1,28) \cite[tr. 1, 10]{baibao};
+
+\y Table IX thiếu dòng chỉ dùng soft proxy dù phần chữ bàn luận về cấu hình này \cite[tr. 12]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.1}{}[]
-\dat
+\begin{tieuchi}{I.6.1}{4}[Phát biểu vấn đề rõ, thiếu giả định biên]
+\dat bài toán cốt lõi được xác định rõ ràng: các mô hình học có giám sát truyền thống ánh xạ trực tiếp ảnh mặt vào nhãn tuổi mà không mô hình hóa chiều tiến triển thứ tự của lão hóa, dẫn đến đặc trưng bám chặt phân phối tập huấn luyện và suy giảm nặng khi kiểm tra chéo bộ dữ liệu \cite[mục I, tr. 1; mục III.A, tr. 4]{baibao}. OrdCon đặt mục tiêu học không gian đặc trưng tuổi có tính thứ tự và tổng quát để phục vụ đồng thời ước lượng tuổi và AIFR.
 
-\chuadat
-
+\chuadat phần phát biểu bài toán chưa nêu tường minh các giả định quan trọng ảnh hưởng đến thiết kế, như giả định nhãn tuổi sạch (về sau mới nêu lý do không dùng IMDB-WIKI vì nhiễu nhãn ở tr. 9) và giả định quỹ đạo lão hóa đủ gần tuyến tính cho chỉ số Div \cite[mục III.A, tr. 4; mục V.B.1, tr. 13]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.2}{}[]
-\dat
+\begin{tieuchi}{I.6.2}{3}[Cải thiện chéo tập rõ, thiếu kiểm định]
+\dat OrdCon cho hiệu quả thuyết phục nhất ở kịch bản chéo bộ dữ liệu: dẫn đầu cả 6 cặp ước lượng tuổi (giảm trung bình 1,09 MAE so với đối thủ tốt nhất từng cột và 1,28 MAE so với RNC \cite[Table IV, tr. 10]{baibao}), dẫn đầu cả 6 cặp AIFR (tăng trung bình 1,87\% Rank-1 \cite[Table VII, tr. 11]{baibao}), vượt trội trên AIFR FG-NET \cite[Table VI, tr. 10]{baibao} và đạt kết quả tốt nhất ở Align (0,40) lẫn Div (0,56) \cite[Table VIII, tr. 12]{baibao}.
 
-\chuadat
-
+\chuadat ở đánh giá cùng bộ dữ liệu, OrdCon không dẫn đầu tuyệt đối: thua MCGRL ở MORPH II Setting I (2,21 so với 2,10) và II (2,36 so với 2,28), xếp thứ tư trên FG-NET (2,85 sau BridgeNet 2,56, Mean-Var Loss 2,68 và MCGRL 2,76) và thua IEFP trên MORPH II AIFR \cite[Table II, III, V, tr. 9--10]{baibao}. Toàn bộ 10 bảng không có độ lệch chuẩn hay kiểm định thống kê (như t-test) nên các chênh lệch nhỏ như 0,20--0,22 MAE ở cặp MO$\Rightarrow$AG và AG$\Rightarrow$MO chưa đủ cơ sở khẳng định ý nghĩa thống kê \cite[Table IV, tr. 10]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.3}{}[]
-\dat
-
-\chuadat
-
+\begin{tieuchi}{I.6.3}{5}[Nguồn tham khảo đỉnh cao, ít tự trích dẫn]
+\dat chất lượng nguồn tham khảo rất cao: phần lớn trong 95 tài liệu được công bố tại các tạp chí và hội nghị hàng đầu về thị giác máy tính, học máy và bảo mật sinh trắc học như CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, AAAI, IEEE TPAMI, IEEE TIFS, IEEE TIP, IJCV và Pattern Recognition \cite[tr. 14--16]{baibao}. Tài liệu được cập nhật đến năm 2025 (45/95 bài từ năm 2020 trở lại đây), chỉ có đúng 1/95 bản tiền ấn phẩm arXiv (mục [29]) và tỷ lệ tự trích dẫn thấp ở mức 5/95 bài (5,26\%) \cite[tr. 14--16]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.4}{}[]
-\dat
+\begin{tieuchi}{I.6.4}{3}[Cùng backbone nhưng chưa công bằng AIFR]
+\dat bài báo chọn tập phương pháp đối sánh rộng (gồm cả nhánh hồi quy/phân lớp truyền thống lẫn các mô hình tương phản mới năm 2024--2025 như RNC, FaRL+MLP, CLOC, MCGRL), giữ chung backbone ResNet-50, tách bạch trạng thái tiền huấn luyện IMDB-WIKI và dùng mã nguồn chính thức cho toàn bộ bảng chéo bộ dữ liệu \cite[Table II--VII, tr. 8--11]{baibao}.
 
-\chuadat
-
+\chuadat tính công bằng bị ảnh hưởng ở hai khía cạnh: thứ nhất, nhánh OrdCon (AIFR) dùng thêm một mô hình GAN huấn luyện sẵn [58] để sinh ảnh nhân tạo cho mọi nhóm tuổi khác nhóm gốc, bổ sung lượng dữ liệu tổng hợp đáng kể mà các đối thủ phân lớp (OE-CNN, DAL, IEFP) và tương phản (SimCLR, SupCon, thậm chí CACon chỉ sinh 1 nhóm ngẫu nhiên) không có \cite[mục III.C, tr. 7; Table V--VII, tr. 10--11]{baibao}; thứ hai, thực nghiệm chưa đối chiếu với các kiến trúc hiện đại như Vision Transformer ở cùng điều kiện huấn luyện.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.5}{}[]
-\dat
+\begin{tieuchi}{I.6.5}{2}[Chi phí huấn luyện lớn, chưa thử thực tế]
+\dat các bộ dữ liệu thử nghiệm gồm AgeDB và FG-NET có biến thiên tư thế, ánh sáng, biểu cảm gần điều kiện tự nhiên, và tác giả có nhận thức bước đầu về đánh đổi chi phí khi chọn khoảng nhóm tuổi 6 năm thay vì 5 năm cho AIFR \cite[mục IV.A, tr. 8; mục IV.F.2, tr. 12--13]{baibao}.
 
-\chuadat
-
+\chuadat khả năng triển khai thực tế chưa được chứng minh: giai đoạn tiền huấn luyện đòi hỏi batch size 4.096 trong 400 epoch (ước lượng tuổi) và 1.000 epoch (AIFR) trên nhiều GPU cùng mô hình GAN sinh ảnh theo từng nhóm tuổi, nhưng bài hoàn toàn không báo cáo cấu hình GPU, thời gian huấn luyện, bộ nhớ tiêu thụ hay độ trễ suy luận \cite[mục IV.B.3, tr. 8]{baibao}. Hệ thống cũng chưa được kiểm thử trong kịch bản triển khai thực tế và chưa đánh giá thiên lệch nhân khẩu học dù chính tác giả ghi nhận MORPH II lệch nặng (trên 96\% người da đen hoặc trắng, tỷ lệ nam/nữ khoảng 5,5:1) \cite[mục IV.A, tr. 8]{baibao}.
 \end{tieuchi}

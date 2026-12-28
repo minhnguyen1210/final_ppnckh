@@ -1,71 +1,65 @@
 % !TEX root = ../BaoCao_Paper03.tex
 
-\begin{tieuchi}{III.1}{}[]
-\dat
+\begin{tieuchi}{III.1}{4}[Tựa đề rõ đóng góp, hơi dài]
+\dat tựa đề \trich{From Age Estimation to Age-Invariant Face Recognition: Generalized Age Feature Extraction Using Order-Enhanced Contrastive Learning} phản ánh chính xác phạm vi hai tác vụ, bài toán cốt lõi (trích xuất đặc trưng tuổi tổng quát) và đóng góp kỹ thuật chính (học tương phản tăng cường thứ tự) \cite[tr. 1]{baibao}. Tựa đề mang tính phân biệt rõ, không trùng lặp với các bài đã công bố trước đó.
 
-\chuadat
-
+\chuadat độ dài 15 từ tiếng Anh khiến tựa đề hơi dài; cấu trúc hai vế lặp lại từ \trich{Age} tới ba lần, có thể rút gọn hơn để tăng tính cô đọng \cite[tr. 1]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.2}{}[]
-\dat
+\begin{tieuchi}{III.2}{3}[Đủ cấu trúc tóm tắt, lệch một số liệu]
+\dat phần tóm tắt trình bày đủ bốn yếu tố cốt lõi trong một đoạn súc tích: vấn đề suy giảm chéo tập dữ liệu, cơ chế cốt lõi của OrdCon (căn chỉnh vector hướng và soft proxy matching loss), kết quả định tính cùng tập và minh chứng định lượng chéo tập \cite[tr. 1]{baibao}. Con số tăng độ chính xác trung bình 1,87\% cho AIFR khớp với phép tính lại từ Table VII \cite[tr. 1, 11]{baibao}.
 
-\chuadat
-
+\chuadat con số giảm MAE trung bình \trich{approximately 1.38} cho ước lượng tuổi chéo bộ dữ liệu không khớp với Table IV: tính lại trung bình 6 cặp chỉ đạt 1,09 so với đối thủ tốt nhất từng cột và 1,28 so với RNC \cite[tr. 1; Table IV, tr. 10]{baibao}. Tóm tắt cũng dùng hai cách viết \trich{aging} và \trich{ageing} không nhất quán trong cùng một đoạn \cite[tr. 1]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.3}{}[]
-\dat
+\begin{tieuchi}{III.3}{4}[Dẫn dắt mạch lạc từ bối cảnh đến mục tiêu]
+\dat mục I dẫn dắt tự nhiên theo trình tự logic: giới thiệu ứng dụng của ước lượng tuổi và AIFR, chỉ ra điểm yếu của học có giám sát truyền thống trong bối cảnh chéo tập dữ liệu, giải thích trực giác của hai mục tiêu trong OrdCon kèm hình minh họa không gian đặc trưng ngay ở Fig. 1, nêu cách kế thừa CACon [26] và chốt lại bằng năm đóng góp \cite[mục I, tr. 1--2]{baibao}.
 
-\chuadat
-
+\chuadat phần giới thiệu chưa đề cập sơ lược bài toán chi phí huấn luyện hay hạn chế về thiên lệch dữ liệu, và đoạn mở đầu cho chỉ số định lượng vẫn mắc lỗi thuật ngữ \trich{matrix} thay cho \emph{metric} \cite[tr. 2]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.3.1}{}[]
-\dat
+\begin{tieuchi}{III.3.1}{4}[Tài liệu nền tảng thuyết phục, trực diện]
+\dat động cơ nghiên cứu trong mục I được xây dựng trên các công trình nền tảng đúng trọng tâm: Akbari và cộng sự [17], [18] về điểm yếu tổng quát hóa ước lượng tuổi; Huang và cộng sự [19] về ba yếu tố tạo nên khả năng tổng quát hóa của học tương phản; Lim và cộng sự [22] về học thứ tự; SimCLR [23], SupCon [24] và RNC [25] làm điểm tựa so sánh; cùng công trình tiền nhiệm CACon [26] và lớp đảo gradient GRL [27] \cite[mục I, tr. 1--2]{baibao}.
 
-\chuadat
-
+\chuadat dù trích dẫn [17] và [18] ngay ở trang 1 để chứng minh hạn chế tổng quát hóa của các phương pháp trước, tác giả lại không liên hệ lại hai tài liệu này khi khẳng định bài là công trình đầu tiên nghiên cứu tổng quát hóa dữ liệu thứ tự ở trang 2 \cite[tr. 1--2]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.3.2}{}[]
-\dat
+\begin{tieuchi}{III.3.2}{4}[Phân biệt rõ với RNC, GOL và CACon]
+\dat bài báo chỉ rõ sự khác biệt giữa OrdCon với từng nhóm công trình gần nhất: khác SimCLR [23] và SupCon [24] (tương phản cặp ảnh phân lớp), khác RNC [25] (chỉ xét khoảng cách nhãn tuyệt đối mà không xét chiều thứ tự), khác GOL [37] (chưa có khớp tâm mềm nên đẩy các cụm tuổi như nhau) và khác CACon [26] (chưa mô hình hóa tiến trình lão hóa và chỉ sinh 1 nhóm tuổi ngẫu nhiên) \cite[mục I--II, tr. 1--4; mục IV.C.2, tr. 10]{baibao}.
 
-\chuadat
-
+\chuadat MCGRL [80], đối thủ dẫn đầu MORPH II ở Setting I và II, không được giới thiệu trong phần mở đầu hay tổng quan. IEFP [54] có được mô tả ở mục II.D, nhưng khác biệt với OrdCon đến phần kết quả và thảo luận mới được phân tích \cite[tr. 4, 9, 11, 13]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.3.3}{}[]
-\dat
+\begin{tieuchi}{III.3.3}{4}[Có đoạn dàn ý rõ ràng, bố cục hợp lý]
+\dat đoạn cuối mục I cung cấp dàn ý đầy đủ cho các mục II đến VI (Related Work, OrdCon, Experiments, Discussion và Conclusion) theo mạch trình bày chuẩn mực của một bài báo đề xuất phương pháp \cite[tr. 2--3]{baibao}. Cách phân bổ dung lượng giữa phương pháp (4 trang) và thực nghiệm (6 trang) tương đối cân đối.
 
-\chuadat
-
+\chuadat đoạn chuyển tiếp cuối mục I chỉ liệt kê tên các phần sắp tới chứ chưa tóm lược ngắn gọn kết quả định lượng nổi bật nhất để tăng sức thuyết phục trước khi đi vào phần liên quan \cite[tr. 2--3]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.4}{}[]
-\dat
+\begin{tieuchi}{III.4}{2}[Nhiều lỗi ký hiệu và công thức toán học]
+\dat ý tưởng trực giác của học thứ tự theo vector hướng, mất mát khớp tâm mềm và cơ chế đa nhiệm kèm GRL được diễn giải dễ hiểu nhờ hình minh họa Fig. 2 và Fig. 3 \cite[mục III, tr. 4--7]{baibao}. Tác giả cũng minh bạch khi nêu phần phân tích lý thuyết về tổng quát hóa nằm ngoài phạm vi bài \cite[tr. 2]{baibao}.
 
-\chuadat
+\chuadat phần trình bày toán học còn một số sai sót về ký hiệu, biểu thức và thiếu phân tích độ phức tạp thuật toán:
 
+\y hàm vector $v(\cdot, \cdot)$ ở các công thức (2)--(3) và (7)--(8) không được định nghĩa tường minh \cite[tr. 5]{baibao};
+
+\y các công thức (13), (14), (16) dùng ký hiệu ảnh đầu vào $x^{(i)}$ thay cho vector đặc trưng $z_{age}^{(i)}$, trộn tập tâm $\mathcal{C}$ với tập nhãn $\mathcal{A}$ khi định nghĩa $\mathcal{Z}$; hàm mất mát cũng thiếu $\log$ trước tỷ số hàm mũ, khác với công thức (4) và (19) trong chính bài \cite[tr. 5--7]{baibao};
+
+\y công thức (26) định nghĩa $\lambda_{grl} = \frac{2}{1 + \exp(-\gamma t)} - 1$ với $\gamma = 10$ và $t$ là số epoch sau epoch 500; thay trực tiếp $t \ge 500$ (thậm chí ngay tại $t = 1$) cho $\lambda_{grl} \approx 1{,}0000$, mâu thuẫn với mô tả tăng dần (do quên chuẩn hóa tiến độ $t \in [0, 1]$ như [27]) \cite[mục IV.B.3, tr. 8]{baibao}; bài cũng không có phân tích độ phức tạp thời gian hay bộ nhớ.
 \end{tieuchi}
 
-\begin{tieuchi}{III.5}{}[]
-\dat
+\begin{tieuchi}{III.5}{4}[Bảng biểu đầy đủ, trực quan rõ nét]
+\dat hệ thống 10 bảng (Table I--X) trình bày gọn gàng, tách bạch rõ nhóm phương pháp hồi quy/phân lớp với học tương phản, làm nổi bật kết quả hạng nhất và hạng nhì \cite[tr. 8--12]{baibao}. Các hình trực quan hóa không gian đặc trưng (Fig. 1, 4, 5, 6) minh họa thuyết phục quá trình hội tụ và cấu trúc tiến triển tuổi của OrdCon so với GOL, SupCon và RNC \cite[tr. 2, 10--12]{baibao}.
 
-\chuadat
-
+\chuadat các bảng đều thiếu độ lệch chuẩn, Fig. 3 bị lỗi chữ \trich{Proxy Machting} trong chú giải \cite[tr. 6]{baibao}, các điểm mẫu cá nhân ở hàng giữa của Fig. 5 có kích thước quá nhỏ nên khó quan sát nếu không phóng đại mạnh \cite[tr. 11]{baibao}, và Table IX còn thiếu dòng cấu hình chỉ dùng soft proxy \cite[tr. 12]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{III.6}{}[]
-\dat
+\begin{tieuchi}{III.6}{3}[Có nêu hạn chế, thiếu khía cạnh đạo đức]
+\dat mục V.B thẳng thắn chỉ ra hai hạn chế kỹ thuật quan trọng do chính tác giả tự nhận định: chỉ số Div giả định hướng lão hóa là đường thẳng nối tâm tuổi nhỏ nhất và lớn nhất nên kém chính xác khi quỹ đạo cong, và OrdCon còn thua MCGRL, IEFP ở một số kịch bản cùng bộ dữ liệu \cite[mục V.B, tr. 13]{baibao}. Mục V.A cũng gợi mở các hướng ứng dụng sang tổng hợp tuổi, quyền riêng tư tuổi và các thuộc tính khuôn mặt khác \cite[tr. 13]{baibao}.
 
-\chuadat
-
+\chuadat mục VI (Conclusion) khá ngắn, chủ yếu tóm lược lại đóng góp mà chưa đề xuất lộ trình nghiên cứu cụ thể để khắc phục chi phí tính toán lớn hay xây dựng chứng minh lý thuyết \cite[tr. 13]{baibao}. Ngoài ra, phần thảo luận chỉ nhắc lướt quyền riêng tư thông tin tuổi \cite[tr. 13]{baibao} mà chưa bàn về rủi ro giám sát sinh trắc học, nguồn gốc ảnh căn cước tội phạm (mugshot) của MORPH II cũng như vấn đề công bằng giới tính và chủng tộc.
 \end{tieuchi}
 
-\begin{tieuchi}{IV.1}{}[]
-\dat
-
-\chuadat
-
+\begin{tieuchi}{IV.1}{5}[Đã đăng IEEE TIFS, có bản truy cập mở]
+\dat bài báo đã được công bố chính thức trên tạp chí \emph{IEEE Transactions on Information Forensics and Security}, tập 20, tr.~8525--8540, ngày 08/08/2025, mã DOI 10.1109/TIFS.2025.3597187 \cite{baibao} \cite{pearl}. Bản chính thức trên IEEE Xplore không mở truy cập tự do \cite{openalex}, nhưng toàn văn bản được chấp nhận vẫn có thể truy cập miễn phí và công khai qua kho tiền ấn phẩm arXiv (arXiv:2501.01760v2) và kho lưu trữ học thuật PEARL của Đại học Plymouth \cite{arxiv} \cite{pearl}.
 \end{tieuchi}

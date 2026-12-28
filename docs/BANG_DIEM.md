@@ -13,9 +13,9 @@
 
 | Bài | Người chấm | Đã chấm | Phần I | Phần II | Phần III | Phần IV | **Chung** | Thang 10 | Xếp loại | Khuyến nghị |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bài 1, Shen | Linh | 0/39 |  |  |  |  |  |  |  |  |
+| Bài 1, Shen | Linh | 39/39 | 3,07 | 3,79 | 3,78 | 5,00 | **3,54** | 7,08 | Khá | Sửa nhỏ |
 | Bài 2, Archana | Minh | 39/39 | 2,47 | 2,71 | 2,22 | 5,00 | **2,56** | 5,12 | Trung bình | Sửa lớn |
-| Bài 3, OrdCon | Đức Anh | 0/39 |  |  |  |  |  |  |  |  |
+| Bài 3, OrdCon | Đức Anh | 39/39 | 3,40 | 3,57 | 3,56 | 5,00 | **3,54** | 7,08 | Khá | Sửa nhỏ |
 | Bài 4, FedAU | Loan | 39/39 | 3,60 | 4,07 | 3,78 | 5,00 | **3,85** | 7,70 | Khá | Sửa nhỏ |
 
 ## Luận văn
@@ -25,11 +25,11 @@
 | 1. Xác định vấn đề nghiên cứu | 6/6 | 18 | 3,00 | Trung bình |
 | 2. Tìm hiểu các khái niệm, lý thuyết và nghiên cứu liên quan | 5/5 | 14 | 2,80 | Trung bình |
 | 3. Xây dựng giả thiết nghiên cứu | 3/3 | 6 | 2,00 | Yếu |
-| 4. Xây dựng đề cương – thiết kế nghiên cứu | 2/4 | 8 | 4,00 | Khá |
+| 4. Xây dựng đề cương – thiết kế nghiên cứu | 4/4 | 14 | 3,50 | Khá |
 | 5. Thu thập dữ liệu | 6/6 | 16 | 2,67 | Trung bình |
-| 6. Phân tích dữ liệu | 0/5 |  |  |  |
-| 7. Giải thích kết quả và viết báo cáo cuối cùng | 0/10 |  |  |  |
-| **Chung** | **22/39** | 62 | 2,82 | Trung bình |
+| 6. Phân tích dữ liệu | 5/5 | 18 | 3,60 | Khá |
+| 7. Giải thích kết quả và viết báo cáo cuối cùng | 10/10 | 28 | 2,80 | Trung bình |
+| **Chung** | **39/39** | 114 | 2,92 | Trung bình |
 
 <!-- KET_THUC_TU_SINH -->
 

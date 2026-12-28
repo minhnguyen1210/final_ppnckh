@@ -68,8 +68,8 @@ Số trích dẫn, xếp hạng tạp chí, quy trình phản biện, bài báo 
 | Hồ sơ xuất bản chính thức trên IEEE TIFS (chấp nhận 30/07/2025, công bố 08/08/2025, tập 20, tr. 8525–8540, Green OA) | https://pearl.plymouth.ac.uk/secam-research/2166/ | 28/12/2026 |
 | Thông tin IEEE TIFS: Impact Factor = 8, phạm vi sinh trắc học và hướng dẫn tính tái lập cho bài học sâu | https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security/about-transactions | 28/12/2026 |
 | Quy trình phản biện IEEE SPS (single-blind, tối thiểu 2 phản biện độc lập, kiểm tra đạo văn) | https://signalprocessingsociety.org/publications-resources/guidelines-editors-chief | 28/12/2026 |
-| Quy định độ dài tối đa 16 trang cho bản chỉnh sửa của tạp chí IEEE SPS | https://signalprocessingsociety.org/publications-resources/guest-editor-responsibilities | 28/12/2026 |
-| Xếp hạng SCImago 2025 của IEEE TIFS (Q1 cả 2 lĩnh vực, SJR 2,193, hạng 4/221 và 19/423, mô hình thuê bao) | https://scienceaijournal.com/journals/ieee-transactions-on-information-forensics-and-security-1556-6013 | 28/12/2026 |
+| Quy định độ dài tối đa 16 trang cho bản chỉnh sửa của tạp chí IEEE SPS | https://signalprocessingsociety.org/publications-resources/information-authors | 28/12/2026 |
+| Xếp hạng SCImago 2025 của IEEE TIFS (Q1 cả 2 lĩnh vực, SJR 2,193) | https://www.scimagojr.com/journalsearch.php?q=4000149002&tip=sid | 28/12/2026 |
 | Số trích dẫn Crossref (13 lượt) | https://api.crossref.org/works/10.1109/TIFS.2025.3597187 | 26/12/2026 |
 | Số trích dẫn OpenAlex (15 lượt) | https://api.openalex.org/works/doi:10.1109/TIFS.2025.3597187 | 26/12/2026 |
 | Hồ sơ gốc bộ dữ liệu ScientISST MOVE trên PhysioNet (kiểm mục [33] của luận văn: J. Areias Saraiva et al., DOI 10.13026/hyxq-r919) | https://physionet.org/content/scientisst-move-biosignals/ | 28/12/2026 |

@@ -1,106 +1,171 @@
 % !TEX root = ../BaoCao_Paper01.tex
 
-\begin{tieuchi}{I.1}{}[]
-\dat
+\begin{tieuchi}{I.1}{4}[Chủ đề thách thức nhưng nhiều người làm]
+\dat chủ đề học sâu trong phân tích ảnh y khoa là hướng thách thức và có giá trị ứng dụng lớn.
 
-\chuadat
+\y Việc đọc ảnh chủ yếu do bác sĩ thực hiện, dễ bị ảnh hưởng bởi \trich{wide variations in pathology and the potential fatigue of human experts} \cite[tr. 2]{baibao}.
 
+\y Dữ liệu y khoa thường dưới 1.000 ảnh, so với hơn một triệu ảnh của ImageNet, nên rất dễ quá khớp \cite[tr. 3]{baibao}.
+
+\y Bài ra đời khi học sâu vừa bùng nổ (2016--2017), nên có giá trị định hướng cao.
+
+\chuadat đây là chủ đề nóng, được nhiều nhóm cùng nghiên cứu \cite[tr. 3, 17]{baibao}, nên chưa đáp ứng yếu tố ``ít người làm''. Là bài tổng quan, bài không đặt ra một bài toán nghiên cứu mới.
 \end{tieuchi}
 
-\begin{tieuchi}{I.2}{}[]
-\dat
+\begin{tieuchi}{I.2}{4}[Khảo sát có hệ thống, thiếu định vị]
+\dat bản thân bài là tổng quan nên khảo sát tài liệu là nội dung chính, được tổ chức theo hai lớp.
 
-\chuadat
+\y Nền tảng học sâu: dựa trên các tổng quan kinh điển (số 7, 8, 9) và các công trình gốc về tiền huấn luyện từng tầng, denoising auto-encoder, Dropout, Batch Normalization (số 10, 11, 13, 14) \cite[tr. 2--10]{baibao}.
 
+\y Ứng dụng y khoa: chia 5 nhóm, gồm biểu diễn đặc trưng và đăng ký ảnh, phát hiện cấu trúc giải phẫu, phân đoạn, CADe và CADx \cite[tr. 10--22]{baibao}.
+
+\y Mục 1 tổng hợp 5 chiến lược xử lý thiếu dữ liệu, mỗi chiến lược đều có trích dẫn minh chứng \cite[tr. 3]{baibao}.
+
+\chuadat bài không so sánh hay định vị mình với các tổng quan cùng chủ đề, cũng không nêu phương pháp tìm kiếm và chọn lọc tài liệu \cite[tr. 2--4]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.3}{}[]
-\dat
+\begin{tieuchi}{I.3}{4}[Tài liệu tốt nhưng tự trích dẫn nhiều]
+\dat danh mục gồm 121 tài liệu, có chất lượng và cập nhật \cite[tr. 22--28]{baibao}.
 
-\chuadat
+\y Nhiều nguồn uy tín: IEEE Transactions on Medical Imaging (16 tài liệu), NeuroImage (12), MICCAI (10), ICML (10), Medical Image Analysis (7).
 
+\y Tính cập nhật cao: 55/121 tài liệu (khoảng 45\%) công bố năm 2015--2016.
+
+\y Bao quát từ công trình nền tảng (perceptron, 1958) đến các kiến trúc mới (VGG-16, GoogLeNet).
+
+\chuadat phạm vi khảo sát nghiêng về nhóm tác giả và về ảnh não.
+
+\y Ít nhất 17/121 tài liệu (khoảng 14\%) là tự trích dẫn; Hình 4--10 đều từ công trình có tác giả tham gia \cite[tr. 11--21]{baibao}.
+
+\y ResNet không được nhắc đến; U-Net (số 59) chỉ được trích dẫn mà không phân tích \cite[tr. 3]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.4}{}[]
-\dat
+\begin{tieuchi}{I.4}{2}[Thiếu cơ sở chung để so sánh]
+\nhan{Phát biểu bài toán} là bài tổng quan, bài không có bài toán nghiên cứu riêng; mục 2 trình bày cơ sở toán học của mạng nơ-ron, DBN, DBM và CNN (Phương trình 1--9) \cite[tr. 4--9]{baibao}.
 
-\chuadat
+\nhan{Cơ sở dữ liệu chuẩn} được nhắc rải rác theo từng nghiên cứu: ImageNet \cite[tr. 3]{baibao}, cuộc thi ICPR 2012 và 2014, tập CT của Yan và cộng sự \cite[tr. 15]{baibao}, BRATS 2013 \cite[tr. 18]{baibao}.
 
+\nhan{Thực nghiệm} không có thực nghiệm mới; các kết quả định lượng lấy từ nghiên cứu gốc.
+
+\chuadat bài không có bảng tổng hợp dữ liệu, chỉ số đánh giá và cách chia dữ liệu, nên thiếu cơ sở chung để so sánh các phương pháp \cite[tr. 10--22]{baibao}. Bài cũng không nêu cách tìm và chọn nghiên cứu, nên người đọc không biết công trình nào bị bỏ sót và vì sao \cite[tr. 3--4]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.1}{}[]
-\dat
+\begin{tieuchi}{I.5.1}{2}[Chi tiết không đều, thiếu tổng hợp]
+\dat một số ứng dụng được trình bày khá chi tiết: đăng ký ảnh não bằng SAE có hình minh họa và nêu lý do đặc trưng thủ công thất bại \cite[tr. 11--12]{baibao}; phân đoạn mô não trẻ nhỏ nêu rõ đầu vào (T1, T2, FA) và kết quả Dice 0,852--0,887 \cite[tr. 16]{baibao}.
 
-\chuadat
+\chuadat mức chi tiết không đồng đều và thiếu đánh giá tổng hợp cho từng nhóm ứng dụng.
 
+\y Nhiều nghiên cứu chỉ được tóm tắt trong vài câu, không có số liệu kết quả, như các tài liệu số 51 \cite[tr. 13]{baibao}, 53, 54 \cite[tr. 15]{baibao} và 120 \cite[tr. 19--20]{baibao}.
+
+\y Kết quả được trích lại từ bài gốc, không có bảng so sánh, không bàn về ý nghĩa thống kê và hầu như không giải thích vì sao kiến trúc này tốt hơn kiến trúc khác \cite[mục 3, tr. 10--22]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.2}{}[]
-\dat
+\begin{tieuchi}{I.5.2}{3}[Không giải thích cách chọn nghiên cứu]
+\nhan{a) Các lựa chọn được xem xét} các lựa chọn được trình bày trong bài có thể gom thành ba nhóm.
 
-\chuadat
+\y Mô hình: đầu vào dạng vector (SAE, DBN, DBM) và đầu vào có cấu trúc (CNN) \cite[tr. 3, 6--10]{baibao}.
 
+\y Ứng dụng: biểu diễn đặc trưng và đăng ký ảnh, phát hiện cấu trúc giải phẫu và tế bào, phân đoạn, CADe, CADx \cite[mục 3, tr. 10--22]{baibao}.
+
+\y Xử lý thiếu dữ liệu: dùng mảnh ảnh (patch), tăng cường dữ liệu, dùng mô hình huấn luyện sẵn, tinh chỉnh, chuyển tầng kết nối đầy đủ thành tầng tích chập \cite[tr. 3]{baibao}.
+
+\nhan{b) Cách chọn} bài không giải thích tiêu chí chọn nghiên cứu: vì sao chọn công trình này mà không chọn công trình khác, khoảng thời gian và nguồn tìm kiếm \cite[tr. 3--4]{baibao}.
+
+\chuadat việc lựa chọn thiếu căn cứ khách quan; nhiều ví dụ là công trình của chính nhóm tác giả \cite[tr. 11--13, 19--21]{baibao}, nên tính đại diện của bài tổng quan chưa được bảo đảm.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.3}{}[]
-\dat
+\begin{tieuchi}{I.5.3}{3}[Nhất quán nhưng thiếu phản biện]
+\dat nhìn chung, các nhận định trong bài nhất quán với kết quả được trích dẫn.
 
-\chuadat
+\y Kết luận học sâu đạt hiệu năng hàng đầu \cite[tr. 22]{baibao} phù hợp với kết quả ở các cuộc thi ICPR 2012, MITOS-ATYPIA 2014 \cite[tr. 15]{baibao} và BRATS 2013 \cite[tr. 18]{baibao}.
 
+\y Kết luận cần dữ liệu lớn và công khai \cite[tr. 22]{baibao} phù hợp với thách thức thiếu dữ liệu nêu ở mục 1 \cite[tr. 3]{baibao}.
+
+\chuadat kết luận phần lớn dựa vào kết quả do nghiên cứu gốc tự báo cáo. Bài hầu như không bàn về trường hợp học sâu chưa vượt trội: phương pháp tách hộp sọ của Kleesiek và cộng sự có độ đặc hiệu cao nhất nhưng độ nhạy chỉ ở mức trung bình, song điểm này không được thảo luận \cite[tr. 16]{baibao}.
+
+\goiy phân tích thêm các trường hợp học sâu chưa vượt trội: nguyên nhân có thể có, tình trạng này có lặp lại ở các nghiên cứu khác không, và khi nào phương pháp truyền thống vẫn phù hợp hơn.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.4}{}[]
-\dat
+\begin{tieuchi}{I.5.4}{2}[Không khảo sát tham số, không có bảng]
+\dat bài có nhắc đến ảnh hưởng của một số yếu tố: Shin và cộng sự (số 45) so sánh 5 mạng CNN và nhận thấy học chuyển giao từ ImageNet luôn có lợi \cite[tr. 18]{baibao}; Plis và cộng sự khảo sát ảnh hưởng của độ sâu \cite[tr. 19]{baibao}.
 
-\chuadat
+\chuadat các nhận định này chỉ bằng lời, không kèm số liệu, hình hay bảng.
 
+\y Mục 2.6 chỉ liệt kê các kỹ thuật giảm quá khớp, không phân tích mức độ ảnh hưởng của chúng trong ảnh y khoa \cite[tr. 10]{baibao}.
+
+\y Không có so sánh định lượng về độ sâu mạng, kích thước mảnh ảnh hay số mẫu huấn luyện \cite[tr. 10--22]{baibao}.
+
+\goiy bổ sung bảng tổng hợp cấu hình (kiến trúc, kích thước đầu vào, số mẫu) và kết quả tương ứng.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.5}{}[]
-\dat
+\begin{tieuchi}{I.5.5}{4}[Đáp ứng mục tiêu, thảo luận còn ngắn]
+\dat tóm tắt nêu ba mục tiêu \cite[tr. 1]{baibao} và nội dung bài đáp ứng phần lớn.
 
-\chuadat
+\y Giới thiệu nền tảng học sâu: mục 2 trình bày mạng truyền thẳng, SAE, DBN, DBM, tinh chỉnh, CNN và các kỹ thuật giảm quá khớp \cite[tr. 4--10]{baibao}.
 
+\y Tổng quan các thành công: mục 3 bao phủ đăng ký ảnh, phát hiện cấu trúc giải phẫu và tế bào, phân đoạn mô, CADe và CADx \cite[tr. 10--22]{baibao}.
+
+\y Thảo luận vấn đề và hướng phát triển: mục 4 nêu 4 hướng cải tiến \cite[tr. 22]{baibao}.
+
+\chuadat phần thảo luận các vấn đề nghiên cứu chỉ là một đoạn ngắn, chưa tương xứng với mức chi tiết của các mục trước \cite[tr. 22]{baibao}. Tóm tắt có nhắc đến tiên lượng bệnh (prognosis) \cite[tr. 1]{baibao}, nhưng mục 3.5 chỉ trình bày về chẩn đoán \cite[tr. 19--22]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.5.6}{}[]
-\dat
+\begin{tieuchi}{I.5.6}{2}[Có số liệu lệch, thiếu cảnh báo]
+\dat bài có nêu một số vấn đề cần tránh: quá khớp do dữ liệu ít \cite[tr. 3, 10]{baibao}; đăng ký ảnh không chính xác làm sai lệch việc học đặc trưng \cite[tr. 11--12]{baibao}; cửa sổ trượt tốn kém về tính toán \cite[tr. 18]{baibao}.
 
-\chuadat
+\chuadat bài còn điểm bất thường và thiếu cảnh báo về phương pháp đánh giá.
 
+\y Số liệu không khớp: tập CT của Yan và cộng sự được ghi là 7.489 lát cắt, nhưng ba tập con cộng lại là 2.413 + 656 + 4.043 = 7.112, lệch 377 lát \cite[tr. 15]{baibao}.
+
+\y Tài liệu số 38 và số 50 nhiều khả năng là một bài bị liệt kê hai lần \cite[tr. 24--25]{baibao}.
+
+\y Chưa cảnh báo rò rỉ dữ liệu khi chia theo lát cắt thay vì theo bệnh nhân, hay mất cân bằng lớp.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.1}{}[]
-\dat
+\begin{tieuchi}{I.6.1}{4}[Vấn đề rõ, phạm vi rộng]
+\dat vấn đề được nêu rõ: tổng quan cách học sâu tự động học biểu diễn đặc trưng phân cấp từ dữ liệu, thay cho đặc trưng do chuyên gia thiết kế, trong phân tích ảnh y khoa. Bài cũng chỉ ra thách thức chính là dữ liệu huấn luyện hạn chế \cite[tr. 2--3]{baibao}.
 
-\chuadat
-
+\chuadat phạm vi rất rộng (5 nhóm ứng dụng, nhiều phương thức chụp), nên vấn đề mang tính định hướng chung hơn là một câu hỏi nghiên cứu cụ thể \cite[tr. 3--4]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.2}{}[]
-\dat
+\begin{tieuchi}{I.6.2}{4}[Hiệu quả rõ, thiếu đối chứng thống nhất]
+\dat bài đưa ra nhiều minh chứng cho hiệu quả của học sâu trong ảnh y khoa.
 
-\chuadat
+\y Thắng hoặc đứng đầu các cuộc thi: ICPR 2012 và MITOS-ATYPIA 2014 (phát hiện phân bào) \cite[tr. 15]{baibao}, BRATS 2013 (phân đoạn u não) \cite[tr. 18]{baibao}.
 
+\y Kết quả định lượng cao: AUC trung bình 0,998 khi phân loại 5 bộ phận cơ thể trên CT (Roth và cộng sự) \cite[tr. 13]{baibao}; Dice 0,852--0,887 khi phân đoạn não trẻ nhỏ (Nie và cộng sự) \cite[tr. 16]{baibao}.
+
+\chuadat các con số được chọn từ nghiên cứu gốc, không có đối chứng thống nhất giữa học sâu và phương pháp truyền thống trên cùng tập dữ liệu, cũng không kèm độ lệch chuẩn hay kiểm định thống kê \cite[tr. 10--22]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.3}{}[]
-\dat
+\begin{tieuchi}{I.6.3}{4}[Nguồn uy tín, tự trích dẫn khá cao]
+\dat phần lớn tài liệu tham chiếu có chất lượng cao \cite[tr. 22--28]{baibao}.
 
-\chuadat
+\y Tạp chí hàng đầu về ảnh y khoa: IEEE Transactions on Medical Imaging (16 tài liệu), NeuroImage (12), Medical Image Analysis (7).
 
+\y Hội nghị hàng đầu: MICCAI (10), ICML (10), CVPR (5), NIPS (4).
+
+\y Công trình nền tảng đăng trên Nature và Science, ví dụ tài liệu số 9 và số 10.
+
+\chuadat có 3 tài liệu được trích ở dạng bản arXiv (số 61, 111, 115). Tỷ lệ tự trích dẫn khá cao: ít nhất 17/121 tài liệu có tên một trong ba tác giả.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.4}{}[]
-\dat
+\begin{tieuchi}{I.6.4}{2}[So sánh rời rạc, không có bảng]
+\nhan{Nhận xét} bài không đề xuất phương pháp mới nên không có so sánh trực tiếp giữa phương pháp của tác giả và các phương pháp trước.
 
-\chuadat
+\dat một số so sánh được trích lại từ nghiên cứu gốc: HAMMER kết hợp SAE so với Demons và HAMMER \cite[Hình 6, tr. 12--13]{baibao}; Kleesiek và cộng sự so với 6 công cụ tách hộp sọ \cite[tr. 16]{baibao}; Brosch và cộng sự so với 5 phương pháp công khai \cite[tr. 18]{baibao}.
 
+\chuadat bài không có bảng so sánh các nghiên cứu trong cùng nhóm ứng dụng. Việc so sánh rời rạc và phụ thuộc vào cách mỗi bài gốc chọn đối thủ, nên chưa đánh giá được hiệu quả tương đối giữa các hướng tiếp cận \cite[tr. 10--22]{baibao}.
 \end{tieuchi}
 
-\begin{tieuchi}{I.6.5}{}[]
-\dat
+\begin{tieuchi}{I.6.5}{2}[Ít bàn về triển khai thực tế]
+\nhan{Nhận xét} bài không xây dựng hay kiểm tra một hệ thống cụ thể.
 
-\chuadat
+\dat bài có nhắc đến đặc tính ``hộp đen'' khiến mô hình khó hiểu và khó diễn giải, một rào cản khi đưa vào lâm sàng, nhưng chưa phân tích sâu \cite[tr. 22]{baibao}.
 
+\chuadat khả năng ứng dụng thực tế chưa được thảo luận tương xứng.
+
+\y Bài nhận định học sâu đã \trich{mature enough to solve real-world problems} \cite[tr. 13]{baibao}, nhưng không đề cập kiểm định lâm sàng, phê duyệt quy định hay hệ thống nào đã được triển khai.
+
+\y Bài không cung cấp mã nguồn hay danh mục công cụ để người đọc thử nghiệm lại.
 \end{tieuchi}
