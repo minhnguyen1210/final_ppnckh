@@ -4,13 +4,13 @@ Bạn tự cập nhật trang này. Xong việc nào thì đổi `- [ ]` thành 
 
 ## Báo cáo Bài 3
 
-- [ ] Đọc hết bài gốc
-- [ ] Phần I: 15 tiêu chí (`2_phan_I.tex`)
-- [ ] Phần II: 14 tiêu chí (`3_phan_II.tex`)
-- [ ] Phần III và IV: 10 tiêu chí (`4_phan_III_IV.tex`)
-- [ ] Thông tin bài báo (`1_thong_tin.tex`)
-- [ ] Kết luận và khuyến nghị (`5_ket_luan.tex`)
-- [ ] Tài liệu tham khảo và khai báo AI (`6_tai_lieu_ai.tex`)
+- [x] Đọc hết bài gốc
+- [x] Phần I: 15 tiêu chí (`2_phan_I.tex`)
+- [x] Phần II: 14 tiêu chí (`3_phan_II.tex`)
+- [x] Phần III và IV: 10 tiêu chí (`4_phan_III_IV.tex`)
+- [x] Thông tin bài báo (`1_thong_tin.tex`)
+- [x] Kết luận và khuyến nghị (`5_ket_luan.tex`)
+- [x] Tài liệu tham khảo và khai báo AI (`6_tai_lieu_ai.tex`)
 - [ ] PR đã được merge, PDF không còn chữ đỏ
 
 ## Luận văn
@@ -31,9 +31,9 @@ Bạn tự cập nhật trang này. Xong việc nào thì đổi `- [ ]` thành 
 
 - [ ] Đọc chéo báo cáo Bài 2 của Minh: ít nhất 3 góp ý, tự chấm lại ít nhất 10 tiêu chí
 - [ ] Sửa báo cáo của mình theo góp ý của Loan
-- [ ] Viết trang tóm tắt bài báo để ôn vấn đáp
-- [ ] Gửi 5 câu hỏi vấn đáp kèm đáp án
-- [ ] Ghi đủ nguồn đã tra và việc đã dùng AI
+- [x] Viết trang tóm tắt bài báo để ôn vấn đáp
+- [x] Gửi 5 câu hỏi vấn đáp kèm đáp án
+- [x] Ghi đủ nguồn đã tra và việc đã dùng AI
 
 ## Nhật ký và vướng mắc
 
@@ -41,4 +41,4 @@ Ghi khi làm xong một phần, hoặc khi cần người khác giúp.
 
 | Ngày giờ | Đã làm | Đang vướng, cần ai giúp |
 | --- | --- | --- |
-| | | |
+| 28/12/2026 | Hoàn thành toàn bộ báo cáo Bài 3 (39 tiêu chí, thông tin bài báo, kết luận, tài liệu tham khảo, khai báo AI), tóm tắt ôn vấn đáp và 5 câu hỏi vấn đáp; mở PR chờ duyệt | Chưa có; tiếp theo làm phần Luận văn (7.4–7.10) và đọc chéo Bài 2 |
