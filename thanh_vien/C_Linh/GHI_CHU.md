@@ -27,7 +27,18 @@ Tự chấm lại ít nhất 10 tiêu chí, ưu tiên chỗ được 1, 2 hoặc
 
 | Tiêu chí | Điểm của người viết | Điểm bạn chấm lại | Góp ý | Đã xử lý chưa |
 | --- | --- | --- | --- | --- |
-| | | | | |
+| 1.1 | 5 | 4 | **Điểm chưa khớp lý giải:** tiêu chí hỏi cả "ít người làm", nhưng báo cáo chưa đánh giá ý này mà còn ghi đã có sẵn các hướng huấn luyện lại, cập nhật mô hình và cắt tỉa. Bài gốc cũng dẫn một khảo sát riêng về quên máy liên kết (Liu 2023, tr. 1, 9). Nên bổ sung ý này hoặc chấm 4. | Chưa |
+| 1.5.3 | 3 | 3 | Đồng ý; đã xem lại Hình 3 và phép tính 1,53 và 1,12. **Nên thêm:** tr. 6 nói độ chính xác tập cần quên của FedAU "less than 1% compared to retraining methods". Nếu hiểu là chênh lệch thì chưa đúng: trên CIFAR10 là 1,55 điểm khi quên mẫu (1,90 và 0,35) và 1,28 điểm khi quên client (1,80 và 0,52). | Chưa |
+| 1.5.6 | 3 | 3 | **Nên thêm một bất thường có thật:** Hình 4 (tr. 7) ghi Retrain, IID trên tập cần quên là 1,6, còn Bảng 1 (tr. 6) ghi 1,90 ± 0,20. Bốn số IID còn lại của Hình 4 (87,77; 87,36; 86,24; 0,35) đều khớp dòng quên mẫu trong Bảng 1. Cũng nên gọi rõ tên "thiết lập mô phỏng" là backdoor (tr. 6). | Chưa |
+| 1.6.1 | 5 | 5 | Đồng ý; mục 3.1 chia rõ ba trường hợp quên và tr. 3 nêu hai yêu cầu R1, R2. | Chưa |
+| 2.1 | 5 | 5 | Đồng ý; nơi đăng và số trang khớp với trang đầu bài báo, hạng A* có dẫn nguồn. | Chưa |
+| 2.2.1 | 5 | 5 | Đồng ý; nêu được nhóm người đọc và lợi ích cụ thể. | Chưa |
+| 2.5 | 3 | 3 | Đồng ý; đã thấy các lỗi về Class-dis (tr. 6), "two conclusions" nhưng liệt kê ba (tr. 7) và FMU bị khai triển khác (tr. 7). Có thể thêm lỗi tiêu đề mục 2 "Relate Work" (tr. 2). | Chưa |
+| 2.8.2.2 | 4 | 3 | **Điểm chưa khớp lý giải:** báo cáo dẫn NAFU cho thấy khi tính cả huấn luyện mô-đun phụ thì FedAU chậm hơn huấn luyện lại, trong khi lợi thế chính được chấm là tốc độ. Cùng Bảng 4 của NAFU còn ghi độ chính xác của FedAU là 24,0% so với 65,4%, và tỷ lệ backdoor còn 91,6% so với 0,11%; báo cáo chưa nêu hai số này. Để cân bằng, nên ghi thêm tác giả FedAU nói chi phí huấn luyện thêm chỉ khoảng 2 giây với AlexNet-CIFAR10 (tr. 7). | Chưa |
+| 2.9 | 5 | 5 | Đồng ý; các thí nghiệm đều phục vụ một câu hỏi về quên trong học liên kết. | Chưa |
+| 3.3 | 5 | 4 | Phần giới thiệu mạch lạc, nhưng mục 3.3.1 của báo cáo ghi phần động cơ nhận định khá rộng và thiếu đối chiếu định lượng. Bài nói các phương pháp hiện có "not feasible in practice" (tr. 2) mà không kèm số liệu ở phần này. Đây là thiếu sót nhỏ nên 4 hợp hơn. | Chưa |
+| 3.6 | 3 | 2 | Tiêu chí hỏi hạn chế và hướng phát triển. Kết luận của bài (tr. 7) không nêu hạn chế nào, và câu cuối chỉ là hy vọng chung "a promising tool for future developments". Báo cáo nên ghi thẳng là thiếu cả hai; nếu giữ 3 thì cần giải thích thêm. | Chưa |
+| IV | 5 | 5 | Đồng ý; đã công bố chính thức, có DOI và bản PDF công khai. | Chưa |
 
 ## 4. Nhật ký dùng AI
 
@@ -41,6 +52,7 @@ Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: tra hạng tạp chí, quy trình phản biện, bài tổng quan cùng chủ đề (qua kết quả tìm kiếm) | Linh đã mở trang SCImago và Annual Reviews ngày 28/12/2026: xác nhận Q1 năm 2017; sửa II.3 vì trang không nói về phản biện ẩn danh |
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Luận văn: soạn nháp nhận xét và đề xuất điểm cho 10 tiêu chí, nhận xét chung Bước 4 và Bước 6 (có dùng gợi ý sẵn trong repo và bản nháp H1–H3) | Linh đã chốt điểm ngày 28/12/2026 |
 | 28/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Rà soát lại Bài 1 và phần luận văn; soạn nháp tóm tắt và 5 câu hỏi vấn đáp | Linh đọc lại từng nhận xét, hỏi lại các chỗ chưa rõ (1.4, 1.5.2, 1.5.3, 1.6.4), yêu cầu sửa 1.5.2 và thêm đề xuất ở 1.5.3 |
+| 28/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Đọc chéo Bài 4: đọc bài gốc và báo cáo, đề xuất điểm chấm lại cho 12 tiêu chí và soạn nháp góp ý; đối chiếu Bảng 4 của NAFU trên arXiv | Linh xem bản tóm tắt góp ý và đồng ý với các điểm đề xuất ngày 28/12/2026 |
 
 ## 5. Nguồn đã tra ngoài repo
 
