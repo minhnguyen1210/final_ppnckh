@@ -35,7 +35,11 @@ Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (
 
 | Ngày | Công cụ | Dùng vào việc gì | Đã tự kiểm lại thế nào |
 | --- | --- | --- | --- |
-| | | | |
+| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: tóm lược bài, chỉ phần cần đọc, gợi ý ý chính cho từng tiêu chí (có dùng gợi ý sẵn trong repo) | *Linh điền* |
+| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: đối chiếu nhận xét với PDF gốc, sửa chỗ chưa khớp, bổ sung ý, biên tập và soạn LaTeX cho 39 tiêu chí và phần kết luận | *Linh điền* |
+| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: đề xuất điểm cho 29 tiêu chí từ I.6.1 đến IV; góp ý điểm I.1, I.5.2, I.5.4 | Linh đã chốt điểm ngày 28/12/2026 |
+| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: tra hạng tạp chí, quy trình phản biện, bài tổng quan cùng chủ đề (qua kết quả tìm kiếm) | Linh đã mở trang SCImago và Annual Reviews ngày 28/12/2026: xác nhận Q1 năm 2017; sửa II.3 vì trang không nói về phản biện ẩn danh |
+| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Luận văn: soạn nháp nhận xét và đề xuất điểm cho 10 tiêu chí, nhận xét chung Bước 4 và Bước 6 (có dùng gợi ý sẵn trong repo và bản nháp H1–H3) | Linh đã chốt điểm ngày 28/12/2026 |
 
 ## 5. Nguồn đã tra ngoài repo
 
@@ -43,4 +47,7 @@ Số trích dẫn, xếp hạng tạp chí, quy trình phản biện, bài báo 
 
 | Thông tin | Nguồn (link) | Ngày tra |
 | --- | --- | --- |
-| | | |
+| Hạng Q1 năm 2017, ngành Kỹ thuật y sinh, SJR 4,251 | [SCImago](https://www.scimagojr.com/journalrank.php?category=2204) | 28/12/2026 |
+| Quy trình mời viết và phản biện | [Annual Reviews](https://www.annualreviews.org/page/authors/editorial-policies) | 28/12/2026 |
+| Tổng quan của Litjens và cộng sự (2017) | [arXiv 1702.05747](https://arxiv.org/abs/1702.05747) | 27/12/2026 |
+| Tổng quan của Greenspan và cộng sự (2016) | [IUCC](https://cris.iucc.ac.il/en/publications/guest-editorial-deep-learning-in-medical-imaging-overview-and-fut/) | 27/12/2026 |
