@@ -3,29 +3,20 @@ Hoàn thành các việc dưới đây rồi chạy lại: python tools/dong_goi
 
 ## Kết quả kiểm tra
 
-**Có 7 lỗi phải sửa** (chế độ nộp bài).
+**Có 1 lỗi phải sửa** (chế độ nộp bài).
 
 | Báo cáo | Đã chấm | Điểm chung | Xếp loại |
 | --- | --- | --- | --- |
-| Bài 1, Shen | 0/39 |  |  |
+| Bài 1, Shen | 39/39 | 3,54 | Khá |
 | Bài 2, Archana | 39/39 | 2,56 | Trung bình |
 | Bài 3, OrdCon | 39/39 | 3,54 | Khá |
 | Bài 4, FedAU | 39/39 | 3,85 | Khá |
-| Luận văn | 29/39 | 2,79 | Trung bình |
+| Luận văn | 39/39 | 2,92 | Trung bình |
 
 ### Lỗi
 
-**Bài 1, Shen**
-
-- Chưa chấm tiêu chí nào.
-- Còn 13 chỗ chữ đỏ (`\candien`) phải điền ngoài bảng tiêu chí.
-- Chưa khai báo việc dùng AI (`\khaibaoai`).
-
 **Luận văn**
 
-- Còn 10/39 tiêu chí chưa chấm: 4.2, 4.3, 6.1, 6.2, 6.3, 6.4, 6.5, 7.1, 7.2, 7.3.
-- Bước chưa có nhận xét chung: 4, 6.
-- Bước chưa có nội dung cần chỉnh sửa (`viecsua`): 4, 6.
 - Còn 11 chỗ chữ đỏ (`\candien`) phải điền ngoài bảng tiêu chí.
 
 _Script chỉ kiểm tra hình thức và độ đầy đủ, không đánh giá nhận xét đúng hay sai về chuyên môn._
