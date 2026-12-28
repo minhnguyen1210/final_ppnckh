@@ -16,7 +16,7 @@
 \begin{tieuchi}{III.1}{4}[Tựa đề rõ đóng góp, hơi dài]
 \dat tựa đề \trich{From Age Estimation to Age-Invariant Face Recognition: Generalized Age Feature Extraction Using Order-Enhanced Contrastive Learning} phản ánh chính xác phạm vi hai tác vụ, bài toán cốt lõi (trích xuất đặc trưng tuổi tổng quát) và đóng góp kỹ thuật chính (học tương phản tăng cường thứ tự) \cite[tr. 1]{baibao}. Tựa đề mang tính phân biệt rõ, không trùng lặp với các bài đã công bố trước đó.
 
-\chuadat độ dài 16 từ tiếng Anh khiến tựa đề hơi dài; cấu trúc hai vế lặp lại từ \trich{Age} tới ba lần, có thể rút gọn hơn để tăng tính cô đọng \cite[tr. 1]{baibao}.
+\chuadat độ dài 15 từ tiếng Anh khiến tựa đề hơi dài; cấu trúc hai vế lặp lại từ \trich{Age} tới ba lần, có thể rút gọn hơn để tăng tính cô đọng \cite[tr. 1]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -56,7 +56,7 @@
 \begin{tieuchi}{III.3.2}{4}[Phân biệt rõ với RNC, GOL và CACon]
 \dat bài báo chỉ rõ sự khác biệt giữa OrdCon với từng nhóm công trình gần nhất: khác SimCLR [23] và SupCon [24] (tương phản cặp ảnh phân lớp), khác RNC [25] (chỉ xét khoảng cách nhãn tuyệt đối mà không xét chiều thứ tự), khác GOL [37] (chưa có khớp tâm mềm nên đẩy các cụm tuổi như nhau) và khác CACon [26] (chưa mô hình hóa tiến trình lão hóa và chỉ sinh 1 nhóm tuổi ngẫu nhiên) \cite[mục I--II, tr. 1--4; mục IV.C.2, tr. 10]{baibao}.
 
-\chuadat sự khác biệt về cơ chế trích xuất đặc trưng so với hai đối thủ đạt kết quả cao nhất ở chế độ cùng tập là MCGRL [80] và IEFP [54] chưa được đặt trong phần giới thiệu hay tổng quan ban đầu mà chỉ xuất hiện rải rác ở phần kết quả và thảo luận \cite[tr. 9, 11, 13]{baibao}.
+\chuadat MCGRL [80], đối thủ dẫn đầu MORPH II ở Setting I và II, không được giới thiệu trong phần mở đầu hay tổng quan. IEFP [54] có được mô tả ở mục II.D, nhưng khác biệt với OrdCon đến phần kết quả và thảo luận mới được phân tích \cite[tr. 4, 9, 11, 13]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -76,13 +76,11 @@
 \begin{tieuchi}{III.4}{2}[Nhiều lỗi ký hiệu và công thức toán học]
 \dat ý tưởng trực giác của học thứ tự theo vector hướng, mất mát khớp tâm mềm và cơ chế đa nhiệm kèm GRL được diễn giải dễ hiểu nhờ hình minh họa Fig. 2 và Fig. 3 \cite[mục III, tr. 4--7]{baibao}. Tác giả cũng minh bạch khi nêu phần phân tích lý thuyết về tổng quát hóa nằm ngoài phạm vi bài \cite[tr. 2]{baibao}.
 
-\chuadat phần trình bày toán học tồn tại nhiều sai sót nghiêm trọng về ký hiệu, biểu thức và thiếu phân tích độ phức tạp thuật toán:
+\chuadat phần trình bày toán học còn một số sai sót về ký hiệu, biểu thức và thiếu phân tích độ phức tạp thuật toán:
 
-\y công thức (3) ghi sai chỉ số $v_{b}^{(i,j)} = v(c_{y_{age}^{(i)}}, c_{y_{age}^{(i)}})$ (trùng hai chỉ số $i$), đồng thời hàm vector $v(\cdot, \cdot)$ ở các công thức (2)--(3) và (7)--(8) không được định nghĩa tường minh \cite[tr. 5]{baibao};
+\y hàm vector $v(\cdot, \cdot)$ ở các công thức (2)--(3) và (7)--(8) không được định nghĩa tường minh \cite[tr. 5]{baibao};
 
-\y các công thức (13)--(16) dùng nhầm ký hiệu ảnh đầu vào $x^{(i)}$ thay cho vector đặc trưng $z_{age}^{(i)}$, trộn tập tâm $\mathcal{C}$ với tập nhãn $\mathcal{A}$ khi định nghĩa $\mathcal{Z}$, công thức (15) lỗi in $\max_{yz' \in \mathcal{Z}}$, và nghiêm trọng nhất là công thức (14), (16) thiếu hàm $\log$ trước tỷ số hàm mũ khiến $\mathcal{L}_{proxy} = -\frac{1}{N}\sum \mathcal{L}_{spm}$ không bị chặn dưới \cite[tr. 6]{baibao};
-
-\y công thức (20) viết sai mẫu số thành phân thức $\frac{1}{(y_{id}^{(i)} = y_{id}^{(k)})}$ thay vì hàm chỉ thị $1_{(\cdot)}$ \cite[tr. 7]{baibao};
+\y các công thức (13), (14), (16) dùng ký hiệu ảnh đầu vào $x^{(i)}$ thay cho vector đặc trưng $z_{age}^{(i)}$, trộn tập tâm $\mathcal{C}$ với tập nhãn $\mathcal{A}$ khi định nghĩa $\mathcal{Z}$; hàm mất mát cũng thiếu $\log$ trước tỷ số hàm mũ, khác với công thức (4) và (19) trong chính bài \cite[tr. 5--7]{baibao};
 
 \y công thức (26) định nghĩa $\lambda_{grl} = \frac{2}{1 + \exp(-\gamma t)} - 1$ với $\gamma = 10$ và $t$ là số epoch sau epoch 500; thay trực tiếp $t \ge 500$ (thậm chí ngay tại $t = 1$) cho $\lambda_{grl} \approx 1{,}0000$, mâu thuẫn với mô tả tăng dần (do quên chuẩn hóa tiến độ $t \in [0, 1]$ như [27]) \cite[mục IV.B.3, tr. 8]{baibao}; bài cũng không có phân tích độ phức tạp thời gian hay bộ nhớ.
 \end{tieuchi}
