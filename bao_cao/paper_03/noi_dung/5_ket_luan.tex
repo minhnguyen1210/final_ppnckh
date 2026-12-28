@@ -6,21 +6,21 @@
 % Mỗi ý bắt đầu bằng \muc, viết câu trọn vẹn, có dẫn chứng \cite[tr. ...]{baibao}.
 % Chỉ nêu lại những điều đã đánh giá trong bảng, không đưa nhận định mới.
 % Khuyến nghị, chọn một: Chấp nhận / Sửa nhỏ / Sửa lớn / Từ chối. Bảng điểm chung đọc giá trị này.
-\newcommand\KhuyenNghi{\candien{Chọn mức khuyến nghị}}
+\newcommand\KhuyenNghi{Sửa nhỏ}
 
 \begin{ketluanchung}
-\dongtt{Nhận định chung}{\candien{Tóm lược đóng góp chính và chất lượng tổng thể của bài báo trong 2--3 câu}}
+\dongtt{Nhận định chung}{OrdCon đề xuất hướng tiếp cận có giá trị thực tiễn khi kết hợp học thứ tự trên vector hướng với mất mát khớp tâm mềm để trích xuất đặc trưng tuổi tổng quát cho cả ước lượng tuổi và AIFR \cite[tr. 1--7]{baibao}. Công trình đạt kết quả nổi bật ở đánh giá chéo bộ dữ liệu và đã đăng trên tạp chí Q1 uy tín IEEE TIFS, nhưng bản arXiv được giao vẫn còn sai sót ở công thức toán học, số liệu tóm tắt và khả năng tái lập \cite[tr. 1, 5--12]{baibao} \cite{ieee-tifs} \cite{scimago}.}
 \dongtt{Ưu điểm}{%
-  \muc \candien{Ưu điểm thứ nhất, kèm dẫn chứng}
-  \muc \candien{Ưu điểm thứ hai}
-  \muc \candien{Ưu điểm thứ ba}}
+  \muc Kết hợp hợp lý học thứ tự và khớp tâm mềm, giúp vượt trội toàn bộ phương pháp đối sánh trên cả 6 cặp chéo bộ dữ liệu ở hai tác vụ (tăng trung bình 1,87\% Rank-1 cho AIFR; giảm 1,09 MAE so với đối thủ tốt nhất từng cột và 1,28 MAE so với RNC) \cite[Table IV, VII, tr. 10--11]{baibao}.
+  \muc Thiết kế thống nhất, giải quyết đồng thời ước lượng tuổi và AIFR trên ba bộ dữ liệu chuẩn, kèm trực quan hóa không gian đặc trưng thuyết phục \cite[mục III--IV, Fig. 1, 4--6, tr. 2, 4--12]{baibao}.
+  \muc Nền tảng tài liệu tham khảo rất mạnh (95 nguồn từ các tạp chí, hội nghị hàng đầu, chỉ 1 bản arXiv và 5,26\% tự trích dẫn) và thảo luận thẳng thắn một số hạn chế kỹ thuật \cite[mục V.B, tr. 13--16]{baibao}.}
 \dongtt{Hạn chế}{%
-  \muc \candien{Hạn chế thứ nhất, kèm dẫn chứng}
-  \muc \candien{Hạn chế thứ hai}
-  \muc \candien{Hạn chế thứ ba}}
+  \muc Còn một số lỗi ký hiệu và công thức ở mục phương pháp: dùng $x^{(i)}$ thay cho $z_{age}^{(i)}$ và thiếu $\log$ ở công thức (13), (14), (16), thiếu chuẩn hóa $t$ ở công thức (26) \cite[tr. 6--8]{baibao}.
+  \muc Con số giảm MAE trung bình 1,38 ở tóm tắt không khớp với Table IV (tính lại được 1,09 hoặc 1,28), và nhận định MAE chéo tập trên MORPH II chỉ cao hơn nhẹ trái với thực tế tăng gấp 2,7--5,2 lần \cite[tr. 1, 9--10]{baibao}.
+  \muc Chưa công bố mã nguồn, thiếu độ lệch chuẩn, kiểm định thống kê, siêu tham số ($\tau$, tốc độ học), phân tích chi phí tính toán và còn mất cân bằng dữ liệu sinh từ GAN ở so sánh AIFR \cite[mục III.C, IV, tr. 7--12]{baibao}.}
 \dongtt{Đề xuất}{%
-  \muc \candien{Đề xuất cải thiện thứ nhất, gắn với hạn chế đã nêu}
-  \muc \candien{Đề xuất cải thiện thứ hai}}
-\dongtt{Giá trị tham khảo}{\candien{Nêu đối tượng phù hợp và mục đích sử dụng bài báo}}
-\dongtt{Khuyến nghị}{\textbf{\KhuyenNghi.} \candien{Nêu lý do trong 1--2 câu}}
+  \muc Định nghĩa rõ hàm $v(\cdot, \cdot)$, hiệu đính công thức (13), (14), (16), (26), sửa các lỗi thuật ngữ \trich{matrix} thành \emph{metric} và cập nhật lại số liệu giảm MAE trong tóm tắt cho khớp với Table IV \cite[tr. 1--13]{baibao}.
+  \muc Công bố mã nguồn kèm đầy đủ siêu tham số, bổ sung độ lệch chuẩn, kiểm định thống kê, dòng thử nghiệm chỉ dùng soft proxy ở Table IX, phân tích độ nhạy $\lambda, \tau, \gamma$ và báo cáo chi phí huấn luyện, suy luận \cite[tr. 8--12]{baibao}.}
+\dongtt{Giá trị tham khảo}{Tài liệu tham khảo hữu ích cho các nhà nghiên cứu về sinh trắc học khuôn mặt, ước lượng tuổi, AIFR và học biểu diễn tương phản cho dữ liệu có thứ tự, đặc biệt ở kịch bản đánh giá tổng quát hóa chéo bộ dữ liệu \cite[tr. 1--13]{baibao}.}
+\dongtt{Khuyến nghị}{\textbf{\KhuyenNghi.} Ý tưởng cốt lõi và bằng chứng cải thiện tổng quát hóa chéo bộ dữ liệu của OrdCon đủ sức thuyết phục và phù hợp tiêu chuẩn tạp chí uy tín \cite[Table IV, VII, tr. 10--11]{baibao}. Tuy nhiên, bản thảo cần chỉnh sửa chính xác các công thức toán học, số liệu tóm tắt, lỗi thuật ngữ và bổ sung minh chứng tái lập trước khi làm tài liệu chuẩn \cite[tr. 1, 5--12]{baibao}.}
 \end{ketluanchung}
