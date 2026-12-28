@@ -35,12 +35,12 @@ Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (
 
 | Ngày | Công cụ | Dùng vào việc gì | Đã tự kiểm lại thế nào |
 | --- | --- | --- | --- |
-| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: tóm lược bài, chỉ phần cần đọc, gợi ý ý chính cho từng tiêu chí (có dùng gợi ý sẵn trong repo) | *Linh điền* |
-| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: đối chiếu nhận xét với PDF gốc, sửa chỗ chưa khớp, bổ sung ý, biên tập và soạn LaTeX cho 39 tiêu chí và phần kết luận | *Linh điền* |
+| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: tóm lược bài, chỉ phần cần đọc, gợi ý ý chính cho từng tiêu chí (có dùng gợi ý sẵn trong repo) | Linh tự viết nhận xét và cho điểm từ 1.1 đến 1.5.6 |
+| 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: đối chiếu nhận xét với PDF gốc, sửa chỗ chưa khớp, bổ sung ý, biên tập và soạn LaTeX cho 39 tiêu chí và phần kết luận | Linh đọc lại bản PDF của báo cáo, so với bảng điểm của mình và yêu cầu sửa các chỗ chưa đúng ý |
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: đề xuất điểm cho 29 tiêu chí từ I.6.1 đến IV; góp ý điểm I.1, I.5.2, I.5.4 | Linh đã chốt điểm ngày 28/12/2026 |
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: tra hạng tạp chí, quy trình phản biện, bài tổng quan cùng chủ đề (qua kết quả tìm kiếm) | Linh đã mở trang SCImago và Annual Reviews ngày 28/12/2026: xác nhận Q1 năm 2017; sửa II.3 vì trang không nói về phản biện ẩn danh |
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Luận văn: soạn nháp nhận xét và đề xuất điểm cho 10 tiêu chí, nhận xét chung Bước 4 và Bước 6 (có dùng gợi ý sẵn trong repo và bản nháp H1–H3) | Linh đã chốt điểm ngày 28/12/2026 |
-| 28/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Rà soát lại Bài 1 và phần luận văn; soạn nháp tóm tắt và 5 câu hỏi vấn đáp | *Linh điền* |
+| 28/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Rà soát lại Bài 1 và phần luận văn; soạn nháp tóm tắt và 5 câu hỏi vấn đáp | Linh đọc lại từng nhận xét, hỏi lại các chỗ chưa rõ (1.4, 1.5.2, 1.5.3, 1.6.4), yêu cầu sửa 1.5.2 và thêm đề xuất ở 1.5.3 |
 
 ## 5. Nguồn đã tra ngoài repo
 
