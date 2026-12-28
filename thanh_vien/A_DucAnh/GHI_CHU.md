@@ -33,7 +33,19 @@ Tự chấm lại ít nhất 10 tiêu chí, ưu tiên chỗ được 1, 2 hoặc
 
 | Tiêu chí | Điểm của người viết | Điểm bạn chấm lại | Góp ý | Đã xử lý chưa |
 | --- | --- | --- | --- | --- |
-| | | | | |
+| 1.2 | 2 | 2 | Đồng ý mức 2/5; dẫn chứng chỉ ra bài thiếu tổng quan ở 4/5 tác vụ và bỏ sót trích dẫn Cheng (2020), Tang (2023) đã đối chiếu khớp với tr. 30, 33 của bản gốc. | Chưa |
+| 1.5.6 | 2 | 2 | Đồng ý mức 2/5; ảnh chụp Table 2 (SSIM = 7990) và Table 5 ("Impressive") cùng phân tích tổng Accuracy + Error rate = 1,0084 của Ahammad rất thuyết phục. | Chưa |
+| 2.1 | 5 | 5 | Đồng ý mức 5/5; số liệu Q1, SJR 3,010, JIF 18,8 có nguồn rõ và tách bạch hợp lý giữa uy tín tạp chí với chất lượng nội dung bài báo. | Chưa |
+| 2.2.2 | 3 | 2 | **Điểm chưa khớp lý giải:** chính lý giải mục 2.2.2 và Kết luận chung đều cảnh báo bài sai công thức cốt lõi (IoU, Dice, SSIM, NIQE, AA) và không nên dùng trực tiếp mà chưa kiểm lại nguồn gốc. Với đối tượng người mới học (2.2.1), nguy cơ học sai kiến thức nền rất cao nên chấm 2/5 khớp hơn 3/5. | Chưa |
+| 2.3 | 3 | 3 | **Thiếu một ý theo tiêu chí II.3:** báo cáo đã nêu đúng quy trình ẩn danh một chiều và tên Tổng biên tập (Derong Liu), nhưng chưa nêu lĩnh vực chuyên môn của ban biên tập tạp chí có khớp phạm vi bài hay không; nên bổ sung 1 câu ngắn để đủ ý. | Chưa |
+| 2.4 | 3 | 2 | **Điểm chưa khớp lý giải và nên bổ sung dẫn chứng nặng:** ngoài lỗi cắt chữ "blur han" (tr. 11) và bỏ trống ô Park (tr. 13), bản gốc còn mất hẳn cột `Disadvantages` ở Table 3 tiếp theo (tr. 14), trống cột `Disadvantages` ở 3 dòng cuối Table 4 (tr. 16), lỗi "direct comparisonon,," (tr. 18), cùng nhiều lỗi TLTK (chép thô `[IEEE 2020...]` ở Hussain tr. 30 và Sharma tr. 32, dấu `\` thừa ở DOI Mahajan tr. 31, ngoặc kép thừa ở hơn 10 mục). Nên cân nhắc hạ xuống 2/5. | Chưa |
+| 2.5 | 2 | 2 | Đồng ý mức 2/5; dẫn chứng lỗi thuật ngữ ("Order Static", "Weiner", "Principle Components Analysis") và lặp "et al. et al." ở tr. 7, 8, 23, 26 hoàn toàn chính xác. | Chưa |
+| 2.8.1 | 4 | 4 | Đồng ý mức 4/5 dựa trên 679 lượt Crossref và 910 lượt OpenAlex (top 1%); đánh giá khách quan khi lưu ý mặt trái rằng bài nhiều lỗi nhưng được trích dẫn rộng có thể làm lan truyền sai sót. | Chưa |
+| 3.3.1 | 1 | 1 | Đồng ý mức 1/5; kiểm lại tr. 2–3 của bản gốc đúng là toàn bộ phần Giới thiệu không có trích dẫn nào, trích dẫn đầu tiên mới xuất hiện ở tr. 8. | Chưa |
+| 3.3.2 | 1 | 1 | Đồng ý mức 1/5; phần Giới thiệu không nhắc tổng quan nào trước đó và không chỉ ra điểm khác biệt riêng. | Chưa |
+| 3.4 | 2 | 2 | Đồng ý mức 2/5; phân tích lỗi IoU, Dice, SSIM, NIQE, AA rất sắc. Có thể bổ sung thêm lỗi nhỏ: công thức MSSIM (tr. 4) ghi lệch chỉ số `SSIM(x_i, y_j)` so với chú thích `x_i, y_i` ngay bên dưới. | Chưa |
+| 3.5 | 2 | 2 | **Bổ sung dẫn chứng lệch chữ–bảng:** bên cạnh việc thiếu hình và lỗi ô bảng, nên nêu thêm độ lệch lớn giữa thân bài và bảng: `MPR-CNN` có ở Tóm tắt (tr. 1), Table 1 (tr. 10), Thảo luận (tr. 27) nhưng không được mô tả ở mục 3.1 (tr. 8–9); `Sori et al. (2021)` mang 3 tên khác nhau (`DR-Net` tr. 8, `DFT-Net` tr. 1, 10, 27, 29 và `DFD-Net` tr. 33); `Zhou` (tr. 8–9), `Mehranian` (tr. 19), `Lorenzoni` và `Bouteldja` (tr. 21) có ở phần chữ nhưng thiếu trong bảng, còn `Ashraf`, `Picon` (Table 3, tr. 13) không được mô tả ở mục 4. | Chưa |
+| IV | 5 | 5 | **Rà lại dẫn chứng quyền truy cập:** đồng ý 5/5, nhưng cần kiểm lại nhận định "tải và đọc miễn phí" dẫn bằng nguồn Crossref `[4]` (ở cả 2.8.2 và IV), vì trang 1 và trang 33 bản gốc đều ghi `exclusive licence to Springer Nature B.V.` (không phải giấy phép mở CC-BY); nếu bản đọc miễn phí lấy từ SpringerLink thì nên dẫn thẳng nguồn Springer thay vì Crossref. | Chưa |
 
 ## 4. Nhật ký dùng AI
 
@@ -44,7 +56,8 @@ Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (
 | 28/12/2026 | Gemini (Google) và gợi ý AI trong repo | Bài 3 – Thông tin bài báo và Phần IV: tra cứu xếp hạng tạp chí IEEE TIFS, quy trình phản biện, hồ sơ xuất bản và chuẩn hóa định dạng nguồn tham khảo | Mở đối chiếu trực tiếp trang IEEE SPS, kho PEARL Đại học Plymouth, arXiv, dữ liệu SCImago 2025, Crossref và OpenAlex; kiểm lại tập, trang và DOI |
 | 28/12/2026 | Gemini (Google) và gợi ý AI trong repo | Bài 3 – Phần I: tính lại chênh lệch MAE và Rank-1 ở Table IV, VII, thống kê 95 tài liệu tham khảo (năm, tự trích dẫn), đề xuất điểm và soạn nháp nhận xét | Tự mở `paper_03.pdf` đối chiếu từng số liệu ở Table I–X, kiểm lại phép tính trung bình 6 cặp chéo tập và tự quyết định điểm cho toàn bộ 15 tiêu chí |
 | 28/12/2026 | Gemini (Google) và gợi ý AI trong repo | Bài 3 – Phần II, Phần III, Kết luận và ôn vấn đáp: rà lỗi công thức (2)–(26), lỗi thuật ngữ/ngữ pháp, kiểm tuyên bố tính mới, soạn nháp nhận xét, tóm tắt và 5 câu hỏi vấn đáp | Kiểm trực tiếp từng công thức, Fig. 1–6, lỗi chữ và tài liệu [17], [18], [51] trên PDF gốc; chạy `kiem_tra.py` và biên dịch kiểm tra PDF trước khi tạo PR |
-
+| 28/12/2026 | Gemini (Google) và gợi ý AI trong repo | Luận văn – Bước 7 (7.4–7.10), `nguon_ai.tex` và `SO_PHAT_HIEN.md`: rà lỗi chính tả, mục lục, bảng/hình, kiểm tra hình thức 35 TLTK, đối chiếu hồ sơ [33] và bài FDSE 2025, đề xuất điểm và soạn nháp nhận xét | Tự mở `bao_cao_luan_van.pdf` đối chiếu từng số trang (tr. 4–10, 15, 22, 27–28, 43–70), kiểm tra PhysioNet, Goldberger (2000) và kỷ yếu Springer FDSE 2025; chạy `kiem_tra.py luan_van` |
+| 28/12/2026 | Gemini (Google) | Đọc chéo Bài 2 của Minh: đối chiếu 13 tiêu chí trong `BaoCao_Paper02.pdf` với bài báo gốc `paper_02.pdf` để rà độ khớp điểm–lý giải, lỗi bảng và trích dẫn | Tự kiểm lại từng trang dẫn chứng trên `BaoCao_Paper02.pdf` và `paper_02.pdf` (tr. 1–4, 8–19, 20–22, 27–33) trước khi chốt điểm chấm lại và góp ý |
 ## 5. Nguồn đã tra ngoài repo
 
 Số trích dẫn, xếp hạng tạp chí, quy trình phản biện, bài báo liên quan.
@@ -59,3 +72,6 @@ Số trích dẫn, xếp hạng tạp chí, quy trình phản biện, bài báo 
 | Xếp hạng SCImago 2025 của IEEE TIFS (Q1 cả 2 lĩnh vực, SJR 2,193, hạng 4/221 và 19/423, mô hình thuê bao) | https://scienceaijournal.com/journals/ieee-transactions-on-information-forensics-and-security-1556-6013 | 28/12/2026 |
 | Số trích dẫn Crossref (13 lượt) | https://api.crossref.org/works/10.1109/TIFS.2025.3597187 | 26/12/2026 |
 | Số trích dẫn OpenAlex (15 lượt) | https://api.openalex.org/works/doi:10.1109/TIFS.2025.3597187 | 26/12/2026 |
+| Hồ sơ gốc bộ dữ liệu ScientISST MOVE trên PhysioNet (kiểm mục [33] của luận văn: J. Areias Saraiva et al., DOI 10.13026/hyxq-r919) | https://physionet.org/content/scientisst-move-biosignals/ | 28/12/2026 |
+| Bài báo giới thiệu PhysioNet gốc (Goldberger et al., *Circulation*, vol. 101, pp. e215–e220, 2000 — đối chiếu lỗi trích dẫn mục [33] của luận văn) | https://doi.org/10.1161/01.CIR.101.23.e215 | 28/12/2026 |
+| Kỷ yếu hội nghị FDSE 2025 trên Springer (CCIS vol. 2709, pp. 52–66 — xác minh công bố tr. 67 của luận văn) | https://www.springerprofessional.de/future-data-and-security-engineering/51754780 | 28/12/2026 |
