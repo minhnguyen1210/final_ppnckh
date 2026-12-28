@@ -4,10 +4,10 @@ Những phần không nằm trong báo cáo LaTeX.
 
 ## 1. Tóm tắt Bài 1 để ôn vấn đáp
 
-- **Bài nói gì:**
-- **Ba điểm mạnh:**
-- **Ba điểm yếu lớn nhất:**
-- **Điểm trung bình và kết luận:**
+- **Bài nói gì:** Bài tổng quan năm 2017 của Shen, Wu và Suk về học sâu trong phân tích ảnh y khoa. Ý chính: thay vì chuyên gia tự thiết kế đặc trưng, máy tự học đặc trưng từ dữ liệu. Bài giải thích các mô hình (SAE, DBN, DBM, CNN), rồi tổng hợp ứng dụng theo 5 nhóm: đăng ký ảnh, phát hiện cấu trúc giải phẫu, phân đoạn, hỗ trợ phát hiện (CADe) và hỗ trợ chẩn đoán (CADx).
+- **Ba điểm mạnh:** (1) trình bày nền tảng học sâu có hệ thống (tr. 4–10); (2) tổng hợp ứng dụng rõ theo 5 nhóm và nêu 4 hướng phát triển cụ thể (tr. 10–22); (3) đăng ở tạp chí Q1, tài liệu cập nhật, 55/121 tài liệu thuộc năm 2015–2016.
+- **Ba điểm yếu lớn nhất:** (1) không nói cách tìm và chọn tài liệu, không so với các bài tổng quan khác (tr. 2–4); (2) không có bảng nào để so sánh các nghiên cứu (tr. 10–22); (3) nghiêng về nhóm tác giả: ít nhất 17/121 tài liệu là tự trích dẫn, Hình 4–10 đều từ công trình có tác giả tham gia (tr. 11–21).
+- **Điểm trung bình và kết luận:** 3,54/5, xếp loại Khá (phần I 3,07; II 3,79; III 3,78; IV 5,00). Khuyến nghị: sửa nhỏ, vì chỉ cần bổ sung cách chọn tài liệu và bảng so sánh, không phải đổi cấu trúc bài.
 
 ## 2. Câu hỏi vấn đáp kèm đáp án (5 câu)
 
@@ -15,11 +15,11 @@ Những phần không nằm trong báo cáo LaTeX.
 
 | # | Câu hỏi | Đáp án ngắn |
 | --- | --- | --- |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | Bài 1 không đề xuất phương pháp mới, không có thực nghiệm, vậy sao vẫn được 3,54? | Đây là bài tổng quan, nên nhóm chấm theo nghĩa tương đương: xem bài tổng hợp có hệ thống, có so sánh và có rút ra nhận định không. Bài mạnh ở phần nền tảng, cấu trúc và nơi đăng, nên phần II, III, IV đạt từ 3,78 trở lên. Bài yếu ở phương pháp tổng quan và so sánh kết quả, nên phần I chỉ 3,07. |
+| 2 | Vì sao nhóm chấm I.4 (cơ sở dữ liệu chuẩn, thực nghiệm) chỉ 2 điểm? | Với bài tổng quan, phần này xét cách tìm, chọn và so sánh các nghiên cứu. Bài không nói tìm tài liệu ở đâu, chọn theo tiêu chí nào, và không có bảng tổng hợp dữ liệu hay chỉ số đánh giá. Không chấm 1 vì bài vẫn nhắc các bộ dữ liệu chuẩn như ImageNet (tr. 3), ICPR (tr. 15), BRATS 2013 (tr. 18). |
+| 3 | Nhóm có phát hiện sai sót cụ thể nào trong Bài 1 không? | Có. Ở tr. 15, bài ghi 7.489 lát cắt CT, nhưng ba tập cộng lại là 2.413 + 656 + 4.043 = 7.112, lệch 377. Tài liệu số 38 và 50 nhiều khả năng là một bài bị liệt kê hai lần (tr. 24–25). Số lát cắt có thể đã lệch từ bài gốc, nên nhóm chỉ kết luận là số liệu trong bài không khớp. |
+| 4 | Vì sao nhóm chấm tiêu chí 6.2 của luận văn (phân tích thống kê) chỉ 2 điểm? | Mỗi kết quả chỉ là một con số từ một lần đánh giá, không có độ lệch chuẩn hay kiểm định. Nhiều chênh lệch rất nhỏ: Accuracy của SNN-T hơn Diffusion có 0,005 trên PPG-DaLiA (tr. 51), nên chưa chắc mô hình nào hơn thật. Không chấm 1 vì luận văn có tính mức giảm EER tương đối (tr. 57) và tác giả tự nêu hạn chế này (tr. 64). |
+| 5 | Trong luận văn, SNN-T hay Diffusion tốt hơn? | Tùy nhiệm vụ. Nhận dạng (người này là ai?) thì SNN-T có Accuracy cao nhất: 0,908 và 0,960. Xác thực (có đúng là người đã khai không?) thì Diffusion tốt nhất: EER 0,096 và 0,061, càng thấp càng tốt (tr. 51). Đổi lại, Diffusion chậm hơn khoảng 70,7 lần (tr. 59). Đây là kết quả của một lần đánh giá trên 14 và 16 người, nên chưa thể khái quát rộng. |
 
 ## 3. Góp ý đọc chéo: Bài 4 của Loan
 
@@ -40,6 +40,7 @@ Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: đề xuất điểm cho 29 tiêu chí từ I.6.1 đến IV; góp ý điểm I.1, I.5.2, I.5.4 | Linh đã chốt điểm ngày 28/12/2026 |
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1: tra hạng tạp chí, quy trình phản biện, bài tổng quan cùng chủ đề (qua kết quả tìm kiếm) | Linh đã mở trang SCImago và Annual Reviews ngày 28/12/2026: xác nhận Q1 năm 2017; sửa II.3 vì trang không nói về phản biện ẩn danh |
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Luận văn: soạn nháp nhận xét và đề xuất điểm cho 10 tiêu chí, nhận xét chung Bước 4 và Bước 6 (có dùng gợi ý sẵn trong repo và bản nháp H1–H3) | Linh đã chốt điểm ngày 28/12/2026 |
+| 28/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Rà soát lại Bài 1 và phần luận văn; soạn nháp tóm tắt và 5 câu hỏi vấn đáp | *Linh điền* |
 
 ## 5. Nguồn đã tra ngoài repo
 
