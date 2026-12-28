@@ -4,7 +4,7 @@
 %  NGƯỜI VIẾT: LOAN (gói D). Người khác không sửa file này.
 %
 %  VIẾT TRONG FILE NÀY:
-%    [ ] Bảng Kết luận chung, viết SAU buổi họp chốt điểm của cả nhóm
+%    [x] Bảng Kết luận chung, tổng hợp từ bảy bước đánh giá
 %
 %  Gợi ý điểm cần xem xét: thanh_vien/D_Loan/README.md
 % ============================================================================
@@ -14,18 +14,18 @@
 % Chỉ nêu lại những điều đã đánh giá trong bảng, không đưa nhận định mới.
 
 \begin{ketluanchung}
-\dongtt{Nhận định chung}{\candien{Tóm lược đóng góp chính và chất lượng tổng thể của luận văn trong 2--3 câu}}
+\dongtt{Nhận định chung}{Luận văn xây dựng khung thực nghiệm để so sánh các mô hình nhận dạng và xác thực từ tín hiệu PPG cổ tay. Kết quả trên hai bộ dữ liệu cho thấy thế mạnh khác nhau của SNN-T và Diffusion. Thiết kế chia dữ liệu trong cùng phiên ghi và việc chưa đánh giá lặp giới hạn mức độ khái quát của các kết quả \cite[tr. 27, 51, 59--64]{luanvan}.}
 \dongtt{Ưu điểm}{%
-  \muc \candien{Ưu điểm thứ nhất, kèm dẫn chứng}
-  \muc \candien{Ưu điểm thứ hai}
-  \muc \candien{Ưu điểm thứ ba}}
+  \muc Khung xử lý từ tín hiệu thô đến đánh giá tạo cơ sở so sánh 13 mô hình trên hai bộ dữ liệu công khai PPG-DaLiA và ScientISST MOVE \cite[tr. 27--31, Bảng 4.1--4.2 tr. 51]{luanvan}.
+  \muc Độ đo phân biệt rõ hai nhiệm vụ. SNN-T đạt Accuracy nhận dạng cao nhất, lần lượt 0,908 và 0,960. Diffusion đạt ROC-AUC xác thực cao nhất, lần lượt 0,967 và 0,985, với EER tương ứng 0,096 và 0,061 \cite[tr. 46--49, Bảng 4.1--4.2 tr. 51]{luanvan}.
+  \muc Luận văn đối chiếu hiệu năng xác thực với chi phí suy luận trên CPU và nêu rõ giới hạn khi áp dụng cho thiết bị đeo \cite[mục 4.3, tr. 59 và mục 5.2, tr. 64]{luanvan}.}
 \dongtt{Hạn chế}{%
-  \muc \candien{Hạn chế thứ nhất, kèm dẫn chứng}
-  \muc \candien{Hạn chế thứ hai}
-  \muc \candien{Hạn chế thứ ba}}
+  \muc Mục tiêu đã nêu, nhưng chưa có câu hỏi nghiên cứu và giả thiết kiểm định được. Các nhận định ở kết luận vì vậy khó đối chiếu với kỳ vọng đặt ra trước thực nghiệm \cite[tr. 14--15, 26, 61--63]{luanvan}.
+  \muc Thiết lập chia theo thời gian trong cùng phiên ghi chưa kiểm tra được khả năng khái quát sang phiên độc lập. Cấu hình huấn luyện cho từng mô hình còn thiếu để làm lại thí nghiệm \cite[tr. 42--46, 63--64]{luanvan}.
+  \muc Kết quả chưa được kiểm tra qua nhiều lần chạy và chưa có khoảng tin cậy hay kiểm định thống kê. Một số khẳng định trong mục 5.1 mạnh hơn mức bằng chứng hiện có \cite[Bảng 4.1--4.2 tr. 51 và tr. 62--64]{luanvan}.}
 \dongtt{Đề xuất}{%
-  \muc \candien{Đề xuất cải thiện thứ nhất, gắn với hạn chế đã nêu}
-  \muc \candien{Đề xuất cải thiện thứ hai}}
-\dongtt{Tính lặp của quy trình}{\candien{Kết quả ở bước sau có được dùng để điều chỉnh các bước trước hay không}}
-\dongtt{Giá trị tham khảo}{\candien{Nêu đối tượng phù hợp và mục đích sử dụng luận văn}}
+  \muc Phát biểu câu hỏi và giả thiết trước thực nghiệm, chọn độ đo chính cho từng nhiệm vụ và đối chiếu kết luận với từng giả thiết trong phạm vi đã kiểm tra.
+  \muc Công bố cấu hình huấn luyện và cách chia tập. Đánh giá trên phiên ghi độc lập, chạy lặp nhiều lần khởi tạo và báo độ phân tán cùng khoảng tin cậy trước khi kết luận về khác biệt giữa các mô hình.}
+\dongtt{Tính lặp của quy trình}{Luận văn dùng tập xác thực để hiệu chỉnh ngưỡng cho từng người dùng trước khi kiểm tra. Từ hạn chế quan sát được, tác giả đề xuất thu dữ liệu nhiều phiên, đánh giá khác phiên và dùng ngưỡng thích nghi. Luận văn chưa báo cáo vòng thực nghiệm tiếp theo để kiểm chứng các điều chỉnh đó \cite[mục 5.2--5.3, tr. 63--65]{luanvan}.}
+\dongtt{Giá trị tham khảo}{Sinh viên và người nghiên cứu sinh trắc học trên thiết bị đeo có thể dùng khung này để thiết kế đối chứng PPG và chọn mô hình theo yêu cầu về độ chính xác hoặc độ trễ. Kết quả dùng làm mốc cho hai bộ dữ liệu và điều kiện đánh giá đã mô tả \cite[tr. 27, 51, 59, 63--64]{luanvan}.}
 \end{ketluanchung}
