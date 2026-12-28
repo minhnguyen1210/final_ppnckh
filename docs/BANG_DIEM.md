@@ -15,7 +15,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bài 1, Shen | Linh | 0/39 |  |  |  |  |  |  |  |  |
 | Bài 2, Archana | Minh | 39/39 | 2,47 | 2,71 | 2,22 | 5,00 | **2,56** | 5,12 | Trung bình | Sửa lớn |
-| Bài 3, OrdCon | Đức Anh | 0/39 |  |  |  |  |  |  |  |  |
+| Bài 3, OrdCon | Đức Anh | 39/39 | 3,40 | 3,57 | 3,56 | 5,00 | **3,54** | 7,08 | Khá | Sửa nhỏ |
 | Bài 4, FedAU | Loan | 39/39 | 3,60 | 4,07 | 3,78 | 5,00 | **3,85** | 7,70 | Khá | Sửa nhỏ |
 
 ## Luận văn
@@ -28,8 +28,8 @@
 | 4. Xây dựng đề cương – thiết kế nghiên cứu | 2/4 | 8 | 4,00 | Khá |
 | 5. Thu thập dữ liệu | 6/6 | 16 | 2,67 | Trung bình |
 | 6. Phân tích dữ liệu | 0/5 |  |  |  |
-| 7. Giải thích kết quả và viết báo cáo cuối cùng | 0/10 |  |  |  |
-| **Chung** | **22/39** | 62 | 2,82 | Trung bình |
+| 7. Giải thích kết quả và viết báo cáo cuối cùng | 7/10 | 19 | 2,71 | Trung bình |
+| **Chung** | **29/39** | 81 | 2,79 | Trung bình |
 
 <!-- KET_THUC_TU_SINH -->
 
