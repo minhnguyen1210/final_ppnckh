@@ -11,7 +11,12 @@ Ghi mọi lỗi tìm thấy trong luận văn vào đây để không ai viết 
 
 | Mã | Tiêu chí | Vị trí (trang, mục, bảng) | Mô tả | Loại | Mức độ | Liên quan |
 | --- | --- | --- | --- | --- | --- | --- |
-| A-01 | | | | | | |
+| A-01 | 7.6 | tr. 3–10, 27–49, 67–70 | Thiếu trang Tóm tắt độc lập và Phụ lục; Chương 3 chiếm 23/56 trang nội dung chính (gồm 4 trang cho hai mô-đun tùy chọn không thực nghiệm) và Mở đầu lặp nhiều ý với Chương 1 | Hình thức | Trung bình | D (4.4, 5.2) |
+| A-02 | 7.7 | tr. 5, 56, 58 | Đánh số tiểu mục Chương 4 bị lặp (4.1 và 4.2 xuất hiện hai lần ở cả Mục lục lẫn thân bài) | Hình thức | Trung bình | C (Bước 6) |
+| A-03 | 7.7 | tr. 7–10, 52–54, 67 | Bảng 4.3, 4.4, 4.6 thực chất là biểu đồ, ma trận nhầm lẫn và đường cong ROC (Danh mục hình chỉ còn 1 hình); tiêu đề đầu trang 67 ghi nhầm "CHƯƠNG 4. MÔ HÌNH ĐỀ XUẤT VÀ THỰC NGHIỆM"; danh mục viết tắt thiếu nhiều ký hiệu (TCN, SNN, EER, FAR, FRR, SVM, GMM, PCA...) và ghi nhầm "Alx" | Hình thức | Trung bình | C (6.3) |
+| A-04 | 7.8 | tr. 5–10, 15, 22, 27–28, 33, 38, 49–67 | Nhiều lỗi chính tả, thuật ngữ và dấu thập phân: "PPG-Dialia", "tính hiệu", "quan học", "Kết luân", "Regresion", "Triple Loss", "Contrasitve", "Kariman [4]", "Tỷ lệ chấp nhận đúng (FAR)" (tr. 49), "được được accepted" (tr. 67); Chương 4 dùng dấu chấm còn Chương 5 dùng dấu phẩy | Hình thức | Trung bình | B (1.3), C (6.1) |
+| A-05 | 7.9 | tr. 68–70 | Nhiều lỗi hình thức TLTK: [15] và [18] trùng nhau; [10] sót mã LaTeX `Garc\'\ia`; [14] thiếu ngoặc kép mở; [27] ghi "and others"; [33] ghép nhầm ScientISST MOVE với tạp chí `Circulation, vol. 101, pp. e215-e220` của bài PhysioNet (Goldberger, 2000) và ghi sai tác giả đầu `A. Saraiva`; [34], [35] khác định dạng IEEE | Trích dẫn | Trung bình | B (2.5) |
+| A-06 | 7.10 | tr. 43–46, 67 | Công bố FDSE 2025 liệt kê ở tr. 67 đề cập mô hình lai CNN-LSTM nhưng 13 mô hình thực nghiệm trong luận văn không có mô hình này và không giải thích mối liên hệ giữa hai công trình | Nội dung | Trung bình | C (4.2) |
 
 ## B – Minh (1.1–1.6, 2.1–2.5)
 
