@@ -13,7 +13,18 @@
 \dongtt{Ưu điểm}{%
   \muc Tách rõ mục tiêu giữ dự đoán và quên dữ liệu \cite[tr. 2--3]{baibao}.
   \muc Cùng một khung hỗ trợ quên mẫu, lớp, client và yêu cầu từ nhiều client \cite[tr. 4--7]{baibao}.
-  \muc Báo độ chính xác kèm độ phân tán và cho thấy lợi thế về thời gian xử lý trên CIFAR10 \cite[Bảng 1--2, tr. 6--7]{baibao}.}
+  \muc Bảng 1 báo độ chính xác kèm độ phân tán trên tập cần quên và tập giữ lại. Trên CIFAR10, Bảng 2 ghi thời gian bước quên của FedAU ở bậc $10^{-3}$ giây, so với bậc $10^{3}$ giây của huấn luyện lại \cite[Bảng 1--2, tr. 6--7]{baibao}.
+  \[
+  \parbox{.98\hsize}{%
+    \centering
+    \includegraphics[width=.407\linewidth]{noi_dung/hinh_trich/bang-1-cac-moc.png}\hspace{.006\linewidth}%
+    \includegraphics[width=.177\linewidth]{noi_dung/hinh_trich/bang-1-fedau.png}\hfill
+    \includegraphics[width=.38\linewidth]{noi_dung/hinh_trich/bang-2-thoi-gian.png}\\[3pt]
+    {\small\itshape Bên trái là độ chính xác trên CIFAR10 ở ba cấp quên, trích Bảng 1 \cite[tr. 6]{baibao}.
+    Bên phải là thời gian bước quên tính bằng giây, trích Bảng 2 \cite[tr. 7]{baibao}.}
+  }
+  \]
+}
 \dongtt{Hạn chế}{%
   \muc Cần biết dữ liệu mục tiêu đủ sớm để chuẩn bị mô-đun phụ \cite[tr. 4--5]{baibao}.
   \muc Độ chính xác phản ánh đầu ra. Chưa đủ bằng chứng về ảnh hưởng còn lại trong mô hình và chi phí đầu cuối \cite[tr. 3, 5--7]{baibao}.
