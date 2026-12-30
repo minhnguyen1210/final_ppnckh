@@ -18,6 +18,10 @@
 \input{noi_dung/4_phan_III_IV}
 \input{noi_dung/6_tai_lieu_ai}
 
+% Chỉ dùng cho Bài 2: ảnh nằm giữa cột, cách đều dòng chữ phía trên và chú thích phía dưới
+\renewcommand\anhgoc[2]{\noindent\hspace*{11pt}\parbox[b]{423pt}{\centering\vspace{8pt}%
+  \includegraphics[width=412pt,height=130pt,keepaspectratio]{hinh/#1}\\[-5pt]{\itshape #2}}}
+
 % Chỉ dùng cho Bài 2: mỗi tiêu chí nằm trọn trên một trang.
 % Riêng 3.4 dài hơn một trang nên bắt đầu ở trang mới và được ngắt giữa các ý.
 \ExplSyntaxOn
