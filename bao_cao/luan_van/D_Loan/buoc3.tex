@@ -48,6 +48,14 @@ Phát biểu từng giả thiết cùng yếu tố thay đổi, biến kết qu�
 \begin{tieuchi}{3.1}{2}[Có mục tiêu, thiếu giả thiết]
 \dat mục 1.2 nêu mục tiêu so sánh các nhóm mô hình trên PPG-DaLiA và ScientISST MOVE. Mục 2.5 giải thích vì sao tác giả khảo sát khả năng dùng sai số tái tạo làm đặc trưng định danh \cite[tr. 14--15, 26]{luanvan}.
 
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/muc-tieu-thuc-nghiem.png}\\[3pt]
+  {\small\itshape Trích mục 1.2 về mục tiêu khảo sát sai số tái tạo và so sánh các nhóm mô hình trên hai bộ PPG \cite[tr. 15]{luanvan}.}
+}
+\]
+
 \chuadat hai mục này trình bày mục tiêu và khoảng trống, nhưng chưa nêu dự đoán có hướng hoặc điều kiện quan sát để bác bỏ dự đoán. Do đó khó phân biệt điều được kỳ vọng trước thực nghiệm với phần diễn giải sau khi đã có kết quả.
 
 \goiy phát biểu trước dự đoán cho từng nhiệm vụ. Ví dụ, với cùng quy trình đánh giá trên mỗi bộ dữ liệu, mô hình tái tạo có điều kiện danh tính được kỳ vọng cho ROC-AUC xác thực cao hơn cấu hình đối chứng tương ứng.
@@ -70,6 +78,14 @@ Phát biểu từng giả thiết cùng yếu tố thay đổi, biến kết qu�
 
 \chuadat luận văn có mục tiêu và độ đo, nhưng chưa phát biểu, phân loại hay ánh xạ biến cho từng giả thiết. Việc chọn độ đo chính cũng ảnh hưởng đến đánh giá H3. Trên PPG-DaLiA, SNN-T cao hơn Diffusion về Accuracy, còn Diffusion cao hơn về F1 \cite[tr. 14--15, 26, Bảng 4.1 tr. 51]{luanvan}.
 
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/bang-4-3-phan-bo-loi.png}\\[3pt]
+  {\small\itshape Trích một hàng biểu đồ của Bảng 4.3. Phân bố lỗi tái tạo của mẫu hợp lệ và mẫu của người khác minh họa cách đối chiếu H2 trên ScientISST MOVE \cite[tr. 52]{luanvan}.}
+}
+\]
+
 \goiy ghi rõ biến độc lập và phụ thuộc của từng giả thiết, quy định độ đo chính trước thực nghiệm và giữ chung bộ dữ liệu cùng cách chia tập khi so sánh.
 
 \end{tieuchi}
@@ -82,6 +98,14 @@ Phát biểu từng giả thiết cùng yếu tố thay đổi, biến kết qu�
 \dat việc đặt nhiều nhóm mô hình trên cùng một khung đánh giá tạo cơ sở để đối chiếu theo hai nhiệm vụ \cite[tr. 26, 50--51]{luanvan}.
 
 \chuadat các kết quả cũng có thể chịu ảnh hưởng của cách lấy mẫu. Mục 5.2 thừa nhận các đoạn huấn luyện và kiểm tra đến từ cùng chuỗi ghi, nên chưa rõ lợi thế quan sát được có giữ khi đánh giá ở phiên ghi độc lập \cite[tr. 63--64]{luanvan}.
+
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/chia-tap-cung-phien.png}\\[3pt]
+  {\small\itshape Trích mục 5.2 về cách chia theo thời gian trong cùng chuỗi ghi và giới hạn khi suy rộng sang phiên khác \cite[tr. 63]{luanvan}.}
+}
+\]
 
 \goiy nêu trước lý giải cạnh tranh và đối chiếu thứ hạng mô hình trên tập kiểm tra tách theo phiên với thứ hạng trong thiết lập hiện tại. Nếu dữ liệu thiếu phiên độc lập, giới hạn kết luận ở thiết lập đã kiểm tra.
 
