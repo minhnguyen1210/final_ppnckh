@@ -26,7 +26,7 @@ Báo cáo có bìa dọc, phần còn lại nằm ngang; bảng 4 cột: STT, ti
 | `\y` | Ý nhỏ bên trong, đặt ở đầu đoạn |
 | `\trich{...}` | Trích nguyên văn, tự có ngoặc kép và in nghiêng |
 | `\cite[tr. 9]{baibao}` | Dẫn vị trí, in ra [1, tr. 9] |
-| `\anhgoc{ten-anh.png}{chú thích}` | Ảnh cắt từ bài báo, để trong thư mục `hinh/` của báo cáo, đặt ở đoạn riêng. Tên file không dấu, không có `_`. Ví dụ: tiêu chí III.4 của Bài 2 |
+| `\anhgoc{ten-anh.png}{chú thích}` | Chỉ dùng cho Bài 2. Các bài khác và luận văn: xem [Chèn ảnh minh chứng](#chèn-ảnh-minh-chứng) |
 
 Mỗi đoạn tự thành một gạch đầu dòng; cách nhau bằng một dòng trống. Dòng tiêu đề nhóm (1.5, 1.6, 2.2, 2.6, 2.8) không phải viết gì, điểm tự tính.
 
@@ -56,6 +56,29 @@ Các ô chỉ có ở luận văn:
 | --- | --- | --- |
 | `\begin{nhanxet}{6}` | Nhận xét chung của bước, 1–2 câu | Dưới tên bước trong bảng đánh giá |
 | `\begin{viecsua}{6}` | Nội dung cần chỉnh sửa của bước, 1–2 câu | Bảng tổng hợp điểm |
+
+## Chèn ảnh minh chứng
+
+Để ảnh trong thư mục mình được sửa. Để ở chỗ khác, ví dụ `bao_cao/paper_03/hinh/`, thì PR bị báo lỗi. Tên file không dấu, không có `_`.
+
+| Báo cáo | Để ảnh ở | Đường dẫn trong `\includegraphics` |
+| --- | --- | --- |
+| Bài 1, 3, 4 | `bao_cao/paper_0X/noi_dung/hinh/` | `noi_dung/hinh/ten-anh.png` |
+| Luận văn | `bao_cao/luan_van/<thư mục của mình>/hinh/` | `A_DucAnh/hinh/ten-anh.png` (ví dụ của Đức Anh) |
+
+Đặt ngay dưới đoạn nhận xét mà ảnh chứng minh, chừa một dòng trống ở trên và ở dưới:
+
+```latex
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/ten-anh.png}\\[3pt]
+  {\small\itshape Trích Table IV của bài báo \cite[tr. 10]{baibao}}
+}
+\]
+```
+
+Chú thích ghi rõ trang gốc; luận văn dùng khóa `luanvan`. Ghép hai đoạn ở hai trang khác nhau thì thêm đường kẻ giữa hai ảnh để không đọc nhầm thành một đoạn: `\\[2pt]\rule{.96\linewidth}{.4pt}\\[4pt]`.
 
 ## Chỗ chưa điền
 
