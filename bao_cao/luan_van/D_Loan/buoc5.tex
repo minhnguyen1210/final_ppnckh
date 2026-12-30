@@ -51,6 +51,14 @@ Thêm bảng phiên bản dữ liệu, số mẫu ở từng tập và cấu hì
 \begin{tieuchi}{5.1}{4}[Nguồn phù hợp, cần ghi phiên bản]
 \dat PPG-DaLiA và ScientISST MOVE đều cung cấp tín hiệu cổ tay ở 64 Hz. Luận văn nêu thiết bị, điều kiện vận động, số người tham gia và lý do chọn PPG ở cổ tay. Mô tả số người và nguồn tín hiệu phù hợp với hồ sơ công bố dữ liệu \cite[tr. 28--31, 34]{luanvan}\cite{D-dalia,D-move}.
 
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/hai-bo-du-lieu-ppg.png}\\[3pt]
+  {\small\itshape Trích mục 3.1.1, nơi tác giả xác định hai bộ dữ liệu dùng để thực nghiệm \cite[tr. 28]{luanvan}.}
+}
+\]
+
 \chuadat hai bộ vốn được thu cho nghiên cứu sinh lý hoặc hoạt động, nên khả năng đại diện cho sinh trắc học có giới hạn. Luận văn thừa nhận quy mô nhỏ ở mục 5.2, nhưng phần mô tả thực nghiệm chưa ghi rõ phiên bản tệp và danh mục phiên dùng để tái lập \cite[tr. 28--31, 63]{luanvan}.
 
 \goiy ghi mã hoặc DOI phiên bản dữ liệu, kênh được lấy, danh mục phiên đã dùng và các điều kiện đo chưa được bao phủ.
@@ -63,6 +71,14 @@ Thêm bảng phiên bản dữ liệu, số mẫu ở từng tập và cấu hì
 % Căn cứ: Bài 2 – Bước 5 (slide tr. 65–66)
 \begin{tieuchi}{5.2}{2}[Thiếu cấu hình để thực nghiệm lại]
 \dat trong phạm vi báo cáo này, dữ liệu thực nghiệm do tác giả tạo là kết quả huấn luyện và đánh giá trên hai nguồn thứ cấp. Mục 3.1.7 mô tả các nhóm mô hình và mục 4.3 báo số tham số, phép tính và độ trễ suy luận \cite[tr. 42--46, 59]{luanvan}.
+
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.82\linewidth,height=145pt,keepaspectratio]{D_Loan/hinh/bang-4-5-chi-phi.png}\\[3pt]
+  {\small\itshape Bảng 4.5 của luận văn báo chi phí tính toán và độ trễ suy luận của Diffusion và SNN-T \cite[tr. 53]{luanvan}.}
+}
+\]
 
 \chuadat phần thực nghiệm chưa cung cấp bộ cấu hình đủ để huấn luyện lại, chẳng hạn số epoch, tốc độ học, kích thước lô và seed tương ứng cho từng mô hình. Tác giả cũng nêu chưa có đánh giá lặp qua nhiều lần khởi tạo \cite[tr. 42--46, 63--64]{luanvan}.
 
@@ -77,6 +93,15 @@ Thêm bảng phiên bản dữ liệu, số mẫu ở từng tập và cấu hì
 \begin{tieuchi}{5.3}{3}[Có cách chia, thiếu số lượng]
 \dat do dữ liệu thu thập bị thiếu, tác giả loại dữ liệu của đối tượng ID06 (PPG-DaLiA) và 93JD (ScientISST MOVE) khỏi huấn luyện và đánh giá. Hai bộ còn lần lượt 14 và 16 người. Mục 5.2 cho biết tập huấn luyện và kiểm tra được chia theo thứ tự thời gian, có tập xác thực để hiệu chỉnh ngưỡng theo người \cite[tr. 29--30, 63--64]{luanvan}.
 
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/loai-id06.png}\\[8pt]
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/loai-93jd.png}\\[3pt]
+  {\small\itshape Trích lý do loại dữ liệu của ID06 ở trên và 93JD ở dưới. Tác giả loại hai đối tượng khỏi huấn luyện và đánh giá do dữ liệu thu thập bị thiếu \cite[tr. 29--30]{luanvan}.}
+}
+\]
+
 \chuadat phần phương pháp chưa mô tả cách tạo tập xác thực, tỷ lệ hoặc số cửa sổ của từng tập và mốc cắt giữa các đoạn. Quy mô người dùng nhỏ và các đoạn ở cùng phiên ghi hạn chế khả năng suy rộng \cite[tr. 37--38, 63--64]{luanvan}.
 
 \goiy công bố bảng số người, phiên và cửa sổ theo từng tập. Nêu cách hiệu chỉnh ngưỡng và cách kiểm tra trên một phiên độc lập khi dữ liệu phù hợp.
@@ -89,6 +114,14 @@ Thêm bảng phiên bản dữ liệu, số mẫu ở từng tập và cấu hì
 % Căn cứ: Bài 4 – PPNC (slide tr. 106–109)
 \begin{tieuchi}{5.4}{3}[Có lý giải, thiếu khảo sát tham số]
 \dat luận văn giải thích chọn Butterworth thông dải và cửa sổ 8 giây để có đủ chu kỳ tim. Mô tả có thể kiểm tra được ở bước phân đoạn: 8 giây tại 64 Hz bằng 512 mẫu, với bước trượt 2 giây bằng 128 mẫu \cite[tr. 34--38]{luanvan}.
+
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/tham-so-cua-so.png}\\[3pt]
+  {\small\itshape Trích mục 3.1.4 về số điểm dữ liệu mỗi cửa sổ, phần chồng lấn và bước trượt \cite[tr. 37]{luanvan}.}
+}
+\]
 
 \chuadat lý giải hai dải $0{,}1$--$10$ Hz và $0{,}35$--$20$ Hz chủ yếu là định tính. Cả hai bộ đều có chuyển động nhưng chưa có phép so sánh áp cùng dải để kiểm tra lợi ích. Mục lọc cũng chưa nêu bậc lọc hoặc cách xử lý pha \cite[tr. 33--35]{luanvan}.
 
@@ -105,6 +138,15 @@ Thêm bảng phiên bản dữ liệu, số mẫu ở từng tập và cấu hì
 
 \chuadat Hình 3.1 cho thấy chuẩn hóa và phân đoạn trước khối chia tập, trong khi mục 3.1.4 mô tả phân đoạn riêng sau khi chia. Công thức (3.1)--(3.4) mô tả trung bình và độ lệch chuẩn của một đoạn, còn lời văn nói ước lượng từ tập huấn luyện. Hai điểm chưa nhất quán khiến cách kiểm soát rò rỉ chưa xác minh được từ tài liệu \cite[tr. 27, 36--38]{luanvan}.
 
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/hinh-3-1-thu-tu.png}\\[8pt]
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/phan-doan-rieng-tung-tap.png}\\[3pt]
+  {\small\itshape Trên là phần tiền xử lý và chia tập trong Hình 3.1. Dưới là đoạn ở mục 3.1.4 nói cửa sổ trượt được áp dụng độc lập trên từng tập \cite[tr. 27, 37]{luanvan}.}
+}
+\]
+
 \goiy xác định đơn vị ước lượng Z-score, cập nhật hình theo trình tự thực tế, công bố mốc chia và kiểm tra không có cửa sổ vượt ranh giới giữa các tập.
 
 \end{tieuchi}
@@ -115,6 +157,14 @@ Thêm bảng phiên bản dữ liệu, số mẫu ở từng tập và cấu hì
 % Căn cứ: Bài 1 – đạo đức khoa học (slide tr. 5)
 \begin{tieuchi}{5.6}{2}[Có nhắc quyền riêng tư, thiếu hồ sơ]
 \dat luận văn ghi bước ẩn danh khi giới thiệu ScientISST MOVE và nêu hướng bảo vệ mẫu sinh trắc, giảm dữ liệu lưu trữ trong phần phát triển \cite[tr. 30, 66]{luanvan}.
+
+\[
+\parbox{.96\hsize}{%
+  \centering
+  \includegraphics[width=.96\linewidth]{D_Loan/hinh/an-danh-scientisst.png}\\[3pt]
+  {\small\itshape Trích mục 3.1.1.2, phần mô tả đồng bộ và ẩn danh dữ liệu của ScientISST MOVE \cite[tr. 30]{luanvan}.}
+}
+\]
 
 \chuadat luận văn chưa ghi điều khoản cấp phép của hai bộ và chưa mô tả cách xử lý mẫu trong phạm vi thực nghiệm. Hồ sơ UCI và PhysioNet công bố CC BY 4.0. PhysioNet còn mô tả đồng thuận cho việc chia sẻ ẩn danh phục vụ nghiên cứu. Đó là thông tin của nguồn dữ liệu cần được dẫn rõ trong luận văn \cite[tr. 28--31, 66]{luanvan}\cite{D-dalia,D-move}.
 
