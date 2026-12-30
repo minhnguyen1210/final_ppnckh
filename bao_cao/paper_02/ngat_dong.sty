@@ -1,0 +1,126 @@
+%% ============================================================
+%%  ngat_dong.sty: chỉ dùng cho báo cáo Bài 2
+%%  Nội dung bảng đánh giá được ngắt trang theo từng dòng để không để trống cuối trang.
+%%  Không để lẻ một dòng ở đầu hay cuối trang; ô đánh giá không bị tách;
+%%  ảnh đi cùng ít nhất hai dòng lời phía trên.
+%% ============================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{ngat_dong}[2026/12/30 Ngat trang theo dong cho Bai 2]
+
+% ảnh nằm giữa cột, cách đều dòng chữ phía trên và chú thích phía dưới
+\renewcommand\anhgoc[2]{\bh@tep{#1}\noindent\hspace*{11pt}\parbox[b]{423pt}{\centering\vspace{8pt}%
+  \includegraphics[width=\bh@co{#1}\dimexpr412pt\relax,height=\bh@co{#1}\dimexpr130pt\relax,keepaspectratio]{hinh/#1}\\[-5pt]{\itshape #2}}}
+\newcommand\bh@co[1]{\@ifundefined{bh@co@#1}{1}{\@nameuse{bh@co@#1}}}
+\newcommand\CoAnh[2]{\@namedef{bh@co@#1}{#2}}% \CoAnh{tên file}{tỷ lệ}: thu nhỏ một ảnh
+\newcommand\AnhSangTrang[1]{\bh@sangtrang{#1}}% các ảnh được phép nằm đầu trang sau
+\newcommand\TieuChiTrangMoi[1]{\bh@trangmoi{#1}}% các tiêu chí luôn bắt đầu ở trang mới
+
+\ExplSyntaxOn
+\tl_new:N \g_bh_tep_tl             % ảnh đầu tiên trong đoạn đang xét
+\clist_new:N \g_bh_sangtrang_clist
+\clist_new:N \g_bh_trangmoi_clist
+\cs_generate_variant:Nn \clist_if_in:NnF {NVF}
+\cs_new_protected:cpn {bh@tep} #1 { \tl_if_empty:NT \g_bh_tep_tl { \tl_gset:Nn \g_bh_tep_tl {#1} } }
+\cs_new_protected:cpn {bh@sangtrang} #1 { \clist_gset:Nn \g_bh_sangtrang_clist {#1} }
+\cs_new_protected:cpn {bh@trangmoi} #1 { \clist_gset:Nn \g_bh_trangmoi_clist {#1} }
+\int_new:N \g_bh_so_int            % số dòng đã lưu
+\int_new:N \l_bh_chu_int           % số dòng chữ của đoạn đang xét
+\bool_new:N \l_bh_noi_bool
+\dim_new:N \l_bh_diem_dim          % chiều cao ô đánh giá
+\dim_new:N \l_bh_cao_dim           % chiều cao đã xếp của tiêu chí
+\dim_new:N \g_bh_dong_dim          % khoảng cách dòng
+\seq_new:N \g_bh_dong_seq
+\seq_new:N \l_bh_ten_seq
+\seq_new:N \l_bh_lygiai_seq
+\seq_new:N \l_bh_cam_seq           % dòng không được ngắt trang ngay sau
+\seq_new:N \l_bh_anh_seq           % dòng chữ cuối, ngay trước ảnh
+\box_new:N \l_bh_tam_box
+\cs_new:Npn \bh_hop:n #1 { g_bh_#1_box }
+\cs_new:Npn \bh_cao:n #1 { \box_ht:c{\bh_hop:n{#1}}+\box_dp:c{\bh_hop:n{#1}} }
+\cs_new:Npn \bh_anh_p:n #1 { \dim_compare_p:nNn {\bh_cao:n{#1}} > {40pt} }
+\cs_new_protected:Npn \bh_bocach: { % bỏ khoảng cách và điểm ngắt giữa hai dòng
+  \int_case:nnT {\lastnodetype} { {11}{\unskip} {12}{\unkern} {13}{\unpenalty} } { \bh_bocach: } }
+% dựng một đoạn có bề rộng #1 rồi tháo thành từng dòng, giữ nguyên độ thụt của mỗi dòng
+\cs_new_protected:Npn \bh_thao:nn #1#2 {
+  \seq_gclear:N \g_bh_dong_seq \tl_gclear:N \g_bh_tep_tl
+  \vbox_set:Nn \l_bh_tam_box {
+    \hsize#1 \linewidth\hsize \GianDongBang \sloppy \parindent0pt \parskip0pt #2 \par
+    \dim_gset:Nn \g_bh_dong_dim {\baselineskip}
+    \bh_bocach:
+    \int_while_do:nNnn \lastnodetype = 1 {
+      \setbox\l_tmpa_box\lastbox
+      \int_gincr:N \g_bh_so_int
+      \box_new:c {\bh_hop:n{\int_use:N\g_bh_so_int}}
+      \hbox_gset:cn {\bh_hop:n{\int_use:N\g_bh_so_int}} { \kern\dim_eval:n{\hsize-\box_wd:N\l_tmpa_box}\box_use:N\l_tmpa_box }
+      \seq_gput_left:Nx \g_bh_dong_seq { \int_use:N\g_bh_so_int }
+      \bh_bocach:
+    }
+    \int_compare:nNnF \lastnodetype = {-1} { \errmessage{Con~sot~dong~khi~tach~doan~van} }
+  }
+}
+\cs_new_protected:Npn \bh_dong:n #1 { \leavevmode\box_use:c{\bh_hop:n{#1}} }
+\cs_new_protected:Npn \bh_diem:n #1 { % ô đánh giá tràn xuống các dòng dưới, không kéo cao dòng đầu
+  \vbox_set_top:Nn \l_bh_tam_box { \hsize\c_tb_rongdg_dim \GianDongBang \Centering \parindent0pt #1 \par }
+  \box_set_dp:Nn \l_bh_tam_box {0pt} \leavevmode\box_use:N\l_bh_tam_box }
+\cs_new_protected:Npn \bh_canhanh:nn #1#2 { % các dòng tên #1 nằm ngang ảnh #2
+  \leavevmode\vbox_to_ht:nn {\box_ht:c{\bh_hop:n{#2}}}
+    { \offinterlineskip \clist_map_inline:nn {#1} { \hbox:n { \box_use:c{\bh_hop:n{##1}}\vrule width0pt~height.7\g_bh_dong_dim depth.3\g_bh_dong_dim } } \vss } }
+\cs_set_protected:Npn \tb_dong_tc:nnn #1#2#3 {
+  \clist_if_in:NnT \g_bh_trangmoi_clist {#1} { \nhom_them_tl:n {\newpage} }
+  \nhom_tach:Nn \g_nhom_lygiai_prop {#1} \tb_themcham:
+  \tl_set:Nx \l_tmpa_tl { \tb_danhgia:n {#1} }
+  \vbox_set:Nn \l_bh_tam_box { \hsize\c_tb_rongdg_dim \GianDongBang \Centering \parindent0pt \l_tmpa_tl \par }
+  \dim_set:Nn \l_bh_diem_dim { \box_ht:N\l_bh_tam_box+\box_dp:N\l_bh_tam_box }
+  \bh_thao:nn {\g_nhom_rongten_dim} {\RaggedRight\parindent0pt #3}
+  \seq_set_eq:NN \l_bh_ten_seq \g_bh_dong_seq
+  \seq_clear:N \l_bh_lygiai_seq \seq_clear:N \l_bh_cam_seq \seq_clear:N \l_bh_anh_seq
+  \bool_set_false:N \l_bh_noi_bool
+  \seq_map_inline:Nn \l_nhom_doan_seq {
+    \bh_thao:nn {\g_nhom_ronglg_dim} {\justifying\parindent0pt ##1}
+    % ảnh đứng riêng, và gạch đầu dòng phụ thứ nhất, đi liền đoạn trước
+    \bool_lazy_or:nnT { \tl_if_head_eq_meaning_p:nN {##1} \anhgoc }
+      { \bool_lazy_and_p:nn {\l_bh_noi_bool} { \tl_if_head_eq_meaning_p:nN {##1} \y } }
+      { \seq_put_right:Nx \l_bh_cam_seq { \seq_item:Nn \l_bh_lygiai_seq {-1} } }
+    \bool_set:Nn \l_bh_noi_bool { \tl_if_head_eq_meaning_p:nN {##1} \nhan }
+    \int_zero:N \l_bh_chu_int
+    \seq_map_inline:Nn \g_bh_dong_seq { \bool_if:nF { \bh_anh_p:n{####1} } { \int_incr:N \l_bh_chu_int } }
+    \int_zero:N \l_tmpa_int
+    \seq_map_inline:Nn \g_bh_dong_seq {
+      \int_incr:N \l_tmpa_int
+      \int_compare:nNnTF \l_tmpa_int < \l_bh_chu_int
+        { \bool_lazy_or:nnT { \int_compare_p:nNn \l_tmpa_int = 1 } { \int_compare_p:nNn \l_tmpa_int = {\l_bh_chu_int-1} }
+          { \seq_put_right:Nn \l_bh_cam_seq {####1} } }
+        { \int_compare:nNnT \l_tmpa_int < {\seq_count:N\g_bh_dong_seq}
+          { \int_compare:nNnTF \l_tmpa_int = \l_bh_chu_int { \clist_if_in:NVF \g_bh_sangtrang_clist \g_bh_tep_tl { \seq_put_right:Nn \l_bh_anh_seq {####1} } } { \seq_put_right:Nn \l_bh_cam_seq {####1} } } }
+    }
+    \seq_concat:NNN \l_bh_lygiai_seq \l_bh_lygiai_seq \g_bh_dong_seq
+  }
+  \dim_zero:N \l_bh_cao_dim
+  \seq_map_inline:Nn \l_bh_lygiai_seq {
+    % cột tên: mỗi dòng chữ một dòng tên; cạnh ảnh thì xếp vừa chiều cao ảnh
+    \clist_clear:N \l_tmpa_clist
+    \bool_if:nTF { \bh_anh_p:n{##1} } { \int_set:Nn \l_tmpb_int { \fp_to_int:n{floor(\dim_to_fp:n{\bh_cao:n{##1}}/\dim_to_fp:n{\g_bh_dong_dim})} } } { \int_set:Nn \l_tmpb_int {1} }
+    \int_step_inline:nn {\l_tmpb_int} { \seq_pop_left:NNT \l_bh_ten_seq \l_tmpb_tl { \clist_put_right:NV \l_tmpa_clist \l_tmpb_tl } }
+    \dim_compare:nNnT \l_bh_cao_dim = {0pt} { \nhom_them_tl:n {#2} }
+    \nhom_them_tl:n {&}
+    \clist_if_empty:NF \l_tmpa_clist {
+      \bool_if:nTF { \bh_anh_p:n{##1} }
+        { \nhom_them_tl:x { \exp_not:N\bh_canhanh:nn {\l_tmpa_clist} {##1} } } { \nhom_them_tl:x { \exp_not:N\bh_dong:n {\l_tmpa_clist} } } }
+    \nhom_them_tl:n { & \bh_dong:n{##1} & }
+    \dim_compare:nNnT \l_bh_cao_dim = {0pt} { \nhom_them_tl:x { \exp_not:N\bh_diem:n { \tb_danhgia:n {#1} } } }
+    \nhom_them_tl:n { \tabularnewline }
+    \dim_add:Nn \l_bh_cao_dim { \dim_max:nn {\g_bh_dong_dim} {\bh_cao:n{##1}} }
+    \bool_set:Nn \l_bh_noi_bool { \dim_compare_p:nNn \l_bh_cao_dim < {\l_bh_diem_dim-4pt} }
+    \int_compare:nNnT {\seq_count:N\l_bh_ten_seq} = 1 { \bool_set_true:N \l_bh_noi_bool }
+    \seq_if_in:NnT \l_bh_cam_seq {##1} { \bool_set_true:N \l_bh_noi_bool }
+    % ảnh đi cùng hai dòng lời phía trên, trừ khi hai dòng đó còn nằm ngang ô đánh giá hoặc ảnh có trong \AnhSangTrang
+    \seq_if_in:NnT \l_bh_anh_seq {##1}
+      { \dim_compare:nNnF {\l_bh_cao_dim-2\g_bh_dong_dim} < {\l_bh_diem_dim-4pt} { \bool_set_true:N \l_bh_noi_bool } }
+    \bool_if:NT \l_bh_noi_bool { \nhom_them_tl:n { \noalign{\nobreak} } }
+  }
+  % tên dài hơn phần lý giải
+  \seq_map_inline:Nn \l_bh_ten_seq { \nhom_them_tl:n { \noalign{\nobreak} & \bh_dong:n{##1} && \tabularnewline } \dim_add:Nn \l_bh_cao_dim {\g_bh_dong_dim} }
+  \nhom_them_tl:n { \hline }
+}
+\ExplSyntaxOff
+\endinput
