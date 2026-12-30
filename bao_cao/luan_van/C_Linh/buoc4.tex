@@ -49,12 +49,20 @@ Bổ sung công thức hàm mất mát, cách tính lỗi tái tạo và tham s�
 \dat
 Bảng 3.1 liệt kê đủ các mô hình, xếp theo nhóm và ghi rõ mỗi mô hình dùng cho nhận dạng, xác thực hay cả hai \cite[tr. 43--46]{luanvan}.
 
-Một số mô hình học sâu có thông tin kiến trúc cụ thể: TCN gồm năm khối residual với hệ số dilation 1, 2, 4, 8, 16 và embedding 128 chiều \cite[tr. 44]{luanvan}; Diffusion dùng 1D residual U-Net, đưa danh tính vào qua identity embedding, FiLM và cross-attention \cite[tr. 46]{luanvan}.
+Một số mô hình học sâu có thông tin kiến trúc cụ thể: TCN gồm \trich{năm khối residual có hệ số dilation lần lượt là 1, 2, 4, 8 và 16} và embedding 128 chiều \cite[tr. 44]{luanvan}; Diffusion dùng 1D residual U-Net, đưa danh tính vào qua identity embedding, FiLM và cross-attention \cite[tr. 46]{luanvan}.
 
 \chuadat
 các mô hình học máy chỉ được ghi tên hàm của thư viện scikit-learn, không nêu tham số như số láng giềng của KNN hay hàm nhân của SVM \cite[tr. 43--45]{luanvan}.
 
-Luận văn không đưa công thức của Triplet Loss, Contrastive Loss và lỗi tái tạo. Cơ chế của Triplet Loss chỉ được giải thích bằng lời ở phần thảo luận \cite[tr. 55--56]{luanvan}. Đây là thiếu sót đáng kể vì lỗi tái tạo là cơ sở của phương pháp được đề xuất.
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{hinh/bang-3-1-hoc-may.png}\\[3pt]
+  {\small\itshape Trích một phần Bảng 3.1: hai mô hình học máy \cite[tr. 43]{luanvan}}
+}
+\]
+
+Luận văn không đưa công thức của Triplet Loss, Contrastive Loss và lỗi tái tạo. Cơ chế của Triplet Loss chỉ được giải thích bằng lời ở phần thảo luận, ví dụ \trich{đẩy mẫu Negative ra xa theo một khoảng biên} \cite[tr. 55--56]{luanvan}. Đây là thiếu sót đáng kể vì lỗi tái tạo là cơ sở của phương pháp được đề xuất.
 
 \goiy
 bổ sung công thức các hàm mất mát và lỗi tái tạo, sơ đồ kiến trúc của mô hình Diffusion, và một bảng tham số cho tất cả mô hình.
@@ -66,14 +74,22 @@ bổ sung công thức các hàm mất mát và lỗi tái tạo, sơ đồ ki�
 % Căn cứ: Bài 4 – PPNC (slide tr. 106–109); Bài 5 – 5.2 (slide tr. 129–165)
 \begin{tieuchi}{4.3}{3}[Cùng quy trình, mô hình cơ sở bị bất lợi]
 \dat
-theo mục 5.1 của luận văn, các mô hình được đặt trong cùng một quy trình: lọc Butterworth, chuẩn hóa Z-score theo thống kê của tập huấn luyện, chia cửa sổ 8 giây chồng lấp 6 giây \cite[tr. 61]{luanvan}. Tất cả được đánh giá trên cùng hai bộ dữ liệu với cùng độ đo cho từng nhiệm vụ \cite[Bảng 4.1, 4.2]{luanvan}.
+mục 5.1 của luận văn viết \trich{các phương pháp được triển khai trong cùng một quy trình}, gồm lọc Butterworth, chuẩn hóa Z-score theo thống kê của tập huấn luyện, chia cửa sổ 8 giây chồng lấp 6 giây \cite[tr. 61]{luanvan}. Tất cả được đánh giá trên cùng hai bộ dữ liệu với cùng độ đo cho từng nhiệm vụ \cite[Bảng 4.1, 4.2]{luanvan}.
 
 Mô hình đề xuất được so với nhiều nhóm phương pháp, trong đó có mô hình cạnh tranh mạnh là SNN-T, không chỉ so với các mô hình yếu.
 
 \chuadat
 các mô hình học máy được huấn luyện trực tiếp trên tín hiệu đã phân đoạn, không qua bước trích xuất đặc trưng \cite[tr. 42]{luanvan}. Kết quả vì vậy rất thấp: LR chỉ đạt Accuracy 0,104 trên PPG-DaLiA, trong khi mức ngẫu nhiên là 0,071 \cite[tr. 55]{luanvan}; các mô hình một lớp có AUC từ 0,507 đến 0,628 \cite[Bảng 4.1, 4.2]{luanvan}.
 
-Chính luận văn dẫn một nghiên cứu cho thấy dùng biểu diễn đã học giúp cải thiện kết quả so với dùng tín hiệu gốc \cite[tr. 42]{luanvan}. Do đó, khoảng cách lớn giữa học sâu và học máy có thể một phần đến từ dữ liệu đầu vào, không chỉ từ mô hình.
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{hinh/khong-trich-dac-trung.png}\\[3pt]
+  {\small\itshape Trích đoạn về bước trích xuất đặc trưng \cite[tr. 42]{luanvan}; khung đỏ do nhóm thêm}
+}
+\]
+
+Chính luận văn dẫn một nghiên cứu cho thấy \trich{việc sử dụng biểu diễn học được giúp cải thiện hiệu năng so với việc sử dụng trực tiếp tín hiệu gốc} \cite[tr. 42]{luanvan}. Do đó, khoảng cách lớn giữa học sâu và học máy có thể một phần đến từ dữ liệu đầu vào, không chỉ từ mô hình.
 
 \goiy
 chạy thêm các mô hình học máy trên đặc trưng hình thái, tần số hoặc trên embedding đã học; đồng thời nêu rõ cách chọn tham số cho từng mô hình.
