@@ -93,11 +93,6 @@
   }
   \seq_set_eq:NN \l_nhom_doan_seq \l_nhom_loc_seq
 }
-% \GiuTronTieuChi{mã, mã}: mỗi tiêu chí nằm trọn trên một trang; các mã liệt kê dài hơn một trang
-% nên được ngắt giữa các ý và bắt đầu ở trang mới. Không gọi lệnh này thì bảng ngắt trang tự do.
-\bool_new:N \g_tb_giutron_bool
-\clist_new:N \g_tb_duocngat_clist
-\NewDocumentCommand \GiuTronTieuChi {m} { \bool_gset_true:N \g_tb_giutron_bool \clist_gset:Nn \g_tb_duocngat_clist {#1} }
 \cs_new_protected:Npn \tb_dong_tc:nnn #1#2#3 { % mã, STT, tên
   \nhom_tach:Nn \g_nhom_lygiai_prop {#1}
   \seq_if_empty:NTF \l_nhom_doan_seq { \seq_put_right:Nn \l_nhom_doan_seq { \tb_chuaco:n {#1} } } { \tb_themcham: }
@@ -105,11 +100,6 @@
   \vbox_set:Nn \l_tb_dg_box { \hsize\c_tb_rongdg_dim \GianDongBang \Centering \parindent0pt \l_tmpa_tl \par }
   \dim_set:Nn \l_nhom_caotoithieu_dim { \box_ht:N\l_tb_dg_box+\box_dp:N\l_tb_dg_box }
   \nhom_gop:x { \exp_not:n {#3} }
-  \bool_set_false:N \l_tmpa_bool
-  \bool_if:NT \g_tb_giutron_bool {
-    \clist_if_in:NnTF \g_tb_duocngat_clist {#1}
-      { \nhom_them_tl:n { \newpage } } { \bool_set_true:N \l_tmpa_bool }
-  }
   \int_zero:N \l_nhom_so_int
   \seq_map_inline:Nn \l_nhom_doan_seq {
     \int_incr:N \l_nhom_so_int
@@ -117,8 +107,6 @@
       { \nhom_them_tl:n {#2 & #3 & ##1 &} \nhom_them_tl:x { \tb_danhgia:n {#1} } }
       { \nhom_them_tl:n { && ##1 & } }
     \nhom_them_tl:n { \tabularnewline }
-    \bool_lazy_and:nnT { \l_tmpa_bool } { \int_compare_p:nNn \l_nhom_so_int < { \seq_count:N \l_nhom_doan_seq } }
-      { \nhom_them_tl:n { \noalign{\nobreak} } }
   }
   \nhom_them_tl:n { \hline }
 }

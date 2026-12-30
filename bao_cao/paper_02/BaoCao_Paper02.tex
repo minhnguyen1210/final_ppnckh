@@ -18,8 +18,21 @@
 \input{noi_dung/4_phan_III_IV}
 \input{noi_dung/6_tai_lieu_ai}
 
-% Mỗi tiêu chí nằm trọn trên một trang; 3.4 dài hơn một trang nên được ngắt giữa các ý
-\GiuTronTieuChi{III.4}
+% Chỉ dùng cho Bài 2: mỗi tiêu chí nằm trọn trên một trang.
+% Riêng 3.4 dài hơn một trang nên bắt đầu ở trang mới và được ngắt giữa các ý.
+\ExplSyntaxOn
+\tl_new:N \l_baihai_bang_tl
+\cs_new_eq:NN \baihai_dong_goc:nnn \tb_dong_tc:nnn
+\cs_set_protected:Npn \tb_dong_tc:nnn #1#2#3 {
+  \tl_set_eq:NN \l_baihai_bang_tl \l_nhom_bang_tl
+  \tl_clear:N \l_nhom_bang_tl
+  \baihai_dong_goc:nnn {#1}{#2}{#3}
+  \str_if_eq:nnTF {#1}{III.4}
+    { \tl_put_left:Nn \l_nhom_bang_tl { \newpage } }
+    { \tl_replace_all:Nnn \l_nhom_bang_tl { \tabularnewline } { \tabularnewline\noalign{\nobreak} } }
+  \tl_put_left:NV \l_nhom_bang_tl \l_baihai_bang_tl
+}
+\ExplSyntaxOff
 
 \begin{document}
 \BaoCaoBaiBao{Deep learning models for digital image processing: a~review}
