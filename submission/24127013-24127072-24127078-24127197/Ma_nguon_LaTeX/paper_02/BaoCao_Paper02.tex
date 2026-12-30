@@ -2,6 +2,7 @@
 \documentclass[a4paper]{article}
 \makeatletter\def\input@path{{../chung/}}\makeatother
 \usepackage{bai_bao}
+\usepackage{ngat_dong}
 \input{thong_tin_chung}
 \input{tieu_chi_bai_bao}
 \hypersetup{pdftitle={Báo cáo đánh giá bài báo khoa học – Bài 2}}
@@ -11,22 +12,12 @@
 \input{noi_dung/4_phan_III_IV}
 \input{noi_dung/6_tai_lieu_ai}
 
-\renewcommand\anhgoc[2]{\noindent\hspace*{11pt}\parbox[b]{423pt}{\centering\vspace{8pt}%
-  \includegraphics[width=412pt,height=130pt,keepaspectratio]{hinh/#1}\\[-5pt]{\itshape #2}}}
-
-\ExplSyntaxOn
-\tl_new:N \l_baihai_bang_tl
-\cs_new_eq:NN \baihai_dong_goc:nnn \tb_dong_tc:nnn
-\cs_set_protected:Npn \tb_dong_tc:nnn #1#2#3 {
-  \tl_set_eq:NN \l_baihai_bang_tl \l_nhom_bang_tl
-  \tl_clear:N \l_nhom_bang_tl
-  \baihai_dong_goc:nnn {#1}{#2}{#3}
-  \str_if_eq:nnTF {#1}{III.4}
-    { \tl_put_left:Nn \l_nhom_bang_tl { \newpage } }
-    { \tl_replace_all:Nnn \l_nhom_bang_tl { \tabularnewline } { \tabularnewline\noalign{\nobreak} } }
-  \tl_put_left:NV \l_nhom_bang_tl \l_baihai_bang_tl
-}
-\ExplSyntaxOff
+\CoAnh{nham-tac-gia.png}{.95}
+\CoAnh{tom-tat-xep-nhom.png}{.95}
+\CoAnh{afd-unet.png}{.9}
+\CoAnh{cot-uu-han-che.png}{.9}
+\AnhSangTrang{nham-tac-gia.png, loi-trinh-bay.png, average-accuracy.png}
+\TieuChiTrangMoi{IV.1}
 
 \begin{document}
 \BaoCaoBaiBao{Deep learning models for digital image processing: a~review}
