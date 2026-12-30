@@ -5,6 +5,7 @@
 \endgraf\anhgoc{truyen-thong-va-hoc-sau.png}{Trích phần Tóm tắt của bài báo (tr. 1)}
 
 \nhan{Chủ đề được chọn} tổng hợp học sâu cho năm tác vụ gồm khôi phục, tăng cường, phân đoạn, trích xuất đặc trưng và phân loại ảnh, ứng dụng trong ảnh y tế, vệ tinh, hoa quả \cite[tr. 2--3]{baibao}. Chủ đề thời sự, có nhu cầu thật.
+\endgraf\anhgoc{nam-tac-vu.png}{Trích phần Giới thiệu của bài báo (tr. 2): năm tác vụ được khảo sát}
 
 \nhan{Chưa phải hướng ít người làm} trước đó đã có tổng quan riêng về khử nhiễu \cite{tian}, phân đoạn \cite{minaee} và tăng cường ảnh thiếu sáng \cite{li}. Bài không nêu các tổng quan này còn thiếu gì.
 \end{tieuchi}
@@ -13,6 +14,7 @@
 \nhan{Những khảo sát và nền tảng đã điểm qua}
 
 \y tổng quan khử nhiễu ảnh của Tian và cộng sự: loại nhiễu, cách so sánh các mạng và thách thức còn lại \cite[tr. 8]{baibao};
+\endgraf\anhgoc{tong-quan-tian.png}{Trích đoạn giới thiệu tổng quan của Tian (tr. 8)}
 
 \y phương pháp truyền thống ở đầu mỗi mục: lọc Wiener, Total Variation, Non-Local Means cho khôi phục; phân ngưỡng, dò biên cho phân đoạn; PCA, ICA, LLE cho trích xuất đặc trưng \cite[tr. 7--8, 20, 23]{baibao}.
 
@@ -24,6 +26,7 @@
 \nhan{Số lượng và độ mới} bài có 79 tài liệu, trong đó 69 tài liệu (87\%) thuộc giai đoạn 2020--2022, không có tự trích dẫn \cite[tr. 30--33]{baibao}.
 
 \nhan{Cách khai thác tài liệu} mỗi nghiên cứu được tóm tắt theo phương pháp và kết quả. Ví dụ, Self2Self của Quan (CVPR 2020) là phương pháp khử nhiễu tự giám sát, tốt hơn các bộ khử nhiễu không dùng học máy \cite[tr. 8]{baibao}.
+\endgraf\anhgoc{mo-ta-self2self.png}{Trích đoạn giới thiệu nghiên cứu của Quan (tr. 8)}
 
 \nhan{Chưa chọn lọc kỹ} 16/79 tài liệu (20\%) không được dùng ở phần thân; có tài liệu lạc chủ đề như phát hiện xâm nhập mạng của Kasongo \cite[tr. 31]{baibao}. Không có tài liệu nào trước năm 2019, nên thiếu bài gốc của U-Net, Mask R-CNN và ResNet.
 \endgraf\anhgoc{tai-lieu-lac-chu-de.png}{Trích danh mục tài liệu (tr. 31): bài về xâm nhập mạng không dây}
@@ -38,10 +41,13 @@
 
 \nhan{Thiếu phương pháp chọn tài liệu} bài không nêu nguồn tìm kiếm, từ khóa và tiêu chí chọn như hướng dẫn PRISMA yêu cầu \cite{prisma}. Vì vậy, khi 17/20 mục có số liệu ở Table 4 và Table 5 đạt từ 90\% trở lên \cite[tr. 15--18]{baibao}, không biết có phải do chỉ chọn kết quả tốt hay không.
 \endgraf\anhgoc{ket-qua-cao.png}{Trích Table 5 (tr. 17--18), chỉ lấy cột tác giả và kết quả}
+
+\anhgoc{ket-qua-cao-bang-4.png}{Trích Table 4 (tr. 15--16): chín mục có số liệu, chỉ lấy hai cột}
 \end{tieuchi}
 
 \begin{tieuchi}{I.5.1}{3}[Bao quát rộng, bỏ sót hướng quan trọng]
 \nhan{Các trường hợp đã khảo sát} năm bảng gồm 51 mục \cite[Table 1--5]{baibao}:
+\endgraf\anhgoc{ten-nam-bang.png}{Tên năm bảng của bài báo (tr. 10, 11, 12, 15, 17)}
 
 \y khôi phục ảnh (9 mục): Self2Self, DFT-Net, MPR-CNN, R2R, HLF-DIP;
 
@@ -66,6 +72,7 @@
 \y nghiên cứu chẩn đoán lỗi ổ trục được xếp vào phần khôi phục ảnh \cite[tr. 8]{baibao};
 
 \y Shankar dùng đặc trưng thủ công GLCM, GLRM, LBP nhưng nằm trong bảng mô hình học sâu \cite[tr. 16]{baibao};
+\endgraf\anhgoc{shankar.png}{Trích Table 4 (tr. 16), lược bớt cột}
 
 \y theo bảng, Lu chỉ dùng ảnh Lena và Boat nhưng được đặt ngang hàng với kết quả trên BDD100K \cite[tr. 11]{baibao}.
 \endgraf\anhgoc{chon-du-lieu.png}{Trích Table 2 (tr. 11), lược bớt cột: Lu dùng hai ảnh, Li dùng bộ BDD100K}
@@ -90,6 +97,7 @@
 
 \begin{tieuchi}{I.5.4}{2}[Có nhắc thông số, không phân tích]
 \nhan{Thông số được nhắc đến} bài không có bảng hay hình về ảnh hưởng của thông số. Phần chữ chỉ nhắc rải rác, ví dụ kích thước dữ liệu và dropout trong nghiên cứu của Sharma, hay mức tăng 6,4 điểm phần trăm nhờ tinh chỉnh mô hình của Park \cite[tr. 22, 24]{baibao}.
+\endgraf\anhgoc{tinh-chinh.png}{Trích đoạn về Sharma (tr. 24) và Park (tr. 22)}
 
 \nhan{So sánh rõ nhất trong bài} Ahmed thử ba kiến trúc FCN, U-Net, DeepLabV3 trên cùng dữ liệu, được IoU 83\%, 84\%, 86\% và mIoU 80\%, 82\%, 84\% \cite[tr. 12]{baibao}.
 \endgraf\anhgoc{so-sanh-ahmed.png}{Trích Table 3 (tr. 12), lược bớt cột: ba mô hình trên cùng dữ liệu}
@@ -99,11 +107,14 @@
 
 \begin{tieuchi}{I.5.5}{3}[Đủ phạm vi, chưa đạt phần so sánh]
 \nhan{Mục tiêu của bài} trình bày và so sánh các phương pháp, từ đó giúp người nghiên cứu \trich{make informed decisions regarding technique selection for specific applications} \cite[tr. 29]{baibao}.
+\endgraf\anhgoc{chon-ky-thuat.png}{Trích phần Kết luận của bài báo (tr. 29)}
 
 \nhan{Phần đã đạt} từ mục 3 đến mục 6, tác vụ nào cũng có phần nền tảng, phần khảo sát từng nghiên cứu và bảng tổng hợp \cite[tr. 7--27]{baibao}.
 
 \nhan{Chưa đạt phần so sánh} Kết luận khẳng định đã \trich{meticulously analyzing and comparing these methodologies} \cite[tr. 29]{baibao}, nhưng mục 7 chủ yếu nhắc lại bảng \cite[tr. 27--29]{baibao}, chưa hướng dẫn chọn mô hình theo loại dữ liệu hay tài nguyên.
 \endgraf\anhgoc{tuyen-bo-so-sanh.png}{Trích phần Kết luận của bài báo (tr. 29)}
+
+\anhgoc{nhac-lai-bang.png}{Câu về Quan ở mục 7 (tr. 28) nhắc lại đúng nội dung Table 2 (tr. 11)}
 \end{tieuchi}
 
 \begin{tieuchi}{I.5.6}{2}[Nhiều số liệu bất thường]
@@ -111,12 +122,14 @@
 \endgraf\anhgoc{o-so-lieu-loi.png}{Trích Table 2 (tr. 11) và Table 5 (tr. 17) của bài báo}
 
 \nhan{Không bình luận kết quả đáng ngờ} Accuracy 0,9894 và Error rate 0,019 của Ahammad có tổng là 1,0084 thay vì 1 \cite[tr. 12]{baibao}. Số liệu này có sẵn trong bài gốc \cite{ahammad} nhưng được chép lại mà không nhận xét. Kết quả 100\% được khen là \trich{remarkable} \cite[tr. 26]{baibao}, dù chính Table 5 cảnh báo \trich{Potential overfitting} \cite[tr. 17]{baibao}.
+\endgraf\anhgoc{dang-ngo.png}{Trích Table 3 (tr. 12) và Table 5 (tr. 17), lược bớt cột}
 
 \nhan{Điều nên tránh} chép số liệu khi chưa kiểm tra khoảng giá trị hợp lệ của độ đo và chưa xem xét khả năng quá khớp.
 \end{tieuchi}
 
 \begin{tieuchi}{I.6.1}{3}[Vấn đề rõ, chưa thành câu hỏi]
 \nhan{Vấn đề chính} các nghiên cứu học sâu cho xử lý ảnh tăng nhanh và nằm rải rác theo từng tác vụ, nên người đọc khó biết có những mô hình nào, mạnh yếu ra sao. Bài giải quyết bằng cách tập hợp chúng theo năm tác vụ, kèm bảng ưu điểm và hạn chế \cite[tr. 1--3]{baibao}.
+\endgraf\anhgoc{diem-manh-han-che.png}{Trích phần Tóm tắt của bài báo (tr. 1)}
 
 \nhan{Chưa thành câu hỏi nghiên cứu} bài chỉ nói sẽ trình bày \trich{a diverse range of deep learning methodologies} \cite[tr. 2]{baibao}, không giới hạn loại ảnh, giai đoạn hay tiêu chí so sánh.
 \endgraf\anhgoc{gioi-thieu-muc-tieu.png}{Trích phần Giới thiệu của bài báo (tr. 2)}
@@ -124,6 +137,7 @@
 
 \begin{tieuchi}{I.6.2}{3}[Tiện tra cứu, chưa đo được hiệu quả]
 \nhan{Hiệu quả của việc tổng hợp} 51 mục được gom vào năm bảng gần cùng cấu trúc, giúp tra cứu nhanh. Theo bảng, nhiều mô hình đạt kết quả cao: Ismael 99\% trên ảnh MRI u não, Hussain 97,75\% trên OASIS, Jalali có Dice 97,31\% trên LIDC-IDRI \cite[tr. 12, 17, 18]{baibao}.
+\endgraf\anhgoc{mo-hinh-ket-qua-cao.png}{Trích Table 5 (tr. 17, 18) và Table 3 (tr. 12), lược bớt cột}
 
 \nhan{Chưa chứng minh được mức cải thiện} bài không có thống kê theo nhóm hay biểu đồ xu hướng, nên không cho biết nhóm phương pháp nào hơn và hơn bao nhiêu. Trong các bảng, chỉ nghiên cứu của Jin có ghi độ lệch chuẩn \cite[tr. 11]{baibao}.
 \endgraf\anhgoc{do-lech-chuan.png}{Trích Table 2 (tr. 11), lược bớt cột: mục duy nhất ghi độ lệch chuẩn}
@@ -143,6 +157,7 @@
 
 \begin{tieuchi}{I.6.4}{2}[Kết quả không so sánh được với nhau]
 \nhan{So với phương pháp truyền thống} trước khi khảo sát, bài nêu hạn chế của phương pháp truyền thống rồi giải thích lợi thế của học sâu, như \trich{eliminating the need for manual feature engineering} \cite[tr. 23]{baibao}. So sánh này chỉ là định tính, không có số liệu trên cùng bộ dữ liệu.
+\endgraf\anhgoc{hoc-sau-tu-hoc.png}{Trích mục 5 của bài báo (tr. 23)}
 
 \nhan{Không so sánh được giữa các nghiên cứu} các kết quả đặt cạnh nhau nhưng khác dữ liệu, độ đo và điều kiện. Ví dụ, Quan (Set9 và BSD68) có PSNR 37,52, Meng (BSD68) có 26,44, nhưng bảng không ghi mức nhiễu và kết quả của Quan thuộc bộ nào \cite[tr. 10]{baibao}. Chênh lệch này vì thế không cho biết phương pháp nào tốt hơn.
 \endgraf\anhgoc{khong-cung-dieu-kien.png}{Trích Table 1 (tr. 10), lược bớt cột: hai kết quả khác điều kiện}
@@ -152,6 +167,7 @@
 \nhan{Việc kiểm tra} bài không xây dựng hệ thống; các mô hình được tác giả gốc kiểm tra trên dữ liệu của từng nghiên cứu.
 
 \nhan{Khả năng ứng dụng} bài nêu nhiều ứng dụng cụ thể: phân loại rác bằng cánh tay robot, hái quả tự động, phát hiện lỗi vải với độ chính xác 96,52\%, hỗ trợ chẩn đoán bệnh từ ảnh y tế \cite[tr. 22, 25--27]{baibao}.
+\endgraf\anhgoc{ung-dung.png}{Trích đoạn về phân loại rác (tr. 25) và phát hiện lỗi vải (tr. 27)}
 
 \nhan{Thiếu thông tin triển khai} các bảng gần như không có thời gian suy luận, bộ nhớ hay phần cứng. Giá trị thời gian duy nhất là 0,525 của Mahajan, không ghi đơn vị \cite[tr. 12]{baibao}.
 \endgraf\anhgoc{thieu-don-vi.png}{Trích Table 3 (tr. 12), lược bớt cột: giá trị thời gian không có đơn vị}

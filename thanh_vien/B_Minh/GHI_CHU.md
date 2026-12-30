@@ -40,6 +40,7 @@ Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (
 | 27/12/2026 | Claude Code | Bài 2: đọc bài gốc, lập [kế hoạch và hồ sơ dẫn chứng](KE_HOACH_BAI2.md), đối chiếu số liệu với tóm tắt bài gốc, đề xuất điểm, soạn bản nháp 39 tiêu chí và kết luận | Mở bài gốc xem trang 5, 11, 12, 17, 28; mở SCImago và trang tạp chí; đọc lại báo cáo |
 | 27/12/2026 | Claude Code | Bài 2: tra hạng tạp chí và hình thức bình duyệt; viết lại 39 tiêu chí theo sát câu hỏi của từng tiêu chí, cắt ảnh minh chứng từ bài báo | Mở bài gốc xem trang 5, 11, 12, 17, 28; mở SCImago và trang tạp chí; đọc lại báo cáo |
 | 27/12/2026 | Claude Code | Luận văn Bước 1, 2: đọc luận văn và slide, lập [kế hoạch](KE_HOACH_LUANVAN.md), đối chiếu trích dẫn với bài gốc, đề xuất điểm, soạn bản nháp 11 tiêu chí | Mở luận văn xem trang 18, 20, 21, 25, 26, 34; xem Bảng 2 trong bài của Ghorbani |
+| 30/12/2026 | Claude Code | Bài 2: cắt thêm ảnh minh chứng từ PDF của bài báo và dữ liệu OpenAlex, Crossref; chỉnh bố cục để mỗi tiêu chí nằm trọn trên một trang; sửa cách diễn đạt về NIQE | *(Minh điền)* |
 | | | | |
 
 ## 5. Nguồn đã tra ngoài repo
