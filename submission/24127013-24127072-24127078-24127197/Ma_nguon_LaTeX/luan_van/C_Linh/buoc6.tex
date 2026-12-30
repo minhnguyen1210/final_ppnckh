@@ -13,9 +13,17 @@ Chạy lặp nhiều lần, báo cáo trung bình, độ lệch chuẩn và ki�
 độ đo được chọn đúng theo từng nhiệm vụ: Accuracy, Precision, Recall, F1-score cho nhận dạng; FAR, FRR, EER, ROC-AUC cho xác thực \cite[tr. 47]{luanvan}. Các độ đo đều được giải thích và hầu hết có công thức, chỉ EER được mô tả bằng lời; riêng FAR và FRR được gắn với tính bảo mật và tính tiện dụng của hệ thống \cite[tr. 47--49]{luanvan}.
 
 \chuadat
-Precision, Recall và F1-score được định nghĩa cho từng người dùng \cite[tr. 47]{luanvan}, nhưng luận văn không nói cách gộp thành một con số chung. Cột Recall trùng hoàn toàn với cột Accuracy ở mọi mô hình \cite[Bảng 4.1, 4.2]{luanvan}, phù hợp với cách lấy trung bình có trọng số; khi đó Recall không bổ sung thông tin mới.
+Precision, Recall và F1-score được định nghĩa cho từng người dùng, ví dụ Precision tính \trich{đối với một người dùng cụ thể} \cite[tr. 47]{luanvan}, nhưng luận văn không nói cách gộp thành một con số chung. Cột Recall trùng hoàn toàn với cột Accuracy ở mọi mô hình \cite[Bảng 4.1, 4.2]{luanvan}, phù hợp với cách lấy trung bình có trọng số; khi đó Recall không bổ sung thông tin mới.
 
-FAR bị ghi nhầm thành \trich{Tỷ lệ chấp nhận đúng (FAR)} \cite[tr. 49]{luanvan}, trong khi trước đó được định nghĩa đúng là tỷ lệ chấp nhận sai \cite[tr. 48]{luanvan}.
+FAR bị ghi nhầm thành \trich{Tỷ lệ chấp nhận đúng (FAR)} \cite[tr. 49]{luanvan}, trong khi trước đó được định nghĩa đúng là \trich{tỷ lệ mẫu giả mạo bị hệ thống chấp nhận sai} \cite[tr. 48]{luanvan}.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{C_Linh/hinh/ten-far-sai.png}\\[3pt]
+  {\small\itshape Trích chỗ ghi nhầm tên của FAR \cite[tr. 49]{luanvan}; khung đỏ do nhóm thêm}
+}
+\]
 
 \goiy
 nêu rõ cách gộp giữa các người dùng, nên báo cáo thêm trung bình macro; sửa tên gọi của FAR ở tr. 49.
@@ -23,12 +31,20 @@ nêu rõ cách gộp giữa các người dùng, nên báo cáo thêm trung bìn
 
 \begin{tieuchi}{6.2}{2}[Chỉ một lần đánh giá, không kiểm định]
 \dat
-luận văn có lượng hóa chênh lệch giữa hai mô hình tốt nhất bằng mức giảm EER tương đối \cite[tr. 57]{luanvan}. Tác giả cũng thừa nhận rõ rằng nghiên cứu chưa đánh giá lặp lại trên nhiều cách chia dữ liệu hoặc nhiều lần khởi tạo để ước lượng khoảng tin cậy và kiểm định ý nghĩa thống kê \cite[tr. 64]{luanvan}.
+luận văn có lượng hóa chênh lệch giữa hai mô hình tốt nhất bằng mức giảm EER tương đối \cite[tr. 57]{luanvan}. Tác giả cũng thừa nhận rõ: \trich{nghiên cứu chưa thực hiện đánh giá lặp lại trên nhiều cách chia dữ liệu hoặc nhiều lần khởi tạo để ước lượng khoảng tin cậy và kiểm định ý nghĩa thống kê} \cite[tr. 64]{luanvan}.
 
 \chuadat
 mọi kết quả trong Bảng 4.1 và Bảng 4.2 chỉ là một con số, không có độ lệch chuẩn, khoảng tin cậy hay kiểm định \cite[tr. 51]{luanvan}.
 
 Một số chênh lệch rất nhỏ nên chưa đủ căn cứ để xếp hạng. Trên PPG-DaLiA, Accuracy của SNN-T là 0,908, của SNN-C là 0,905 và của Diffusion là 0,903; F1-score của Diffusion chỉ hơn SNN-T 0,002 \cite[Bảng 4.1]{luanvan}. Với 14 và 16 người dùng, kết quả còn có thể thay đổi đáng kể theo từng người.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{C_Linh/hinh/bang-4-1.png}\\[3pt]
+  {\small\itshape Trích các mô hình học sâu trong Bảng 4.1 \cite[tr. 51]{luanvan}; khung đỏ do nhóm thêm}
+}
+\]
 
 Mức giảm EER tương đối chỉ mô tả chênh lệch của một lần đánh giá. Luận văn chưa có thước đo mức độ ảnh hưởng (effect size) tính đến sự khác nhau giữa các người dùng.
 
@@ -40,10 +56,18 @@ chạy lại với nhiều lần khởi tạo và nhiều cách chia theo thời
 \dat
 hai bảng tổng hợp đặt tất cả mô hình cạnh nhau cho từng bộ dữ liệu và in đậm giá trị tốt nhất, nên dễ so sánh \cite[Bảng 4.1, 4.2]{luanvan}.
 
-Ngoài số liệu tổng hợp, luận văn còn có phân bố lỗi tái tạo của các danh tính khó phân biệt \cite[Bảng 4.3, 4.4]{luanvan}, ma trận nhầm lẫn và đường cong ROC \cite[Bảng 4.6]{luanvan}. Phần chữ có chỉ ra cụ thể những người dùng dễ bị nhầm \cite[tr. 56]{luanvan}.
+Ngoài số liệu tổng hợp, luận văn còn có phân bố lỗi tái tạo của các danh tính khó phân biệt \cite[Bảng 4.3, 4.4]{luanvan}, ma trận nhầm lẫn và đường cong ROC \cite[Bảng 4.6]{luanvan}. Phần chữ có chỉ ra cụ thể những người dùng dễ bị nhầm: \trich{các User-ID 2, 4, 5 và 12 trên PPG-DaLiA, cùng các User-ID 1, 2, 6, 9 và 11 trên ScientISST MOVE} \cite[tr. 56]{luanvan}.
 
 \chuadat
 Bảng 4.3, 4.4 và 4.6 thực chất là tập hợp hình vẽ nhưng được gọi là bảng \cite[tr. 52--54]{luanvan}. Các hình trong Bảng 4.6 quá nhỏ, khó đọc nhãn trục và giá trị.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{C_Linh/hinh/bang-4-6-tcn.png}\\[3pt]
+  {\small\itshape Trích hàng TCN trong Bảng 4.6 \cite[tr. 54]{luanvan}}
+}
+\]
 
 Bảng 4.3 và 4.4 chỉ minh họa một số danh tính khó. Luận văn không báo cáo kết quả xác thực (EER) theo từng người dùng.
 
@@ -58,9 +82,25 @@ số liệu ở phần thảo luận và kết luận khớp với các bảng k
 \chuadat
 mức giảm EER trên ScientISST MOVE được ghi là 39,8\% ở cả hai nơi \cite[tr. 57, 62]{luanvan}. Tính từ Bảng 4.2 thì $(0{,}103 - 0{,}061)/0{,}103 \approx 40{,}8\%$. Sai số do làm tròn EER không đủ để giải thích chênh lệch này.
 
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{C_Linh/hinh/muc-giam-eer.png}\\[3pt]
+  {\small\itshape Trích đoạn nêu mức giảm EER \cite[tr. 57]{luanvan}; khung đỏ do nhóm thêm}
+}
+\]
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{C_Linh/hinh/bang-4-2.png}\\[3pt]
+  {\small\itshape Trích các mô hình học sâu trong Bảng 4.2 \cite[tr. 51]{luanvan}; khung đỏ do nhóm thêm}
+}
+\]
+
 Tên bộ dữ liệu không thống nhất: \trich{PPG-Dialia} \cite[tr. 50--51]{luanvan} và \trich{PPG-DaLiA} ở các phần khác.
 
-Số mục của Chương 4 bị lặp: sau mục 4.2 \cite[tr. 55]{luanvan} lại đến mục 4.1 \cite[tr. 56]{luanvan} rồi thêm một mục 4.2 \cite[tr. 58]{luanvan}.
+Số mục của Chương 4 bị lặp: sau \trich{4.2 Thảo luận về kết quả nhận dạng người dùng} \cite[tr. 55]{luanvan} lại đến \trich{4.1 Thảo luận về kết quả xác thực người dùng} \cite[tr. 56]{luanvan} rồi \trich{4.2 Ảnh hưởng của đặc điểm bộ dữ liệu} \cite[tr. 58]{luanvan}.
 
 \goiy
 sửa 39,8\% thành 40,8\% ở cả hai vị trí, thống nhất tên bộ dữ liệu và đánh lại số mục của Chương 4.
@@ -70,10 +110,18 @@ sửa 39,8\% thành 40,8\% ở cả hai vị trí, thống nhất tên bộ dữ
 \dat
 luận văn so sánh Diffusion với SNN-T theo số tham số, kích thước, số lượt truyền xuôi, số phép tính và độ trễ \cite[Bảng 4.5]{luanvan}. Nhờ đó người đọc thấy rõ cái giá của kết quả xác thực tốt hơn: độ trễ là 808,583 ms so với 11,433 ms \cite[tr. 59]{luanvan}.
 
-Kết quả được diễn giải thận trọng: độ trễ thấp hơn bước trượt 2 giây, nhưng chưa đủ để khẳng định chạy được trên thiết bị đeo \cite[tr. 59]{luanvan}. Tác giả cũng nêu việc chưa đo điện năng, bộ nhớ cực đại và phần cứng nhúng \cite[tr. 64]{luanvan}.
+Kết quả được diễn giải thận trọng: độ trễ thấp hơn bước trượt 2 giây, nhưng \trich{chưa đủ để khẳng định khả năng triển khai trực tiếp trên vi điều khiển hoặc bộ xử lý công suất thấp} của thiết bị đeo \cite[tr. 59]{luanvan}. Tác giả cũng nêu phép đo \trich{chưa bao gồm điện năng tiêu thụ, bộ nhớ cực đại hoặc độ trễ trên phần cứng nhúng} \cite[tr. 64]{luanvan}.
 
 \chuadat
-loại CPU dùng để đo không được nêu tên \cite[tr. 59]{luanvan}, nên khó đối chiếu độ trễ với nghiên cứu khác. Dòng Parameters trong Bảng 4.5 thiếu đơn vị triệu \cite[tr. 53]{luanvan}.
+loại CPU dùng để đo không được nêu tên, chỉ ghi \trich{CPU thử nghiệm} \cite[tr. 59]{luanvan}, nên khó đối chiếu độ trễ với nghiên cứu khác. Dòng Parameters trong Bảng 4.5 thiếu đơn vị triệu \cite[tr. 53]{luanvan}.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{C_Linh/hinh/bang-4-5.png}\\[3pt]
+  {\small\itshape Trích Bảng 4.5 \cite[tr. 53]{luanvan}; khung đỏ do nhóm thêm}
+}
+\]
 
 Bảng 4.5 chỉ có hai mô hình; các mô hình còn lại không có số liệu chi phí.
 
