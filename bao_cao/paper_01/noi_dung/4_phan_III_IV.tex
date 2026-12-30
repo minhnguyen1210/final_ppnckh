@@ -24,7 +24,7 @@
 %   và minh chứng
 % Kiểm từng con số trong tóm tắt có khớp với phần thân không.
 \begin{tieuchi}{III.2}{4}[Đủ thành phần, thiếu phát hiện chính]
-\dat tóm tắt nêu đủ lĩnh vực (phân tích ảnh y khoa có máy tính hỗ trợ), ý chính (học đặc trưng phân cấp từ dữ liệu thay cho đặc trưng thủ công), phạm vi tổng quan và nội dung kết luận \cite[tr. 1]{baibao}.
+\dat tóm tắt nêu đủ lĩnh vực (phân tích ảnh y khoa có máy tính hỗ trợ), ý chính (\trich{hierarchical feature representations learned solely from data, instead of features designed by hand}), phạm vi tổng quan và nội dung kết luận \cite[tr. 1]{baibao}.
 
 \chuadat tóm tắt mới chỉ liệt kê nội dung, chưa nêu nhận định cụ thể rút ra từ tổng quan, như thách thức dữ liệu ít hay các hướng phát triển, và không có số liệu minh chứng \cite[tr. 1]{baibao}.
 \end{tieuchi}
@@ -37,9 +37,9 @@
 \begin{tieuchi}{III.3}{4}[Dẫn dắt tốt, chưa nêu khoảng trống]
 \dat mục 1 dẫn dắt mạch lạc từ lĩnh vực đến mục tiêu.
 
-\y Nêu các kỹ thuật chụp ảnh, hạn chế của việc đọc ảnh thủ công, vai trò của đặc trưng và sự chuyển dịch từ biểu diễn thưa sang học sâu \cite[tr. 2]{baibao}.
+\y Nêu các kỹ thuật chụp ảnh, hạn chế của việc đọc ảnh \trich{mostly by human experts}, vai trò của đặc trưng và sự chuyển dịch từ biểu diễn thưa sang học sâu \cite[tr. 2]{baibao}.
 
-\y Nêu ba yếu tố tạo nên thành công của học sâu (phần cứng, dữ liệu lớn, thuật toán), thách thức dữ liệu ít, năm chiến lược khắc phục và cách phân loại mô hình theo kiểu đầu vào \cite[tr. 3]{baibao}.
+\y Nêu ba yếu tố tạo nên \trich{the unprecedented success of deep learning} (phần cứng, dữ liệu lớn, thuật toán), thách thức dữ liệu ít, năm chiến lược khắc phục và cách phân loại mô hình theo kiểu đầu vào \cite[tr. 3]{baibao}.
 
 \chuadat phần giới thiệu chưa nêu rõ khoảng trống mà bài tổng quan này lấp đầy \cite[tr. 2--4]{baibao}.
 \end{tieuchi}
@@ -64,9 +64,9 @@
 %   góp từ sáng tạo riêng như thế nào?
 % Chỉ rõ điểm khác biệt cụ thể so với công trình gần nhất.
 \begin{tieuchi}{III.3.2}{3}[Chưa nêu điểm mới của bài tổng quan]
-\nhan{Công việc đang tồn tại} các phương pháp dựa trên đặc trưng thủ công và các phương pháp biểu diễn thưa, học từ điển với kiến trúc nông, vốn bị hạn chế về năng lực biểu diễn \cite[tr. 2]{baibao}.
+\nhan{Công việc đang tồn tại} các phương pháp dựa trên đặc trưng thủ công và các phương pháp biểu diễn thưa, học từ điển với kiến trúc nông, vốn dùng \trich{a shallow architecture, thus limiting their representational power} \cite[tr. 2]{baibao}.
 
-\dat bài chỉ rõ khác biệt của học sâu: đưa bước thiết kế đặc trưng vào trong quá trình học \cite[tr. 2]{baibao}.
+\dat bài chỉ rõ khác biệt của học sâu: đưa bước thiết kế đặc trưng vào trong quá trình học, \trich{incorporating the feature engineering step into a learning step} \cite[tr. 2]{baibao}.
 
 \chuadat đây là khác biệt giữa học sâu và phương pháp cũ, không phải giữa bài này và các tổng quan khác. Bài không nêu điểm mới riêng của mình \cite[tr. 2--4]{baibao}.
 \end{tieuchi}
@@ -79,9 +79,17 @@
 
 \y Mục lục đặt ngay sau trang đầu \cite[tr. 2]{baibao}.
 
-\y Đoạn cuối mục 1 nêu nội dung từng mục: mục 2 về lý thuyết mạng nơ-ron và mô hình sâu, mục 3 về ứng dụng, mục 4 tổng kết xu hướng và đề xuất cải tiến \cite[tr. 3--4]{baibao}.
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/muc-luc.png}\\[3pt]
+  {\small\itshape Trích mục lục của bài báo \cite[tr. 2]{baibao}}
+}
+\]
 
-\y Mục 2 và mục 3 đều có đoạn mở đầu giới thiệu nội dung \cite[tr. 4, 10]{baibao}.
+\y Đoạn cuối mục 1 mở đầu bằng \trich{This review is organized as follows.} và nêu nội dung từng mục: mục 2 về lý thuyết mạng nơ-ron và mô hình sâu, mục 3 về ứng dụng, mục 4 tổng kết xu hướng và đề xuất cải tiến \cite[tr. 3--4]{baibao}.
+
+\y Mục 2 và mục 3 đều có đoạn mở đầu giới thiệu nội dung, ví dụ \trich{In this section, we explain the fundamental concepts of feed-forward neural networks and basic deep models in the literature.} \cite[tr. 4, 10]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -95,9 +103,9 @@
 
 \chuadat khung trình bày còn một số thiếu sót.
 
-\y Phân loại chồng lấn: nghiên cứu phân đoạn của Pereira và Brosch nằm ở mục 3.4 về phát hiện \cite[tr. 18]{baibao}, dù đã có mục 3.3 riêng cho phân đoạn.
+\y Phân loại chồng lấn: mục 3.4 về phát hiện lại chứa nghiên cứu phân đoạn của Pereira (\trich{brain tumor segmentation}) và Brosch (\trich{multiple sclerosis lesion segmentation}) \cite[tr. 18]{baibao}, dù đã có mục 3.3 riêng cho phân đoạn.
 
-\y Nhận định kiến trúc sâu huấn luyện được với dữ liệu tương đối nhỏ dẫn tài liệu số 68 \cite[tr. 5]{baibao}, một công trình năm 1978 không phải về học sâu.
+\y Nhận định kiến trúc sâu cho phép \trich{training with a relatively small data set} dẫn tài liệu số 68 \cite[tr. 5]{baibao}, một công trình năm 1978 không phải về học sâu.
 
 \y Phần CNN ngắn so với vai trò của nó trong ảnh y khoa \cite[tr. 9--10]{baibao}.
 \end{tieuchi}
@@ -108,6 +116,14 @@
 \begin{tieuchi}{III.5}{3}[Nhiều hình, thiếu bảng tổng hợp]
 \dat mục 3 dùng các nghiên cứu ứng dụng làm minh chứng cho nhận định học sâu hiệu quả trong ảnh y khoa, kèm 7 hình (Hình 4--10) có chú thích rõ \cite[tr. 11--21]{baibao}.
 
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/hinh-4-sae.png}\\[3pt]
+  {\small\itshape Trích Hình 4: mô hình SAE và các đặc trưng học được \cite[tr. 11]{baibao}}
+}
+\]
+
 \chuadat số liệu rời rạc, không có bảng tổng hợp \cite[tr. 10--22]{baibao}. Hình minh họa đều từ công trình có tác giả tham gia \cite[tr. 11--21]{baibao}, nên chưa đủ khách quan để làm minh chứng cho toàn lĩnh vực.
 \end{tieuchi}
 
@@ -116,7 +132,7 @@
 %   chỉ ra hướng phát triển trong tương lai
 % Có nêu hạn chế và hướng phát triển không; kết luận có vượt quá bằng chứng không.
 \begin{tieuchi}{III.6}{4}[Hướng phát triển cụ thể, còn ngắn]
-\dat mục 4 tóm tắt tác động của học sâu và nêu bốn hướng phát triển cụ thể: xây dựng tập dữ liệu ảnh y khoa lớn, công khai; kiến trúc mới tích hợp tri thức chuyên ngành; xử lý ảnh từ nhiều giao thức chụp mà không cần huấn luyện riêng cho từng phương thức; khả năng diễn giải mô hình ``hộp đen'' \cite[tr. 22]{baibao}.
+\dat mục 4 tóm tắt tác động của học sâu và nêu bốn hướng phát triển cụ thể: xây dựng tập dữ liệu ảnh y khoa lớn, công khai; kiến trúc mới \trich{involving domain-specific knowledge}; xử lý ảnh từ nhiều giao thức chụp mà không cần huấn luyện riêng cho từng phương thức; khả năng diễn giải mô hình ``hộp đen''. Bài cũng thừa nhận \trich{there is still room for improvement} \cite[tr. 22]{baibao}.
 
 \chuadat phần kết luận chỉ có một đoạn, chưa tổng hợp bài học cho từng nhóm ứng dụng và chưa nêu hạn chế của chính bài tổng quan \cite[tr. 22]{baibao}.
 \end{tieuchi}
@@ -130,4 +146,14 @@
 % Nêu bài đã công bố chưa, đăng ở đâu, có thể truy cập ở đâu và có phải trả phí không.
 \begin{tieuchi}{IV.1}{5}[Đã đăng chính thức, có DOI]
 \dat bài đã được đăng chính thức trên Annual Review of Biomedical Engineering, tập 19, tr. 221--248, năm 2017, có DOI 10.1146/annurev-bioeng-071516-044442 \cite[tr. 1]{baibao}. Bài được lưu trữ trên trang của Annual Reviews, có thể tìm qua DOI và được trích dẫn rộng rãi \cite{crossref,openalex}.
+
+\nhan{Nơi đăng hiện nay} theo số liệu năm 2025, tạp chí vẫn thuộc nhóm Q1 ngành Kỹ thuật y sinh, SJR 2,856, xếp thứ 9/347 \cite{scimago}. Hạng tại năm công bố 2017 được nêu ở tiêu chí 2.1.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/scimago-2025.png}\\[3pt]
+  {\small\itshape Thông tin tạp chí trên SCImago, số liệu năm 2025 \cite{scimago}; ảnh đã lược phần giữa}
+}
+\]
 \end{tieuchi}

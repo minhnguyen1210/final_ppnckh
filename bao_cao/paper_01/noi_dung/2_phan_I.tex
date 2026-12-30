@@ -29,11 +29,11 @@
 
 \y Việc đọc ảnh chủ yếu do bác sĩ thực hiện, dễ bị ảnh hưởng bởi \trich{wide variations in pathology and the potential fatigue of human experts} \cite[tr. 2]{baibao}.
 
-\y Dữ liệu y khoa thường dưới 1.000 ảnh, so với hơn một triệu ảnh của ImageNet, nên rất dễ quá khớp \cite[tr. 3]{baibao}.
+\y Dữ liệu y khoa thường dưới 1.000 ảnh, so với hơn một triệu ảnh của ImageNet, nên rất dễ quá khớp: \trich{in most medical applications there are far fewer images (i.e., <1,000)} \cite[tr. 3]{baibao}.
 
 \y Bài ra đời khi học sâu vừa bùng nổ (2016--2017), nên có giá trị định hướng cao.
 
-\chuadat đây là chủ đề nóng, được nhiều nhóm cùng nghiên cứu \cite[tr. 3, 17]{baibao}, nên chưa đáp ứng yếu tố ``ít người làm''. Là bài tổng quan, bài không đặt ra một bài toán nghiên cứu mới.
+\chuadat đây là chủ đề nóng, được nhiều nhóm cùng nghiên cứu \cite[tr. 3, 17]{baibao}; riêng CNN \trich{have attracted great interest} trong phân tích ảnh y khoa \cite[tr. 3]{baibao}, nên chưa đáp ứng yếu tố ``ít người làm''. Là bài tổng quan, bài không đặt ra một bài toán nghiên cứu mới.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -46,7 +46,7 @@
 
 \y Ứng dụng y khoa: chia 5 nhóm, gồm biểu diễn đặc trưng và đăng ký ảnh, phát hiện cấu trúc giải phẫu, phân đoạn, CADe và CADx \cite[tr. 10--22]{baibao}.
 
-\y Mục 1 tổng hợp 5 chiến lược xử lý thiếu dữ liệu, mỗi chiến lược đều có trích dẫn minh chứng \cite[tr. 3]{baibao}.
+\y Mục 1 tổng hợp 5 chiến lược xử lý thiếu dữ liệu (\trich{research groups have devised various strategies}), mỗi chiến lược đều có trích dẫn minh chứng \cite[tr. 3]{baibao}.
 
 \chuadat bài không so sánh hay định vị mình với các tổng quan cùng chủ đề, cũng không nêu phương pháp tìm kiếm và chọn lọc tài liệu \cite[tr. 2--4]{baibao}.
 \end{tieuchi}
@@ -68,7 +68,7 @@
 
 \y Ít nhất 17/121 tài liệu (khoảng 14\%) là tự trích dẫn; Hình 4--10 đều từ công trình có tác giả tham gia \cite[tr. 11--21]{baibao}.
 
-\y ResNet không được nhắc đến; U-Net (số 59) chỉ được trích dẫn mà không phân tích \cite[tr. 3]{baibao}.
+\y ResNet không được nhắc đến; U-Net (số 59) chỉ được trích dẫn trong cụm \trich{cell segmentation (37, 38, 59, 60)} mà không phân tích \cite[tr. 3]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -99,11 +99,11 @@
 % Với bài tổng quan: bài có phân tích đủ các nhóm nghiên cứu và trường hợp tiêu biểu
 % không.
 \begin{tieuchi}{I.5.1}{2}[Chi tiết không đều, thiếu tổng hợp]
-\dat một số ứng dụng được trình bày khá chi tiết: đăng ký ảnh não bằng SAE có hình minh họa và nêu lý do đặc trưng thủ công thất bại \cite[tr. 11--12]{baibao}; phân đoạn mô não trẻ nhỏ nêu rõ đầu vào (T1, T2, FA) và kết quả Dice 0,852--0,887 \cite[tr. 16]{baibao}.
+\dat một số ứng dụng được trình bày khá chi tiết: đăng ký ảnh não bằng SAE có hình minh họa và nêu lý do đặc trưng thủ công thất bại, ví dụ SIFT có \trich{too-low responses and thus miss the correspondence} \cite[tr. 11--12]{baibao}; phân đoạn mô não trẻ nhỏ nêu rõ đầu vào (T1, T2, FA) và kết quả: \trich{average Dice ratios of 0.852 for CSF, 0.873 for GM, and 0.887 for WM from eight subjects} \cite[tr. 16]{baibao}.
 
 \chuadat mức chi tiết không đồng đều và thiếu đánh giá tổng hợp cho từng nhóm ứng dụng.
 
-\y Nhiều nghiên cứu chỉ được tóm tắt trong vài câu, không có số liệu kết quả, như các tài liệu số 51 \cite[tr. 13]{baibao}, 53, 54 \cite[tr. 15]{baibao} và 120 \cite[tr. 19--20]{baibao}.
+\y Nhiều nghiên cứu chỉ được tóm tắt trong vài câu, không có số liệu kết quả, như các tài liệu số 51 \cite[tr. 13]{baibao}, 53, 54 \cite[tr. 15]{baibao} và 120 \cite[tr. 19--20]{baibao}. Ví dụ, tài liệu số 53 chỉ có một câu: \trich{Su et al. (53) also used an SAE as well as sparse representation to detect and segment cells from microscopic images.} \cite[tr. 15]{baibao}.
 
 \y Kết quả được trích lại từ bài gốc, không có bảng so sánh, không bàn về ý nghĩa thống kê và hầu như không giải thích vì sao kiến trúc này tốt hơn kiến trúc khác \cite[mục 3, tr. 10--22]{baibao}.
 \end{tieuchi}
@@ -118,13 +118,13 @@
 \begin{tieuchi}{I.5.2}{3}[Không giải thích cách chọn nghiên cứu]
 \nhan{a) Các lựa chọn được xem xét} các lựa chọn được trình bày trong bài có thể gom thành ba nhóm.
 
-\y Mô hình: đầu vào dạng vector (SAE, DBN, DBM) và đầu vào có cấu trúc (CNN) \cite[tr. 3, 6--10]{baibao}.
+\y Mô hình, phân loại theo \trich{input types}: đầu vào dạng vector (SAE, DBN, DBM) và đầu vào có cấu trúc (CNN) \cite[tr. 3, 6--10]{baibao}.
 
 \y Ứng dụng: biểu diễn đặc trưng và đăng ký ảnh, phát hiện cấu trúc giải phẫu và tế bào, phân đoạn, CADe, CADx \cite[mục 3, tr. 10--22]{baibao}.
 
 \y Xử lý thiếu dữ liệu: dùng mảnh ảnh (patch), tăng cường dữ liệu, dùng mô hình huấn luyện sẵn, tinh chỉnh, chuyển tầng kết nối đầy đủ thành tầng tích chập \cite[tr. 3]{baibao}.
 
-\nhan{b) Cách chọn} bài không giải thích tiêu chí chọn nghiên cứu: vì sao chọn công trình này mà không chọn công trình khác, khoảng thời gian và nguồn tìm kiếm \cite[tr. 3--4]{baibao}.
+\nhan{b) Cách chọn} bài không giải thích tiêu chí chọn nghiên cứu: vì sao chọn công trình này mà không chọn công trình khác, khoảng thời gian và nguồn tìm kiếm. Bài chỉ viết \trich{we introduce recent studies using deep models for different applications in medical imaging} \cite[tr. 3--4]{baibao}.
 
 \chuadat việc lựa chọn thiếu căn cứ khách quan; nhiều ví dụ là công trình của chính nhóm tác giả \cite[tr. 11--13, 19--21]{baibao}, nên tính đại diện của bài tổng quan chưa được bảo đảm.
 \end{tieuchi}
@@ -137,11 +137,19 @@
 \begin{tieuchi}{I.5.3}{3}[Nhất quán nhưng thiếu phản biện]
 \dat nhìn chung, các nhận định trong bài nhất quán với kết quả được trích dẫn.
 
-\y Kết luận học sâu đạt hiệu năng hàng đầu \cite[tr. 22]{baibao} phù hợp với kết quả ở các cuộc thi ICPR 2012, MITOS-ATYPIA 2014 \cite[tr. 15]{baibao} và BRATS 2013 \cite[tr. 18]{baibao}.
+\y Kết luận \trich{Deep learning methods have achieved state-of-the-art performance across different medical applications} \cite[tr. 22]{baibao} phù hợp với kết quả ở các cuộc thi ICPR 2012, MITOS-ATYPIA 2014 \cite[tr. 15]{baibao} và BRATS 2013 \cite[tr. 18]{baibao}.
 
-\y Kết luận cần dữ liệu lớn và công khai \cite[tr. 22]{baibao} phù hợp với thách thức thiếu dữ liệu nêu ở mục 1 \cite[tr. 3]{baibao}.
+\y Kết luận cần \trich{a large, publicly available data set of medical images} \cite[tr. 22]{baibao} phù hợp với thách thức thiếu dữ liệu nêu ở mục 1 \cite[tr. 3]{baibao}.
 
 \chuadat kết luận phần lớn dựa vào kết quả do nghiên cứu gốc tự báo cáo. Bài hầu như không bàn về trường hợp học sâu chưa vượt trội: phương pháp tách hộp sọ của Kleesiek và cộng sự có độ đặc hiệu cao nhất nhưng độ nhạy chỉ ở mức trung bình, song điểm này không được thảo luận \cite[tr. 16]{baibao}.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/do-nhay-kleesiek.png}\\[3pt]
+  {\small\itshape Trích đoạn về Kleesiek và cộng sự \cite[tr. 16]{baibao}; khung đỏ do nhóm thêm}
+}
+\]
 
 \goiy phân tích thêm các trường hợp học sâu chưa vượt trội: nguyên nhân có thể có, tình trạng này có lặp lại ở các nghiên cứu khác không, và khi nào phương pháp truyền thống vẫn phù hợp hơn.
 \end{tieuchi}
@@ -154,11 +162,11 @@
 % Với bài tổng quan: bài có phân tích ảnh hưởng của các yếu tố (dữ liệu, kiến trúc...) qua
 % các nghiên cứu được điểm không.
 \begin{tieuchi}{I.5.4}{2}[Không khảo sát tham số, không có bảng]
-\dat bài có nhắc đến ảnh hưởng của một số yếu tố: Shin và cộng sự (số 45) so sánh 5 mạng CNN và nhận thấy học chuyển giao từ ImageNet luôn có lợi \cite[tr. 18]{baibao}; Plis và cộng sự khảo sát ảnh hưởng của độ sâu \cite[tr. 19]{baibao}.
+\dat bài có nhắc đến ảnh hưởng của một số yếu tố: Shin và cộng sự (số 45) so sánh 5 mạng CNN và nhận thấy học chuyển giao từ ImageNet luôn có lợi: \trich{It was consistently beneficial for CADe problems to transfer features learned from the large-scale annotated natural image data sets (ImageNet)} \cite[tr. 18]{baibao}; Plis và cộng sự khảo sát ảnh hưởng của độ sâu \cite[tr. 19]{baibao}.
 
 \chuadat các nhận định này chỉ bằng lời, không kèm số liệu, hình hay bảng.
 
-\y Mục 2.6 chỉ liệt kê các kỹ thuật giảm quá khớp, không phân tích mức độ ảnh hưởng của chúng trong ảnh y khoa \cite[tr. 10]{baibao}.
+\y Mục 2.6 chỉ liệt kê các kỹ thuật giảm quá khớp, không phân tích mức độ ảnh hưởng của chúng trong ảnh y khoa, và kết thúc bằng câu \trich{See the references cited for further details.} \cite[tr. 10]{baibao}.
 
 \y Không có so sánh định lượng về độ sâu mạng, kích thước mảnh ảnh hay số mẫu huấn luyện \cite[tr. 10--22]{baibao}.
 
@@ -171,7 +179,7 @@
 % Đối chiếu từng đóng góp tác giả tuyên bố với bằng chứng thực nghiệm tương ứng.
 % Với bài tổng quan: nội dung tổng quan có đáp ứng mục tiêu bài đặt ra không.
 \begin{tieuchi}{I.5.5}{4}[Đáp ứng mục tiêu, thảo luận còn ngắn]
-\dat tóm tắt nêu ba mục tiêu \cite[tr. 1]{baibao} và nội dung bài đáp ứng phần lớn.
+\dat tóm tắt nêu ba mục tiêu: \trich{We introduce the fundamentals of deep learning methods and review their successes} và \trich{We conclude by discussing research issues and suggesting future directions for further improvement.} \cite[tr. 1]{baibao}. Nội dung bài đáp ứng phần lớn.
 
 \y Giới thiệu nền tảng học sâu: mục 2 trình bày mạng truyền thẳng, SAE, DBN, DBM, tinh chỉnh, CNN và các kỹ thuật giảm quá khớp \cite[tr. 4--10]{baibao}.
 
@@ -179,7 +187,7 @@
 
 \y Thảo luận vấn đề và hướng phát triển: mục 4 nêu 4 hướng cải tiến \cite[tr. 22]{baibao}.
 
-\chuadat phần thảo luận các vấn đề nghiên cứu chỉ là một đoạn ngắn, chưa tương xứng với mức chi tiết của các mục trước \cite[tr. 22]{baibao}. Tóm tắt có nhắc đến tiên lượng bệnh (prognosis) \cite[tr. 1]{baibao}, nhưng mục 3.5 chỉ trình bày về chẩn đoán \cite[tr. 19--22]{baibao}.
+\chuadat phần thảo luận các vấn đề nghiên cứu chỉ là một đoạn ngắn, chưa tương xứng với mức chi tiết của các mục trước \cite[tr. 22]{baibao}. Tóm tắt có nhắc đến tiên lượng bệnh: \trich{computer-aided disease diagnosis and prognosis} \cite[tr. 1]{baibao}, nhưng mục 3.5 chỉ trình bày về chẩn đoán \cite[tr. 19--22]{baibao}.
 \end{tieuchi}
 
 % --------------------------------------------------------------------------
@@ -191,11 +199,19 @@
 % Với bài tổng quan: điểm bất thường trong cách tổng hợp: số liệu lệch, lấy nguyên kết quả
 % mà không bình luận...
 \begin{tieuchi}{I.5.6}{2}[Có số liệu lệch, thiếu cảnh báo]
-\dat bài có nêu một số vấn đề cần tránh: quá khớp do dữ liệu ít \cite[tr. 3, 10]{baibao}; đăng ký ảnh không chính xác làm sai lệch việc học đặc trưng \cite[tr. 11--12]{baibao}; cửa sổ trượt tốn kém về tính toán \cite[tr. 18]{baibao}.
+\dat bài có nêu một số vấn đề cần tránh: quá khớp do \trich{the limited number of training samples} \cite[tr. 3]{baibao}; đăng ký ảnh không chính xác làm sai lệch việc học đặc trưng: \trich{inaccurate registration results might undermine supervised feature representation learning} \cite[tr. 12]{baibao}; cửa sổ trượt \trich{computationally very expensive and time/memory consuming} \cite[tr. 18]{baibao}.
 
 \chuadat bài còn điểm bất thường và thiếu cảnh báo về phương pháp đánh giá.
 
 \y Số liệu không khớp: tập CT của Yan và cộng sự được ghi là 7.489 lát cắt, nhưng ba tập con cộng lại là 2.413 + 656 + 4.043 = 7.112, lệch 377 lát \cite[tr. 15]{baibao}.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/so-lat-cat.png}\\[3pt]
+  {\small\itshape Trích đoạn mô tả tập CT của Yan và cộng sự \cite[tr. 15]{baibao}; khung đỏ do nhóm thêm}
+}
+\]
 
 \y Tài liệu số 38 và số 50 nhiều khả năng là một bài bị liệt kê hai lần \cite[tr. 24--25]{baibao}.
 
@@ -211,7 +227,7 @@
 % Phát biểu lại bằng lời mình, trong 2–3 câu; chấm theo mức độ rõ ràng mà bài báo nêu vấn
 % đề.
 \begin{tieuchi}{I.6.1}{4}[Vấn đề rõ, phạm vi rộng]
-\dat vấn đề được nêu rõ: tổng quan cách học sâu tự động học biểu diễn đặc trưng phân cấp từ dữ liệu, thay cho đặc trưng do chuyên gia thiết kế, trong phân tích ảnh y khoa. Bài cũng chỉ ra thách thức chính là dữ liệu huấn luyện hạn chế \cite[tr. 2--3]{baibao}.
+\dat vấn đề được nêu rõ: tổng quan cách học sâu tự động học biểu diễn đặc trưng phân cấp từ dữ liệu, thay cho đặc trưng do chuyên gia thiết kế, trong phân tích ảnh y khoa. Bài cũng chỉ ra thách thức chính: \trich{a primary challenge in applying deep learning to medical images is the limited number of training samples} \cite[tr. 2--3]{baibao}.
 
 \chuadat phạm vi rất rộng (5 nhóm ứng dụng, nhiều phương thức chụp), nên vấn đề mang tính định hướng chung hơn là một câu hỏi nghiên cứu cụ thể \cite[tr. 3--4]{baibao}.
 \end{tieuchi}
@@ -223,9 +239,9 @@
 \begin{tieuchi}{I.6.2}{4}[Hiệu quả rõ, thiếu đối chứng thống nhất]
 \dat bài đưa ra nhiều minh chứng cho hiệu quả của học sâu trong ảnh y khoa.
 
-\y Thắng hoặc đứng đầu các cuộc thi: ICPR 2012 và MITOS-ATYPIA 2014 (phát hiện phân bào) \cite[tr. 15]{baibao}, BRATS 2013 (phân đoạn u não) \cite[tr. 18]{baibao}.
+\y Thắng hoặc đứng đầu các cuộc thi: ICPR 2012 và MITOS-ATYPIA 2014 (phát hiện phân bào), riêng ICPR 2012 \trich{outperforming other contestants by a significant margin} \cite[tr. 15]{baibao}, BRATS 2013 (phân đoạn u não) \cite[tr. 18]{baibao}.
 
-\y Kết quả định lượng cao: AUC trung bình 0,998 khi phân loại 5 bộ phận cơ thể trên CT (Roth và cộng sự) \cite[tr. 13]{baibao}; Dice 0,852--0,887 khi phân đoạn não trẻ nhỏ (Nie và cộng sự) \cite[tr. 16]{baibao}.
+\y Kết quả định lượng cao: Roth và cộng sự phân loại 5 bộ phận cơ thể trên CT, đạt \trich{an average AUC (area under the receiver-operating characteristic curve) value of 0.998} \cite[tr. 13]{baibao}; Dice 0,852--0,887 khi phân đoạn não trẻ nhỏ (Nie và cộng sự) \cite[tr. 16]{baibao}.
 
 \chuadat các con số được chọn từ nghiên cứu gốc, không có đối chứng thống nhất giữa học sâu và phương pháp truyền thống trên cùng tập dữ liệu, cũng không kèm độ lệch chuẩn hay kiểm định thống kê \cite[tr. 10--22]{baibao}.
 \end{tieuchi}
@@ -254,7 +270,15 @@
 \begin{tieuchi}{I.6.4}{2}[So sánh rời rạc, không có bảng]
 \nhan{Nhận xét} bài không đề xuất phương pháp mới nên không có so sánh trực tiếp giữa phương pháp của tác giả và các phương pháp trước.
 
-\dat một số so sánh được trích lại từ nghiên cứu gốc: HAMMER kết hợp SAE so với Demons và HAMMER \cite[Hình 6, tr. 12--13]{baibao}; Kleesiek và cộng sự so với 6 công cụ tách hộp sọ \cite[tr. 16]{baibao}; Brosch và cộng sự so với 5 phương pháp công khai \cite[tr. 18]{baibao}.
+\dat một số so sánh được trích lại từ nghiên cứu gốc: HAMMER kết hợp SAE so với Demons và HAMMER \cite[Hình 6, tr. 12]{baibao}, với nhận xét \trich{the SAE-learned feature representation depicted in Figure 6e performs better} \cite[tr. 13]{baibao}; Kleesiek và cộng sự so với 6 công cụ tách hộp sọ \cite[tr. 16]{baibao}; Brosch và cộng sự so với 5 phương pháp công khai \cite[tr. 18]{baibao}.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/hinh-6-dang-ky-anh.png}\\[3pt]
+  {\small\itshape Trích Hình 6: kết quả đăng ký ảnh của Demons, HAMMER và HAMMER kết hợp SAE \cite[tr. 12]{baibao}}
+}
+\]
 
 \chuadat bài không có bảng so sánh các nghiên cứu trong cùng nhóm ứng dụng. Việc so sánh rời rạc và phụ thuộc vào cách mỗi bài gốc chọn đối thủ, nên chưa đánh giá được hiệu quả tương đối giữa các hướng tiếp cận \cite[tr. 10--22]{baibao}.
 \end{tieuchi}
@@ -267,7 +291,7 @@
 \begin{tieuchi}{I.6.5}{2}[Ít bàn về triển khai thực tế]
 \nhan{Nhận xét} bài không xây dựng hay kiểm tra một hệ thống cụ thể.
 
-\dat bài có nhắc đến đặc tính ``hộp đen'' khiến mô hình khó hiểu và khó diễn giải, một rào cản khi đưa vào lâm sàng, nhưng chưa phân tích sâu \cite[tr. 22]{baibao}.
+\dat bài có nhắc đến đặc tính ``hộp đen'' khiến mô hình khó hiểu và khó diễn giải, một rào cản khi đưa vào lâm sàng, nhưng chưa phân tích sâu: \trich{it remains challenging to understand and interpret the learned models intuitively} \cite[tr. 22]{baibao}.
 
 \chuadat khả năng ứng dụng thực tế chưa được thảo luận tương xứng.
 

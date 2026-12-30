@@ -33,9 +33,9 @@
 % Căn cứ: Bài 2 – Bước 7 (slide tr. 68–69)
 \begin{tieuchi}{7.1}{3}[Đạt mục tiêu, không có giả thiết rõ]
 \dat
-kết luận trả lời được mục tiêu đã nêu ở mục 1.2 của luận văn \cite[tr. 14--15]{luanvan}: các nhóm mô hình đều được đánh giá trên hai bộ dữ liệu, và hiệu quả của lỗi tái tạo được làm rõ \cite[tr. 60--62]{luanvan}.
+kết luận trả lời được mục tiêu đã nêu ở mục 1.2 của luận văn, trong đó có \trich{đánh giá và so sánh hiệu quả của các nhóm phương pháp trên hai bộ dữ liệu PPG công khai} \cite[tr. 14--15]{luanvan}: các nhóm mô hình đều được đánh giá trên hai bộ dữ liệu, và hiệu quả của lỗi tái tạo được làm rõ \cite[tr. 60--62]{luanvan}.
 
-Ý nghĩa thực tiễn được rút ra cụ thể: SNN-T phù hợp khi ưu tiên nhận dạng và tốc độ, Diffusion phù hợp khi ưu tiên phân tách mẫu hợp lệ với mẫu giả mạo \cite[tr. 63]{luanvan}.
+Ý nghĩa thực tiễn được rút ra cụ thể: \trich{SNN-T là lựa chọn nổi bật khi ưu tiên độ chính xác nhận dạng và tốc độ suy luận, còn Diffusion là lựa chọn có tiềm năng khi ưu tiên khả năng phân tách mẫu hợp lệ và mẫu giả mạo} \cite[tr. 63]{luanvan}.
 
 \chuadat
 luận văn không phát biểu giả thiết nghiên cứu, nên phần kết luận không thể nói rõ kết quả xác nhận hay bác bỏ điều gì. Có thể rút ra ba giả thiết ngầm và đối chiếu với kết quả như sau:
@@ -56,14 +56,14 @@ phát biểu giả thiết ở Chương 1, sau đó kết luận lần lượt t
 % Căn cứ: Bài 5 – 5.3, mục 8 (slide tr. 173)
 \begin{tieuchi}{7.2}{3}[Lý giải tốt, thiếu so sánh nghiên cứu trước]
 \dat
-phần thảo luận giải thích kết quả theo cơ chế của mô hình, không chỉ đọc lại số liệu. Ví dụ, SNN-T mạnh ở nhận dạng vì chỉ cần chọn danh tính gần nhất, còn xác thực cần điểm số tách biệt rõ giữa hai nhóm nên Diffusion có lợi thế \cite[tr. 58]{luanvan}.
+phần thảo luận giải thích kết quả theo cơ chế của mô hình, không chỉ đọc lại số liệu. Ví dụ, SNN-T mạnh ở nhận dạng vì chỉ cần chọn danh tính gần nhất, còn trong xác thực thì \trich{mức độ phân tách tuyệt đối giữa phân bố mẫu hợp lệ và mẫu giả mạo quan trọng hơn} nên Diffusion có lợi thế \cite[tr. 58]{luanvan}.
 
-Tác giả cũng nêu cả trường hợp không theo xu hướng chung, như EER của cAE tăng từ 0,200 lên 0,250 trên ScientISST MOVE \cite[tr. 59]{luanvan}.
+Tác giả cũng nêu rõ \trich{xu hướng trên không xuất hiện đồng đều ở mọi mô hình và mọi độ đo}, như EER của cAE tăng từ 0,200 lên 0,250 trên ScientISST MOVE \cite[tr. 59]{luanvan}.
 
 \chuadat
 Chương 4 và Chương 5 không trích dẫn tài liệu nào \cite[tr. 50--66]{luanvan}. Kết quả vì vậy không được so sánh với các nghiên cứu đã giới thiệu ở phần trước, kể cả nghiên cứu của Ghorbani và cộng sự cũng dùng tái tạo bằng PCA \cite[tr. 42]{luanvan}, và người đọc không biết EER 0,096 hay 0,061 là tốt hay kém so với các công bố khác.
 
-Một số lý giải chưa nhất quán. Kết quả thấp hơn trên PPG-DaLiA được cho là do chuyển động tay mạnh \cite[tr. 58]{luanvan}, nhưng ScientISST MOVE cũng được mô tả là có \trich{chuyển động tay mạnh và nhanh như nhảy, chạy} \cite[tr. 34]{luanvan}. Vị trí đeo và tần số lấy mẫu cũng được nêu như nguyên nhân có thể \cite[tr. 59]{luanvan}, trong khi cả hai bộ dữ liệu đều đo ở cổ tay với 64 Hz \cite[tr. 34]{luanvan}.
+Một số lý giải chưa nhất quán. Kết quả thấp hơn trên PPG-DaLiA được cho là do \trich{các hoạt động có chuyển động tay mạnh và các giai đoạn chuyển tiếp} \cite[tr. 58]{luanvan}, nhưng ScientISST MOVE cũng được mô tả là có \trich{chuyển động tay mạnh và nhanh như nhảy, chạy} \cite[tr. 34]{luanvan}. Luận văn cũng nêu \trich{vị trí đeo, tần số lấy mẫu} là nguyên nhân có thể \cite[tr. 59]{luanvan}, trong khi với cả hai bộ dữ liệu, \trich{tín hiệu PPG đều được thu thập tại vị trí cổ tay với tần số lấy mẫu 64 Hz} \cite[tr. 34]{luanvan}.
 
 \goiy
 thêm bảng so sánh với các nghiên cứu ở Chương 2, ghi rõ khác biệt về dữ liệu và cách chia. Kiểm tra lý giải về chuyển động bằng kết quả theo từng hoạt động.
@@ -75,14 +75,22 @@ thêm bảng so sánh với các nghiên cứu ở Chương 2, ghi rõ khác bi�
 % Căn cứ: Bài 5 – 5.2 (slide tr. 129–165)
 \begin{tieuchi}{7.3}{3}[Có thận trọng, vài kết luận còn quá mạnh]
 \dat
-nhiều nhận định được giới hạn đúng mức. Tác giả không xem chênh lệch giữa hai bộ dữ liệu là bằng chứng rằng một bộ luôn dễ hơn \cite[tr. 59]{luanvan}, và không khẳng định Diffusion chạy được trên thiết bị đeo \cite[tr. 62]{luanvan}.
+nhiều nhận định được giới hạn đúng mức. Tác giả viết chênh lệch giữa hai bộ dữ liệu \trich{không nên diễn giải như bằng chứng rằng một bộ dữ liệu luôn dễ hơn bộ còn lại} \cite[tr. 59]{luanvan}, và thừa nhận kết quả đo \trich{chưa đủ để khẳng định khả năng triển khai trực tiếp trên thiết bị đeo có tài nguyên hạn chế} \cite[tr. 62]{luanvan}.
 
-Mục 5.2 của luận văn nêu thẳng rằng kết quả có thể cao hơn thực tế khi điều kiện thu thay đổi \cite[tr. 63]{luanvan}.
+Mục 5.2 của luận văn nêu thẳng: \trich{kết quả hiện tại có thể cao hơn hiệu năng đạt được khi điều kiện thu nhận thay đổi đáng kể trong thực tế} \cite[tr. 63]{luanvan}.
 
 \chuadat
 mục 5.1 dùng từ \trich{chứng minh} cho hiệu quả của Triplet Loss \cite[tr. 62]{luanvan} và cho giá trị của lỗi tái tạo \cite[tr. 63]{luanvan}. Từ này quá mạnh khi kết quả chưa được đánh giá lặp lại và chưa có kiểm định thống kê. Riêng với Triplet Loss, SNN-T chỉ hơn SNN-C 0,003 Accuracy trên PPG-DaLiA và 0,012 trên ScientISST MOVE \cite[Bảng 4.1, 4.2]{luanvan}.
 
-Kết luận về khả năng xác thực mới dựa trên mẫu của người dùng khác trong cùng bộ dữ liệu, chưa có tấn công giả mạo tín hiệu. Hạn chế này được nêu ở mục 5.2 \cite[tr. 64]{luanvan} nhưng không được nhắc trong phần kết luận.
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{C_Linh/hinh/tu-chung-minh.png}\\[3pt]
+  {\small\itshape Trích đoạn dùng từ \trich{chứng minh} \cite[tr. 63]{luanvan}; khung đỏ do nhóm thêm}
+}
+\]
+
+Kết luận về khả năng xác thực mới dựa trên mẫu của người dùng khác trong cùng bộ dữ liệu, chưa có tấn công giả mạo tín hiệu. Hạn chế này được nêu ở mục 5.2 (\trich{phạm vi đánh giá an toàn mới tập trung vào việc phân biệt mẫu hợp lệ với mẫu của người dùng khác trong cùng bộ dữ liệu}) \cite[tr. 64]{luanvan} nhưng không được nhắc trong phần kết luận.
 
 \goiy
 thay \trich{chứng minh} bằng \trich{cho thấy} hoặc \trich{gợi ý}, và ghi rõ phạm vi áp dụng ngay trong mục 5.1: hai bộ dữ liệu nhỏ, chưa có tấn công giả mạo.

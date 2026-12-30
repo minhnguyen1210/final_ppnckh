@@ -53,6 +53,7 @@ Ghi ngay khi dùng. Sau đó chép vào `\khaibaoai` trong `6_tai_lieu_ai.tex` (
 | 27/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Luận văn: soạn nháp nhận xét và đề xuất điểm cho 10 tiêu chí, nhận xét chung Bước 4 và Bước 6 (có dùng gợi ý sẵn trong repo và bản nháp H1–H3) | Linh đã chốt điểm ngày 28/12/2026 |
 | 28/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Rà soát lại Bài 1 và phần luận văn; soạn nháp tóm tắt và 5 câu hỏi vấn đáp | Linh đọc lại từng nhận xét, hỏi lại các chỗ chưa rõ (1.4, 1.5.2, 1.5.3, 1.6.4), yêu cầu sửa 1.5.2 và thêm đề xuất ở 1.5.3 |
 | 28/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Đọc chéo Bài 4: đọc bài gốc và báo cáo, đề xuất điểm chấm lại cho 12 tiêu chí và soạn nháp góp ý; đối chiếu Bảng 4 của NAFU trên arXiv | Linh xem bản tóm tắt góp ý và đồng ý với các điểm đề xuất ngày 28/12/2026 |
+| 30/12/2026 | Claude (Claude Code, Claude Opus 5.6) | Bài 1 và phần luận văn của Linh: thêm 70 câu trích nguyên văn; thêm câu về hạng tạp chí năm 2025 ở mục IV | Linh cung cấp ảnh SCImago; chờ Linh xem lại bản PDF |
 
 ## 5. Nguồn đã tra ngoài repo
 
