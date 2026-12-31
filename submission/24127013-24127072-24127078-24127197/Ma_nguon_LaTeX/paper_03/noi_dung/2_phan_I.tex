@@ -28,6 +28,14 @@
 \dat bài báo triển khai thực nghiệm trên cả hai bài toán (ước lượng tuổi và AIFR) theo hai chế độ cùng bộ dữ liệu và chéo bộ dữ liệu (6 cặp trên ba tập dữ liệu), bổ sung đánh giá chỉ số tổng quát hóa và nghiên cứu loại bỏ thành phần \cite[Table II--X, tr. 9--12]{baibao}.
 
 \chuadat mục IV.F.1 nhận xét rằng mất mát khớp tâm mềm dùng riêng vẫn nắm bắt sơ bộ tiến trình lão hóa, nhưng Table IX không có dòng thử nghiệm chỉ dùng soft proxy mà chỉ có dòng chỉ dùng hard proxy (MAE 8,55) \cite[Table IX, tr. 12]{baibao}. Bài cũng thiếu thử nghiệm loại bỏ thành phần ở kịch bản chéo bộ dữ liệu, thiếu phân tích sai số theo nhóm tuổi, giới tính, chủng tộc và thiếu số liệu kiểm chứng khi tiền huấn luyện bằng IMDB-WIKI \cite[tr. 7--12]{baibao}.
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/bang-9-thieu-soft-proxy.png}\\[3pt]
+  {\small\itshape Trích Table IX và mục IV.F.1 \cite[tr. 12]{baibao}; khung đỏ do nhóm thêm}
+}
+\]
 \end{tieuchi}
 
 \begin{tieuchi}{I.5.2}{4}[Lựa chọn tập dữ liệu, giao thức hợp lý]
@@ -42,6 +50,14 @@
 \chuadat hai nhận định quan trọng về ước lượng tuổi không nhất quán với số liệu gốc:
 
 \y tóm tắt khẳng định OrdCon giảm MAE trung bình khoảng 1,38 ở đánh giá chéo bộ dữ liệu \cite[tr. 1]{baibao}, nhưng tính lại từ Table IV chỉ đạt $(1{,}49 + 0{,}20 + 1{,}36 + 1{,}41 + 0{,}22 + 1{,}87) / 6 \approx 1{,}09$ so với đối thủ tốt nhất từng cột (FaRL+MLP đạt 9,82 ở cặp MO$\Rightarrow$AG) và $(1{,}49 + 1{,}31 + 1{,}36 + 1{,}41 + 0{,}22 + 1{,}87) / 6 \approx 1{,}28$ so với RNC \cite[Table IV, tr. 10]{baibao};
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.95\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/tom-tat-va-bang-4.png}\\[3pt]
+  {\small\itshape Trích tóm tắt và Table IV, lược bớt dòng \cite[tr. 1, 10]{baibao}; khung đỏ do nhóm thêm}
+}
+\]
 
 \y mục IV.C.2 viết MAE chéo bộ dữ liệu khi kiểm tra trên MORPH II chỉ \trich{slightly higher} so với cùng bộ dữ liệu \cite[tr. 9]{baibao}, trong khi số của OrdCon tăng từ 2,07--2,36 lên 6,37 (AG$\Rightarrow$MO) và 10,72 (FG$\Rightarrow$MO), tức cao gấp 2,7 đến 5,2 lần \cite[Table II, IV, tr. 9--10]{baibao}.
 \end{tieuchi}
@@ -66,6 +82,14 @@
 \y không báo cáo độ lệch chuẩn hay kiểm định thống kê dù Setting I chạy 10 lần chia, Setting III chạy 5-fold và FG-NET chạy 82-fold \cite[mục IV.B.2, tr. 8--12]{baibao};
 
 \y nhánh AIFR dùng GAN sinh thêm ảnh cho mọi nhóm tuổi ngoài nhóm tuổi gốc, tạo lợi thế dữ liệu huấn luyện mà đa số phương pháp so sánh không có \cite[mục III.C, tr. 7]{baibao};
+
+\[
+\parbox{.97\hsize}{%
+  \centering
+  \includegraphics[width=.66\linewidth,height=130pt,keepaspectratio]{noi_dung/hinh/anh-sinh-tu-gan.png}\\[3pt]
+  {\small\itshape Trích mục III.C về dữ liệu sinh từ GAN \cite[tr. 7]{baibao}; khung đỏ do nhóm thêm}
+}
+\]
 
 \y số liệu giảm MAE 1,38 ở tóm tắt lệch so với Table IV (1,09 hoặc 1,28) \cite[tr. 1, 10]{baibao};
 
